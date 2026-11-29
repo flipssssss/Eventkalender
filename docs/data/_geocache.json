@@ -748,6 +748,7 @@
   "lng": 13.3479549
  },
  "Anti-Kriegs-Museum Berlin Brüsseler Str. 21 13353, 13353 Berlin": null,
+ "Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin": null,
  "Anton-Saefkow-Platz 5, 10369 Fennpfuhl, Berlin": {
   "address": "Anton-Saefkow-Platz 5, 10369 Fennpfuhl",
   "bezirk": "Lichtenberg",
@@ -1830,6 +1831,7 @@
   "lat": 52.4997694,
   "lng": 13.3923025
  },
+ "Café Madia, Lindenstraße 47, 14467 Potsdam, Berlin": null,
  "Café Maggie Frankfurter Allee 205 10365 Berlin Deutschland": {
   "address": "Frankfurter Allee 205, 10365 Lichtenberg",
   "bezirk": "Lichtenberg",
@@ -4804,6 +4806,12 @@
   "lat": 52.526718,
   "lng": 13.4459389
  },
+ "Landstrasse 1258, 12587 Berlin": {
+  "address": "Dahlwitzer Landstraße, 12587 Friedrichshagen",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.459753,
+  "lng": 13.6261457
+ },
  "Lankwitzer Straße 42/43, 12107 Berlin": {
   "address": "Lankwitzer Straße 42/43, 12107 Mariendorf",
   "bezirk": "Tempelhof-Schöneberg",
@@ -5114,6 +5122,12 @@
   "bezirk": "Pankow",
   "lat": 52.5404832,
   "lng": 13.4336759
+ },
+ "Lindenstraße 47, 14467 Berlin": {
+  "address": "Lindenstraße 47, 15732 Schmöckwitz",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.3751268,
+  "lng": 13.642549
  },
  "Lindenstraße 9-14, 10969 Berlin": {
   "address": "Lindenstraße 9-14, 10969 Kreuzberg",
@@ -5660,6 +5674,7 @@
   "lat": 52.5415157,
   "lng": 13.4023137
  },
+ "Mauerpark, Bernauer Straße 53, 13355 Berlin": null,
  "Mauerpark, Bernauer Straße 63, 13355 Berlin": null,
  "Mauerstraße 79, 10117 Berlin": {
   "address": "Mauerstraße 79, 10117 Mitte",
@@ -6564,6 +6579,7 @@
  },
  "Park am Gleisdreieck, Möckernstraße 26, 10963 Berlin": null,
  "Parkclub Fürstenwalde bei Berlin Dr.-Wilhelm-Külz-Straße 10A 15517 Fürstenwalde/Spree Deutschland": null,
+ "Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin": null,
  "Paul-Lincke-Ufer 2, 10999 Berlin": {
   "address": "Paul-Lincke-Ufer 2, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -7280,6 +7296,12 @@
   "lat": 52.4376603,
   "lng": 13.2799735
  },
+ "Rosa-Luxemburg-Platz 1017, 10178 Berlin": {
+  "address": "Rosa-Luxemburg-Platz, Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5264373,
+  "lng": 13.4116037
+ },
  "Rosa-Luxemburg-Stiftung Berlin Straße der Pariser Kommune 8A 10243 Berlin Deutschland": null,
  "Rosa-Luxemburg-Stiftung, Bibliothek, 2. Stock, Straße der Pariser Kommune 8 a 10243 Berlin": null,
  "Rosa-Luxemburg-Straße 30, 10178 Berlin": {
@@ -7353,6 +7375,7 @@
  },
  "Rote Lily, Emser Str. 114, 12051 Berlin": null,
  "Roter Laden Weidenweg 17 10249 Berlin Deutschland": null,
+ "Roter Salon, Volksbühne, Rosa-Luxemburg-Platz, 10178 Berlin": null,
  "Rotes Café, Ihnestraße 22, 14195 Berlin": null,
  "Rotes Rathaus Neptunbrunnen Rathausstraße 15 Neptunbrunnen 10178 Berlin Deutschland": null,
  "Rotes Rathaus Rathausstr 15 10178 Berlin Deutschland": {
@@ -7445,6 +7468,8 @@
  "S+U-Bhf Rathaus Steglitz, 12165 Berlin": null,
  "S-/U-Bhf. Schönhauser Allee Berlin": null,
  "S-/U-Bhf. Schönhauser Allee Berlin Deutschland": null,
+ "S-Bahnhof Friedrichshagen Dahlwitzer Landstraße Berlin": null,
+ "S-Bahnhof Friedrichshagen, Dahlwitzer Landstraße, Berlin": null,
  "S-Bahnhof Südkreuz, Berlin": {
   "address": "Hildegard-Knef-Platz, 10829 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",
@@ -7526,6 +7551,7 @@
   "lat": 52.4741193,
   "lng": 13.455486
  },
+ "SUSI Frauenzentrum, 3. Etage (mit Aufzug), Innsbrucker Straße 58, 10825 Berlin": null,
  "SZ Aenne Saefkow Alfredstr. 24 Berlin Deutschland": null,
  "SZ Aenne Saefkow, Alfredstraße 24, 10365 Berlin": null,
  "Saarbrücker Str. 24, Berlin": {
@@ -7964,6 +7990,12 @@
   "lat": 52.4930552,
   "lng": 13.4220572
  },
+ "Schönwalder Allee 26, 13587 Berlin": {
+  "address": "Schönwalder Allee 26, 13587 Hakenfelde",
+  "bezirk": "Spandau",
+  "lat": 52.5687851,
+  "lng": 13.1949185
+ },
  "Secret Location Get Adress after registration Berlin": null,
  "Secret Location Get Adress after registration Berlin Deutschland": null,
  "Seelenbinderstraße 54, 12555 Köpenick, Berlin": {
@@ -7989,6 +8021,12 @@
   "bezirk": "Neukölln",
   "lat": 52.4790778,
   "lng": 13.424487
+ },
+ "Senefelderplatz (Prenzlauer Berg) Berlin Deutschland": {
+  "address": "Schönhauser Allee, 10405 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5323899,
+  "lng": 13.4126861
  },
  "Sensburger Allee 25, 14055 Berlin": {
   "address": "Sensburger Allee 25, 14055 Westend",
@@ -9033,6 +9071,7 @@
   "lng": 13.4456901
  },
  "Weihnachtsmarkt am KaDeWe, Tauentzienstraße 21-24, 10789, Berlin": null,
+ "Weihnachtsmarkt im Evangelischen Johannesstift, Schönwalder Allee 26, 13587, Berlin": null,
  "Weinsbergweg 13, 10119 Berlin": null,
  "Weisestr. 53, 12049 Berlin": {
   "address": "Weisestraße 53, 12049 Neukölln",

@@ -1,7 +1,7 @@
-Teaser: 339 | Berlin: 57 | andere Städte: 282 | mit Beschreibung: 55 | letzter Termin: 2027-02-04 19:00:00
+Teaser: 341 | Berlin: 57 | andere Städte: 284 | mit Beschreibung: 55 | letzter Termin: 2027-02-04 19:00:00
 Monate:
   aktuell: 235 Teaser, 235 neu, 2026-09-03 14:00:40 .. 2026-11-30 19:00:47 | https://www.rosalux.de/veranstaltungen
-  2026-12 POST: 78 Teaser, 76 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2026-12 POST: 78 Teaser, 78 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-01 POST: 22 Teaser, 22 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-02 POST: 9 Teaser, 6 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-11-02 19:00:26 | Berlin | Alles meins?

@@ -5,21 +5,21 @@ Seiten:
   page=0: 16 Links, 16 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-11-15 10:00:00 … 2026-11-28 12:00:00
+Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-11-29 11:00:00
 
-  2026-11-15 10:00:00 → 2026-11-28 10:00:00 | Diverse Veranstaltungsorte, Berlin | Umsonst und draußen I Kultur im Kiez - Marktbühne 2026
+  2026-03-29 09:00:00 → 2026-12-20 09:00:00 | Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin | Antikmarkt am Ostbahnhof
+  2026-04-12 09:00:00 → 2026-12-13 09:00:00 | S-Bahnhof Friedrichshagen, Dahlwitzer Landstraße, Berlin | Flohmarkt Friedrichshagen
+  2026-05-24 09:00:00 → 2026-12-20 09:00:00 | Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin | Flohmarkt Friedrichshagen - Trödelkultur par excellence
   2026-11-16 00:00:00 → None | Haus der Berliner Festspiele, Schaperstraße 24, 10719, Berlin | Performing Arts Season
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
-  2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
   2026-11-25 00:00:00 → None | verschiedene Veranstaltungsorte, Berlin | Treffen junger Autor*innen
   2026-11-25 00:00:00 → None | verschiedene Veranstaltungsorte, Berlin | Treffen junge Musikszene
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-11-27 14:00:00 → 2026-11-29 11:00:00 | Kühlhaus Berlin, Luckenwalder Str. 3, 10963, Berlin | Berlin Artists Art Market (BAAM) #12
   2026-11-27 14:00:00 → 2026-11-29 12:00:00 | Schloss Schönhausen, Tschaikowskistraße 1, 13156, Berlin | 7. Manufakturen-Weihnachtsmarkt
-  2026-11-27 19:00:00 → 2026-12-04 10:00:00 | Kunsthaus Lempertz Berlin, Poststraße 21, 10178, Berlin | LEMPERTZ ART TO GO
-  2026-11-28 10:00:00 → None | Kulturforum, Johanna-und-Eduard-Arnhold-Platz / Matthäikirchplatz, 10785, Berlin | Kunst-Buch-Basar
   2026-11-28 11:00:00 → 2026-11-29 18:00:00 | Haus der Visionäre, Eichenstraße 4A, 12435, Berlin | Holy Shit Shopping in Berlin
-  2026-11-28 11:00:00 → 2028-11-25 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
   2026-11-28 11:00:00 → 2026-12-13 11:00:00 | Späth'sche Baumschulen, Späthstraße 81, 12437, Berlin | Weihnachtsmarkt in den Späth'schen Baumschulen
-  2026-11-28 12:00:00 → None | Vorplatz der Volkshochschule Baumschulenweg und Kirche zum Vaterhaus, Baumschulenstraße 80, 12437, Berlin | Baume Adventsmarkt auf dem Vorplatz der Volkshochschule Baumschulenweg
+  2026-11-28 12:00:00 → 2026-11-29 12:00:00 | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | Be Market im Manifesto
+  2026-11-28 14:00:00 → 2026-11-29 12:00:00 | Colosseum, Schönhauser Allee 123, 10437, Berlin | Mit Vergnügungspark Berlin
+  2026-11-29 11:00:00 → None | Weihnachtsmarkt im Evangelischen Johannesstift, Schönwalder Allee 26, 13587, Berlin | Adventsmarkt

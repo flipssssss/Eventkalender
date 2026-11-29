@@ -3,9 +3,9 @@ Häuser ohne kuratierte Öffnungszeiten (in scrapers/openinghours.py ergänzen):
 Brücke Museum
 Café Cralle
 FMP1 Franz-Mehring-Platz 1, 10243 Berlin Deutschland
+Haus der Demokratie und Menschenrechte Greifswalder Str. 4 10405 Berlin Deutschland
 Museum Barberini
 Regenbogenfabrik Lausitzer Str. 22 10999 Berlin Deutschland
 Spreepark Art Space - Eierhäuschen
 Tchoban Foundation
 Villa Schöningen
-f³ – Freiraum für Fotografie

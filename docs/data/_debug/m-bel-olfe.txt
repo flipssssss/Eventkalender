@@ -1,2 +1,81 @@
-event-blocks: 0 | Events: 0
+event-blocks: 19 | Events: 19
 
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Dienstag, 1. Dez. 21:00
+  </div>
+  <div class="event-title">
+   FLINTA*- Abend mit Vela
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/FLINTA_Abend_2026_12_01.jpg"/>
+  </div>
+  <div class="event-description">
+   Rhythm is a dancer, a trip, a therapy, love, dream, idea and pure life-energy, and tapping into this current is what VELA is aiming for with their sets.
+Tonight in Olfe expect a vinyl set, from trip-hop, through uk- and us-breaks, to house and electro-trash
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Donnerstag, 3. Dez. 21:30
+  </div>
+  <div class="event-title">
+   Schwulenschubsen
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 4. Dez. 22:00
+  </div>
+  <div class="event-title">
+   KUMKWEEN
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Samstag, 5. Dez. 21:00
+  </div>
+  <div class="event-title">
+   Shambhu
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Shambhu_2026_12_05.jpg"/>
+  </div>
+ </div>
+</div>

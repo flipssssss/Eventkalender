@@ -607,6 +607,12 @@
   "lat": 52.5186496,
   "lng": 13.341415
  },
+ "Altonaer Straße 22, 10557 Hansaviertel, Berlin": {
+  "address": "Altonaer Straße 22, 10557 Hansaviertel",
+  "bezirk": "Mitte",
+  "lat": 52.5186496,
+  "lng": 13.341415
+ },
  "Altstadt Spandau, Markt 1, 13597, Berlin": null,
  "Am Berl 13, 13051 Berlin": {
   "address": "Am Berl 13, 13051 Neu-Hohenschönhausen",
@@ -838,6 +844,12 @@
   "lat": 52.5680144,
   "lng": 13.3271326
  },
+ "Auguststraße 10, 10117 Berlin": {
+  "address": "Auguststraße 10, 10117 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.526387,
+  "lng": 13.3941442
+ },
  "Auguststraße 69, 10117 Berlin": {
   "address": "Auguststraße 69, 10117 Mitte",
   "bezirk": "Mitte",
@@ -952,6 +964,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5006568,
   "lng": 13.4169229
+ },
+ "Babylon, Rosa-Luxemburg-Straße, 10178, Berlin": {
+  "address": "Rosa-Luxemburg-Straße 30, 10178 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5258989,
+  "lng": 13.4114358
  },
  "Babylonia Cuvrystr. 20-23 2. Hinterhof im Kerngehäuse, 1. Stock 10999 Berlin Deutschland": null,
  "Badensche Str. 29, 10715 Berlin": {
@@ -1646,6 +1664,7 @@
  },
  "Bundeskanzler*innenamt, Willy-Brandt-Straße 1, 10557 Berlin": null,
  "Bundeskanzler_innenamt Willy-Brandt-Straße 1 10557 Berlin Deutschland": null,
+ "Bundesministeriums für Digitales und Staatsmodernisierung (BMDS), Friedrichstraße 108, 10117 Berlin": null,
  "Bundesplatz Kino, Berlin": {
   "address": "Bundesplatz 14, 10715 Wilmersdorf",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -1884,6 +1903,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4884617,
   "lng": 13.3905862
+ },
+ "Chamissoplatz 1, 10965 Kreuzberg, Berlin": {
+  "address": "Chamissoplatz 1, 10965 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4883702,
+  "lng": 13.3905756
  },
  "Charlottenburger Str. 117, Berlin": {
   "address": "Charlottenburger Straße 117, 13086 Weißensee",
@@ -2266,7 +2291,19 @@
   "lat": 52.4970027,
   "lng": 13.3494742
  },
+ "Eisenbahnstraße 42-43, 10997 Berlin": {
+  "address": "Eisenbahnstraße 42-43, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5023394,
+  "lng": 13.431244
+ },
  "Elisabeth-Schwarzhaupt-Platz, 10115 Berlin": {
+  "address": "Elisabeth-Schwarzhaupt-Platz, 10115 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.532444,
+  "lng": 13.3874619
+ },
+ "Elisabeth-Schwarzhaupt-Platz, 10115 Mitte, Berlin": {
   "address": "Elisabeth-Schwarzhaupt-Platz, 10115 Mitte",
   "bezirk": "Mitte",
   "lat": 52.532444,
@@ -2669,6 +2706,12 @@
   "lat": 52.5207714,
   "lng": 13.3889021
  },
+ "Friedrichstraße 108, 10117 Berlin": {
+  "address": "Friedrichstraße 108, 10117 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5247106,
+  "lng": 13.3881479
+ },
  "Friedrichstraße 43-45, 10117 Berlin": {
   "address": "Friedrichstraße 43-45, 10969 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -2932,6 +2975,12 @@
   "lng": 13.4124695
  },
  "Grunewaldstraße 77A, 10823 Berlin": {
+  "address": "Grunewaldstraße 77a, 10823 Schöneberg",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4891631,
+  "lng": 13.3527499
+ },
+ "Grunewaldstraße 77a, 10823 Schöneberg, Berlin": {
   "address": "Grunewaldstraße 77a, 10823 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",
   "lat": 52.4891631,
@@ -3519,6 +3568,7 @@
   "lat": 52.5103673,
   "lng": 13.4286199
  },
+ "Hop Scotch Readingroom, Auguststraße 10, 10117 Berlin": null,
  "Horte (Strausberg) Peter-Göring-Str. 25, Strausberg Berlin Deutschland": null,
  "Hotel Berlin, Berlin, Lützowplatz 17, Berlin, 10785": null,
  "House of Flow, Berlin": null,
@@ -4418,6 +4468,12 @@
   "lat": 52.4957474,
   "lng": 13.420274
  },
+ "Kottbusser Damm, 10967 Kreuzberg, Berlin": {
+  "address": "Kottbusser Damm, 10967 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4919497,
+  "lng": 13.422793
+ },
  "Kottbusser Straße 4-5, 10999 Berlin": {
   "address": "Kottbusser Straße, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -4622,6 +4678,12 @@
  },
  "KØPI Köpenicker Straße 137 10179, 10179 Berlin": null,
  "Königin-Luise-Straße 49, 14195 Berlin": {
+  "address": "Königin-Luise-Straße 49, 14195 Dahlem",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.459421,
+  "lng": 13.289041
+ },
+ "Königin-Luise-Straße 49, 14195 Dahlem, Berlin": {
   "address": "Königin-Luise-Straße 49, 14195 Dahlem",
   "bezirk": "Steglitz-Zehlendorf",
   "lat": 52.459421,
@@ -4840,6 +4902,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5003669,
   "lng": 13.4316012
+ },
+ "Lausitzer Platz, 10997 Kreuzberg, Berlin": {
+  "address": "Lausitzer Platz, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5008145,
+  "lng": 13.4305042
  },
  "Lausitzer Str. 21A, 10999 Berlin": {
   "address": "Lausitzer Straße 21a, 10999 Kreuzberg",
@@ -5607,6 +5675,7 @@
   "lat": 52.5024767,
   "lng": 13.466302
  },
+ "Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin": null,
  "Marokkanische Botschaft, Niederwallstr. 39 10117 Berlin Deutschland": null,
  "Marrokanische Botschaft, Niederwallstraße 39, 10117 Berlin": null,
  "Martha Bethaniendamm Berlin": null,
@@ -7141,6 +7210,7 @@
   "lat": 52.5060192,
   "lng": 13.4560028
  },
+ "Revaler Str. 99, 10245 Berlin-Bezirk Friedrichshain-Kreuzberg": null,
  "Revaler Str. 99, Berlin": {
   "address": "Revaler Straße 99, 10245 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -7860,6 +7930,12 @@
   "lat": 52.568688,
   "lng": 13.4079034
  },
+ "Schulstraße, 13353 Wedding, Berlin": {
+  "address": "Schulstraße, 13353 Wedding",
+  "bezirk": "Mitte",
+  "lat": 52.546351,
+  "lng": 13.3592252
+ },
  "Schulze-Boysen-Str. 38, 10365 Berlin": {
   "address": "Schulze-Boysen-Straße 38, 10365 Lichtenberg",
   "bezirk": "Lichtenberg",
@@ -8009,6 +8085,12 @@
   "bezirk": "Pankow",
   "lat": 52.5537282,
   "lng": 13.4109861
+ },
+ "Seelower Straße, 10439 Prenzlauer Berg, Berlin": {
+  "address": "Seelower Straße, 10439 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5502521,
+  "lng": 13.4102496
  },
  "Seestraße 10, 13086 Berlin": {
   "address": "Seestraße 10, 13353 Wedding",
@@ -9390,6 +9472,12 @@
   "bezirk": "Lichtenberg",
   "lat": 52.5015529,
   "lng": 13.4954986
+ },
+ "Wörther Straße, 10435 Prenzlauer Berg, Berlin": {
+  "address": "Wörther Straße, 10435 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5367161,
+  "lng": 13.4174315
  },
  "Wühlischstraße 42, 10245 Friedrichshain, Berlin": {
   "address": "Wühlischstraße 42, 10245 Friedrichshain",

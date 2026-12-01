@@ -180,6 +180,12 @@
   "lat": 52.3657974,
   "lng": 13.4888906
  },
+ "12555 Berlin": {
+  "address": "12555 Köpenick",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4628393,
+  "lng": 13.578872
+ },
  "12557 Berlin": {
   "address": "12557 Köpenick",
   "bezirk": "Treptow-Köpenick",
@@ -1199,6 +1205,7 @@
  "Berliner Berg Brauerei, Treptower Str. 39, 12059, Berlin": null,
  "Berliner Festspiele, Schaperstraße 24, 10719, Berlin": null,
  "Berliner Festspiele: Haus der Berliner Festspiele, Schaperstraße 24, 10719, Berlin": null,
+ "Berliner Hochschule für Technik (BHT), Mensa, Luxemburger Straße 10, 13353 Berlin": null,
  "Berliner Kunstmarkt": null,
  "Berliner MieterGemeinschaft Sonnenallee 101 12045 Berlin Deutschland": {
   "address": "Sonnenallee 101, 12045 Neukölln",
@@ -1248,6 +1255,12 @@
   "bezirk": "Pankow",
   "lat": 52.5405661,
   "lng": 13.4030679
+ },
+ "Bernauer Straße/Ackerstraße Berlin Deutschland": {
+  "address": "Ackerstraße, 10115 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5351919,
+  "lng": 13.390533
  },
  "Bernkasteler Str 78, 13088 Berlin": {
   "address": "Bernkasteler Straße 78, 13088 Weißensee",
@@ -1544,6 +1557,13 @@
   "lat": 52.5200011,
   "lng": 13.3898465
  },
+ "Breisgauer Straße 1412, 14129 Berlin": {
+  "address": "Breisgauer Straße, 14129 Schlachtensee",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4380196,
+  "lng": 13.2156071
+ },
+ "Breisgauer Straße, Breisgauer Straße, 14129, Berlin": null,
  "Breite Str. 15, 13187 Berlin": {
   "address": "Breite Straße 15, 13187 Pankow",
   "bezirk": "Pankow",
@@ -2677,6 +2697,7 @@
   "lat": 52.5583231,
   "lng": 13.3921301
  },
+ "Freiheit Fünfzehn, Freiheit 15, 12555, Berlin": null,
  "Freiland Friedrich-Engels-Strasse 22 Berlin Deutschland": null,
  "Freiland Potsdam Friedrich-Engels-Strasse 22 14473 Potsdam Deutschland, Berlin": null,
  "Freilichtbühne Weißensee, Große Seestraße 10, 13086, Berlin": null,
@@ -3295,6 +3316,7 @@
   "lng": 13.3648356
  },
  "Haus der Kulturen der Welt, John-Forster-Dulles-Allee 10, 10557, Berlin": null,
+ "Haus der Statistik (Haus D) Otto-Braun-Str. 70/72 Berlin Deutschland": null,
  "Haus der Statistik, Otto-Braun-Straße 70-72, 10178 Berlin": null,
  "Haus der Visionäre, Eichenstraße 4A, 12435, Berlin": null,
  "Haus des Rundfunks, Masurenallee 8-14, 14057, Berlin": null,
@@ -3779,6 +3801,12 @@
  "JVB Moabit Turmstraße 10 10559 Berlin Deutschland": null,
  "JWP „MittenDrin“, Emil-Wendland-Platz 1 Neuruppin Deutschland, Berlin": null,
  "Jagdhausstraße 1448, 14480 Berlin": null,
+ "Jagdschloss Grunewald, Hüttenweg 100, 14193, Berlin": {
+  "address": "Hüttenweg 100, 14193 Grunewald",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4672167,
+  "lng": 13.2615891
+ },
  "Jagdschloss Stern, Jagdhausstraße, 14480, Potsdam, Berlin": null,
  "Jakobstraße 149, 10969 Berlin": {
   "address": "Alte Jakobstraße 149, 10969 Kreuzberg",
@@ -3878,6 +3906,12 @@
  "Jugendclub, Schloßstraße 9, 14059 Berlin": null,
  "Jugendhaus Königstadt Saarbrücker Str. 24 Deutschland, Berlin": null,
  "Jugendkulturzentrum M24 Mühlenstr.24, 13187 Berlin Deutschland": null,
+ "Jugendtreff Dosto, Berlin Deutschland": {
+  "address": "Breitscheidstraße 43c, 16321 Stadtkern",
+  "bezirk": null,
+  "lat": 52.6747171,
+  "lng": 13.5882401
+ },
  "Jugendzentrum DieLynar, Lynarstraße 14, 13353 Berlin": null,
  "Jules B-Part am Gleisdreieck Park, Luckenwalder Str. 6b, 10963, Berlin": null,
  "Juliette Dragon, Berlin": null,
@@ -5675,6 +5709,12 @@
   "lat": 52.5024767,
   "lng": 13.466302
  },
+ "Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin": {
+  "address": "Eisenbahnstraße 42-43, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5021661,
+  "lng": 13.4314886
+ },
  "Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin": null,
  "Marokkanische Botschaft, Niederwallstr. 39 10117 Berlin Deutschland": null,
  "Marrokanische Botschaft, Niederwallstraße 39, 10117 Berlin": null,
@@ -6491,6 +6531,12 @@
   "lat": 52.4928757,
   "lng": 13.3820025
  },
+ "Otto-Braun-Str. 70/72, Berlin": {
+  "address": "Otto-Braun-Straße, 10178 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5239419,
+  "lng": 13.4187267
+ },
  "Otto-Braun-Straße 70-72, 10178 Berlin": {
   "address": "Otto-Braun-Straße, 10178 Mitte",
   "bezirk": "Mitte",
@@ -6942,6 +6988,8 @@
  "RADAU, Schererstraße 8, 13347 Berlin": null,
  "RAUM Rungestr. 20 Berlin Deutschland": null,
  "RAW Friedrichshain Revaler Straße 99 10245 Berlin Deutschland": null,
+ "RAW- Lokschuppen + Astra Kulturhaus Berlin": null,
+ "RAW- Lokschuppen + Astra Kulturhaus, Berlin": null,
  "RBO - Inmitten gGmbH, Berlin": {
   "address": "Pfarrstraße, 10317 Rummelsburg",
   "bezirk": "Lichtenberg",
@@ -7092,6 +7140,7 @@
   "lat": 52.5000581,
   "lng": 13.4174433
  },
+ "Reichenberger Str. 63a (2. HH), Berlin-Kreuzberg": null,
  "Reichenberger Str. 63a (2. Hinterhof), Berlin": null,
  "Reichenberger Str. 63a (2. Hinterhof), Berlin-Kreuzberg": null,
  "Reichenberger Str. 63a, 10999 Berlin": {
@@ -8036,6 +8085,7 @@
   "lat": 52.5382108,
   "lng": 13.4126884
  },
+ "Schönhauser Allee 36, 10435 Berlin-Bezirk Pankow": null,
  "Schönhauser Allee 36, 10435 Prenzlauer Berg, Berlin": {
   "address": "Schönhauser Allee 36, 10435 Prenzlauer Berg",
   "bezirk": "Pankow",
@@ -8926,6 +8976,7 @@
  "Uferstudios: Uferstudio 4, Badstraße 41a, 13357, Berlin": null,
  "Under the raised train line, on the south side of Konnopke's Imbiss Schönhauser Allee 44b, Berlin": null,
  "Ungarische Botschaft, Unter den Linden 76, 10117 Berlin": null,
+ "Universität Potsdam - Campus Griebnitzsee, Haus 6, Saal H.08, Am Neuen Palais 10, 14469 Potsdam, Berlin": null,
  "Universitätsstr. 3b, 10117 Berlin": {
   "address": "Universitätsstraße 3b, 10117 Mitte",
   "bezirk": "Mitte",
@@ -9404,6 +9455,7 @@
   "lat": 52.4965286,
   "lng": 13.3543652
  },
+ "Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof, Berlin": null,
  "Wittenbergplatz, 10789 Berlin": {
   "address": "Wittenbergplatz, 10789 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",

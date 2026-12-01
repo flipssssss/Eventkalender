@@ -1,5 +1,6 @@
-entries: 9 | Events: 9
-  2026-12-01 19:00:00 | Drag (Queer) Speed-dating
+entries: 10 | Events: 10
+  2027-01-19 19:00:00 | Woher weiß ich was ich will?
+  2026-12-01 19:00:00 | Drag (Queer) Speed-dating CANCELLED
   2026-12-02 19:00:00 | Queers and Friends of a Certain (R)Age: a Menopause Exchange & Support Group
   2026-12-03 19:00:00 | Einführung in Japanese Rope Bondage
   2026-12-04 19:00:00 | "BUNNY WAR BÖSE" LESUNG VON LILLI LOGE

@@ -1,4 +1,4 @@
-event-blocks: 19 | Events: 19
+event-blocks: 21 | Events: 21
 
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->

@@ -1,49 +1,9 @@
-Teaser: 344 | Berlin: 58 | andere Städte: 286 | mit Beschreibung: 56 | letzter Termin: 2027-02-04 19:00:00
+Teaser: 125 | Berlin: 27 | andere Städte: 98 | mit Beschreibung: 22 | letzter Termin: 2027-03-12 16:30:45
 Monate:
-  aktuell: 235 Teaser, 235 neu, 2026-09-03 14:00:40 .. 2026-11-30 19:00:47 | https://www.rosalux.de/veranstaltungen
-  2026-12 POST: 82 Teaser, 80 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-01 POST: 23 Teaser, 23 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  aktuell: 89 Teaser, 89 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
+  2027-01 POST: 25 Teaser, 25 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-02 POST: 9 Teaser, 6 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2026-11-02 19:00:26 | Berlin | Alles meins?
-  2026-11-03 10:00:00 | Berlin | Wurde das einst „rote Berlin“ 1933 vom Faschismus zerschlagen?
-  2026-11-03 19:00:00 | Berlin | Bumerangeffekte. Russland, der Ukrainekrieg und die Folgen
-  2026-11-04 18:30:35 | Berlin | Solidarische Ökonomie: Gesellschaft verändern, nicht nur anders wirtschaften
-  2026-11-04 19:00:00 | Berlin | DDR-Philosophie 19451995. Vom Schließen und Aufstoßen der Fenster
-  2026-11-05 11:00:39 | Berlin | Filme gegen das Vergessen
-  2026-11-05 19:00:00 | Berlin | From the material intellect to ‘social virtuosity'
-  2026-11-06 18:00:33 | Berlin | Trending Now: The End of the World
-  2026-11-06 19:00:57 | Berlin | Israels Bumerangeffekt. Von der Besatzung zum Ende der Demokratie
-  2026-11-07 11:00:56 | Berlin | Umbau! IBA? In Berlin und Brandenburg
-  2026-11-09 18:00:27 | Berlin | Literarische Erinnerungsbilder
-  2026-11-10 10:00:00 | Berlin | Perspektiven Israels nach den Wahlen zur Knesset
-  2026-11-11 18:00:46 | Berlin | Nicht neutral - Politische Bildung für Demokratie und Pluralität
-  2026-11-11 20:00:46 | Berlin | Identitti
-  2026-11-12 18:00:09 | Berlin | „Die Rechte Indigener Völker schützen!“
-  2026-11-12 19:00:00 | Berlin | Der Fall August Hanning und die geplante BND-"Großreform"
-  2026-11-12 19:00:05 | Berlin | Hans Coppi jr.: „Annäherung an meine Eltern Hans und Hilde Coppi“
-  2026-11-16 18:30:00 | Berlin | Franz Kafka: Amerika (1927)
-  2026-11-16 19:00:10 | Berlin | Flexibel, prekär, unsichtbar: Arbeiten in der Plattformökonomie
-  2026-11-17 10:00:00 | Berlin | Die aktuelle Lage in Mittelosteuropa
-  2026-11-17 19:00:00 | Berlin | Ökologische Kapitalismuskritik ist nicht genug
-  2026-11-18 19:00:00 | Berlin | ABGESAGT: Deutsche in der Résistance
-  2026-11-18 19:00:49 | Berlin | „OP – Genova 2001“
-  2026-11-19 18:30:12 | Berlin | Socialism for Future
-  2026-11-19 19:00:00 | Berlin | Nicht wie Feuer und Wasser: Religiöse Sozialisten
-  2026-11-20 09:30:21 | Berlin | 5. Fachtag demokratische Wirtschaftsplanung
-  2026-11-20 18:00:00 | Berlin | Brechts Pinselknecht. Ein Brecht-Abend zu Ehren von Karl-Heinz Drescher
-  2026-11-23 18:30:09 | Berlin | Unternehmen in die Pflicht – in Deutschland, Europa und weltweit!
-  2026-11-23 20:00:00 | Berlin | “Was bedeutet für Dich Widerstand”. Eine Pasolini-Lektüre
-  2026-11-24 10:00:00 | Berlin | Justizirrtümer, Vertuschungen und Fehlurteile
-  2026-11-24 18:00:00 | Berlin | Fritz Cremer - Aufrecht!
-  2026-11-25 10:00:30 | Berlin | Femizide
-  2026-11-25 19:00:00 | Berlin | Zeitenwende 1956. Eine globale Revolte als Geburtsstunde der „Neuen Linken“
-  2026-11-25 19:00:00 | Berlin | Testlabore für Autoritarismus
-  2026-11-26 14:00:26 | Berlin | Mauerspringer und Tunnelgräber
-  2026-11-26 15:00:00 | Berlin | „Die Kinder von der Fischerinsel“: Andreas Ulrich begab sich auf eine Reise in…
-  2026-11-26 19:00:30 | Berlin | Keine mehr! Internationale Kämpfe gegen geschlechtsspezifische Gewalt
-  2026-11-27 10:00:00 | Berlin | Konferenz: Sex zwischen Befreiung und Verwertung
-  2026-11-27 19:00:00 | Berlin | Die Stunde der Vielen: Jean-Luc Mélenchon in Berlin
-  2026-11-30 18:00:02 | Berlin | Wie konnte das geschehen? Deutschland 1933 bis 1945
+  2027-03 POST: 6 Teaser, 5 neu, 2027-02-25 12:00:18 .. 2027-03-20 10:00:08 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte
   2026-12-04 19:00:05 | Berlin | Postsowjetischer (Anti-)Imperialismus
@@ -54,11 +14,20 @@ Monate:
   2026-12-10 18:00:11 | Berlin | Antifaschismus postmigrantisch – Für eine politische Bildung auf der Höhe der…
   2026-12-11 11:00:16 | Berlin | Europäisches Forum – Berlin 2026
   2026-12-11 15:45:32 | Berlin | Reproduktive Gerechtigkeit im autoritären Kapitalismus?
+  2026-12-12 10:00:00 | Berlin | Auftakt zur Antiquarischen Buchwoche
   2026-12-12 12:30:00 | Berlin | Symposium 70 Jahre Marx-Engels-Werke
   2026-12-12 17:00:32 | Berlin | Erinnern heißt Verbünden
   2026-12-14 18:30:00 | Berlin | Guilia Caminito: Das Wasser des Sees ist niemals süß (2022)
   2026-12-14 19:00:00 | Berlin | Dem Protest Flügel verleihen!
+  2026-12-15 16:00:00 | Berlin | Antiquarische Buchwoche
+  2026-12-16 16:00:00 | Berlin | Antiquarische Buchwoche
+  2026-12-17 16:00:00 | Berlin | Antiquarische Buchwoche
+  2026-12-18 16:00:00 | Berlin | Antiquarische Buchwoche
   2026-09-21 18:00:33 | Berlin | Artists Against the Bomb
   2027-01-19 10:00:00 | Berlin | Militarisierung unseres Gesundheitswesens. Was heißt das eigentlich?
   2027-01-19 19:00:41 | Berlin | Buchpremiere: David Roussets „Die Tage unseres Todes“
+  2027-01-26 10:00:00 | Berlin | Kriegstüchtigkeit und Sozialkahlschlag
+  2027-01-27 19:00:00 | Berlin | The Automaton and the Real: Navigating Exocapitalism, Accelerationism, and…
   2027-02-04 19:00:00 | Berlin | Material und Materialismus. Der Streit in der KPD über eine marxistische…
+  2027-03-02 18:30:51 | Berlin | Erziehung zur Grausamkeit
+  2027-03-12 16:30:45 | Berlin | Kämpfe um Krankenhäuser

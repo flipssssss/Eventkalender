@@ -702,6 +702,7 @@
  },
  "Amtsgericht Tiergarten Turmstr. 91 10559 Berlin Deutschland": null,
  "Amtsgericht Tiergarten Turmstr. 91 10559, 10559 Berlin": null,
+ "Amtsgericht Tiergarten, Saal A571, Turmstraße 91, 10559 Berlin": null,
  "Amtsgericht Tiergarten, Saal A671, 3. Etage, Turmstraße 91, 10559 Berlin": null,
  "Amtsgericht Tiergarten, Saal A672, Turmstraße 91, 10559 Berlin": null,
  "Amtsgericht Tiergarten, Saal A820, Turmstraße 91, 10559 Berlin": null,
@@ -1511,6 +1512,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5128209,
   "lng": 13.4551231
+ },
+ "Boyberry, Berlin": {
+  "address": "Motzstraße 19, 10777 Schöneberg",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4980199,
+  "lng": 13.3493684
  },
  "Brandenburg Deutschland, Berlin": null,
  "Brandenburg, Berlin": {
@@ -6141,6 +6148,12 @@
   "lat": 52.501549,
   "lng": 13.4225232
  },
+ "Naunynstraße 60, 10997 Berlin": {
+  "address": "Naunynstraße, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5024453,
+  "lng": 13.4192415
+ },
  "Naunynstraße 72, 10997 Berlin": {
   "address": "Naunynstraße 72, 10997 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -8405,6 +8418,12 @@
  },
  "Spätverkauf L5 Lenaustr. 5 12047 Berlin Deutschland": null,
  "St. Nikolai Kirche, Reformationsplatz 1, 13597, Berlin": null,
+ "Staatsoper Unter den Linden, Berlin": {
+  "address": "Unter den Linden 7, 10117 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5167029,
+  "lng": 13.3947383
+ },
  "Staatsoper Unter den Linden, Unter den Linden 7, 10117, Berlin": {
   "address": "Unter den Linden 7, 10117 Mitte",
   "bezirk": "Mitte",
@@ -9117,6 +9136,7 @@
  "Vor der Amerika-Gedenkbibliothek, Blücherplatz 1, 10961 Berlin": null,
  "Vor der Amerika-Gedenkbibliothek, Eva-Mamlok-Platz (ehemals Blücherplatz), 10961 Berlin": null,
  "Vor der BHT-Mensa, Luxemburger Straße 9, 13353 Berlin": null,
+ "Vor der R94, Rigaer Straße 94, 10247 Berlin": null,
  "Vorm Gecekondu, Admiralstraße 1-2, 10999 Berlin": null,
  "Vorplatz der Volkshochschule Baumschulenweg und Kirche zum Vaterhaus, Baumschulenstraße 80, 12437, Berlin": null,
  "WABE (Interimsspielstätte), Schönfließer Straße 7, 10439, Berlin": null,
@@ -9312,6 +9332,12 @@
   "lat": 52.5313623,
   "lng": 13.3296189
  },
+ "Wiener Str. 14, 10999 Berlin": {
+  "address": "Wiener Straße 14, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4981221,
+  "lng": 13.4285668
+ },
  "Wiener Str. 20, 10999 Berlin": {
   "address": "Wiener Straße 20, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -9454,6 +9480,12 @@
   "bezirk": "Tempelhof-Schöneberg",
   "lat": 52.4965286,
   "lng": 13.3543652
+ },
+ "Wintergarten Varieté Berlin": {
+  "address": "Potsdamer Straße 96, 10785 Tiergarten",
+  "bezirk": "Mitte",
+  "lat": 52.5021802,
+  "lng": 13.364582
  },
  "Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof, Berlin": null,
  "Wittenbergplatz, 10789 Berlin": {
@@ -9752,6 +9784,12 @@
   "bezirk": "Tempelhof-Schöneberg",
   "lat": 52.4877321,
   "lng": 13.3619986
+ },
+ "donaustr. 79 12043 berlin": {
+  "address": "Donaustraße 79, 12043 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.478241,
+  "lng": 13.442865
  },
  "e_0000000833-loc_bbfest Berlin": null,
  "e_0000000833-loc_bbfest, Berlin": null,

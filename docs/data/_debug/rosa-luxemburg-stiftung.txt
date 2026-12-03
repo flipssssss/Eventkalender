@@ -1,8 +1,8 @@
-Teaser: 125 | Berlin: 27 | andere Städte: 98 | mit Beschreibung: 22 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 130 | Berlin: 28 | andere Städte: 102 | mit Beschreibung: 23 | letzter Termin: 2027-03-12 16:30:45
 Monate:
-  aktuell: 89 Teaser, 89 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
-  2027-01 POST: 25 Teaser, 25 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-02 POST: 9 Teaser, 6 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  aktuell: 90 Teaser, 90 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
+  2027-01 POST: 28 Teaser, 28 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-02 POST: 10 Teaser, 7 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-03 POST: 6 Teaser, 5 neu, 2027-02-25 12:00:18 .. 2027-03-20 10:00:08 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte
@@ -24,6 +24,7 @@ Monate:
   2026-12-17 16:00:00 | Berlin | Antiquarische Buchwoche
   2026-12-18 16:00:00 | Berlin | Antiquarische Buchwoche
   2026-09-21 18:00:33 | Berlin | Artists Against the Bomb
+  2027-01-12 18:30:24 | Berlin | Der Kampf gegen die Apartheid in Südafrika
   2027-01-19 10:00:00 | Berlin | Militarisierung unseres Gesundheitswesens. Was heißt das eigentlich?
   2027-01-19 19:00:41 | Berlin | Buchpremiere: David Roussets „Die Tage unseres Todes“
   2027-01-26 10:00:00 | Berlin | Kriegstüchtigkeit und Sozialkahlschlag

@@ -1,29 +1,5 @@
-event-blocks: 21 | Events: 21
+event-blocks: 20 | Events: 20
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Dienstag, 1. Dez. 21:00
-  </div>
-  <div class="event-title">
-   FLINTA*- Abend mit Vela
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/FLINTA_Abend_2026_12_01.jpg"/>
-  </div>
-  <div class="event-description">
-   Rhythm is a dancer, a trip, a therapy, love, dream, idea and pure life-energy, and tapping into this current is what VELA is aiming for with their sets.
-Tonight in Olfe expect a vinyl set, from trip-hop, through uk- and us-breaks, to house and electro-trash
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -76,6 +52,31 @@ Tonight in Olfe expect a vinyl set, from trip-hop, through uk- and us-breaks, to
  <div class="event-row-2">
   <div class="event-image">
    <img alt="" src="ProgrammFotos/Shambhu_2026_12_05.jpg"/>
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Sonntag, 6. Dez. 19:00
+  </div>
+  <div class="event-title">
+   Hidden Questions
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Hidden_Questions_2026_12_06.jpg"/>
+  </div>
+  <div class="event-description">
+   Celebrating one year of Hidden Questions and Arabic Queer Pop, this evening brings together queer musicians, DJs, friends and collaborators from Berlin?s music scene.
+
+With DJ sets by Spoke, DJ Latin Chat and Furia Mistica, alongside live music and video screenings by OMAR KTD, the gathering creates space for connection, exchange and new encounters ? celebrating the diversity and energy of queer music.
   </div>
  </div>
 </div>

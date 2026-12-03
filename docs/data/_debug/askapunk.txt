@@ -1,31 +1,31 @@
-API-Events: 54 | übernommen: 54
-  2026-12-02 17:45:00 | None | Punkfilmfest Berlin - day 1 at Lichtblick Kino #punkfilmfestberlin
+API-Events: 62 | übernommen: 62
   2026-12-02 17:45:00 | None | 🌈13. Punkfilmfest Berlin (Lichtblick Kino, Schokoladen, Syndikat, Cafe Lutetia) #berlinpunk
-  2026-12-02 19:00:00 | Soul/Funk | SABA LOU (bln, garage / r'n'b / soul / songwriter) Rec Release!
   2026-12-03 18:00:00 | None | Punkfilmfest Berlin - day 2 at Lichtblick Kino (Prenzlauer Berg) and Cafe Lutetia (Spandau)
   2026-12-03 18:30:00 | None | SMELLSCAPE (punk movie) + shorts: Hardcore will never die; Whole Cookie; Savage Beat; Call The Plumber at Lichtblick Kino
   2026-12-03 19:00:00 | Punk | THE WANTS (post-punk, nyc) & SCHNALLO (wave, bln)
   2026-12-03 20:00:00 | Jazz | Decolonoize presents Otis Mensah with Astan KA & Juss Mills at 90mil
   2026-12-04 19:00:00 | Punk | Grindfest Berlin Warm Up Show
-  2026-12-04 19:00:00 | Punk | Punkfilmfest Berlin - day 3 (Konzert at Schokoladen) - Bei Bedarf (punkrock / Berlin) + Pornobalken (punk / MV)
-  2026-12-04 19:00:00 | Metal | 100 Jahre Voltron mit Android Empire | Voltron | Treedeon | Schwärze
-  2026-12-04 19:00:00 | None | Bei Bedarf + Pornobalken
   2026-12-04 19:00:00 | None | MISSRATENE TÖCHTER + KRINSCH
+  2026-12-04 19:00:00 | None | Bei Bedarf + Pornobalken
+  2026-12-04 19:00:00 | Punk | Punkfilmfest Berlin - day 3 (Konzert at Schokoladen) - Bei Bedarf (punkrock / Berlin) + Pornobalken (punk / MV)
   2026-12-04 19:00:00 | Punk | COLLAPS + SABOTAGE
+  2026-12-04 19:00:00 | Metal | 100 Jahre Voltron mit Android Empire | Voltron | Treedeon | Schwärze
   2026-12-04 20:00:00 | Metal | DEATH 'N' THRASH
   2026-12-05 15:00:00 | None | Punkfimfest Berlin - day 4 at Lichtblick Kino
   2026-12-05 16:45:00 | None | Short Movie Session II (inkl. Q+A) + 🎼KreuzCassidy - Live Acoustic Set  at Lichtblick Kino Berlin
   2026-12-05 19:00:00 | None | TAKESHI'S CASHEW | Planet Odyssey 64 Tour | NEUE ZUKUNFT - Berlin
   2026-12-05 19:00:00 | Punk | Urban Explorer - Blitzeinbruch, Annexation, Fear Connection, Assi Assassin
   2026-12-05 19:00:00 | None | SCHWINDEL + TRIBES OF THE CITY
+  2026-12-05 19:30:00 | Electro | CONCERT № 4
   2026-12-05 20:00:00 | Punk | 100000 Tonnen Kruppstahl + 30000 Monkeys (BEL) + Borders Down
   2026-12-05 20:00:00 | Punk | Kommando Marlies + The Love Rockets
   2026-12-05 20:00:00 | Punk | DACHSHUND (U.K.) + SWORN LIARS (HB) + GAZEBO (IL)
+  2026-12-05 21:00:00 | Punk | THE ACT
   2026-12-06 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-06 16:00:00 | None | Punkfilmfest Berlin - day 5 at Lichtblick Kino
+  2026-12-06 17:00:00 | None | messy xmas art market + music performance
   2026-12-06 19:00:00 | Metal | Senser (UK) live @ Cassiopeia, Berlin
   2026-12-07 18:00:00 | Punk | Punkfilmfest Berlin - day 6
   2026-12-08 19:00:00 | Punk | Punkfilmfest Berlin  -day 7 at Schokoladen with ANTILLECTUAL (NL) + GOOD VIEWS, BAD NEWS (BLN)
   2026-12-08 20:00:00 | None | Eine Merry F%&#$ing PunkRock Weihnachtsgeschichte
   2026-12-09 19:00:00 | Punk | LEMONGRAB + CV VISION + BLITZER
-  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft

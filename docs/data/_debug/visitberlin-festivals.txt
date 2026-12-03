@@ -8,7 +8,6 @@ Seiten:
 Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 11:00:00
 
   2026-09-19 10:00:00 → 2026-12-05 10:00:00 | Arminiusmarkthalle, Arminiusstraße 2-6, 10551, Berlin | Makers Market Moabit
-  2026-11-16 00:00:00 → None | Haus der Berliner Festspiele, Schaperstraße 24, 10719, Berlin | Performing Arts Season
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
@@ -25,3 +24,4 @@ Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 11:00:00
   2026-12-04 16:00:00 → 2026-12-06 14:00:00 | Freiheit Fünfzehn, Freiheit 15, 12555, Berlin | Weihnachtsmarkt in der freiheit fünfzehn in Köpenick
   2026-12-04 16:00:00 → 2026-12-06 16:00:00 | Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof | Winter am THF: Wintermarkt - 04.-06.12
   2026-12-05 11:00:00 → 2026-12-06 11:00:00 | Jagdschloss Grunewald, Hüttenweg 100, 14193, Berlin | Märchenhafter Weihnachtsmarkt
+  2026-12-05 11:00:00 → 2028-12-02 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge

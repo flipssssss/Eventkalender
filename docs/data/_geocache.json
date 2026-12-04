@@ -5351,6 +5351,12 @@
   "lng": 13.4616719
  },
  "Lu & Feli, Berlin": null,
+ "Lu, Berlin": {
+  "address": "Berliner Platz, 23560 Sankt Jürgen",
+  "bezirk": null,
+  "lat": 53.8512594,
+  "lng": 10.6824811
+ },
  "Luckenwalder Str. 6b, 10963 Berlin": {
   "address": "Luckenwalder Straße 6b, 10963 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",

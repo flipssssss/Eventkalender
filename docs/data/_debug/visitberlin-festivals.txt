@@ -16,9 +16,9 @@ Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 11:00:00
   2026-11-26 14:00:00 → 2026-12-06 14:00:00 | Verschiedene Orte, Berlin | AROUND THE WORLD IN 14 FILMS
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-11-27 19:00:00 → 2026-12-04 10:00:00 | Kunsthaus Lempertz Berlin, Poststraße 21, 10178, Berlin | LEMPERTZ ART TO GO
+  2026-11-28 11:00:00 → 2026-12-13 11:00:00 | Späth'sche Baumschulen, Späthstraße 81, 12437, Berlin | Weihnachtsmarkt in den Späth'schen Baumschulen
   2026-12-01 19:30:00 → 2026-12-11 21:30:00 | Babylon, Rosa-Luxemburg-Straße, 10178, Berlin | SAN SEBASTIÁN @ BABYLON
   2026-12-02 20:00:00 → 2026-12-04 20:00:00 | silent green Kulturquartier, Gerichtstraße 35, 13347, Berlin | BEAM SPLITTER x XIU XIU present: DEDICATED PLAY FESTIVAL
-  2026-12-03 17:00:00 → 2026-12-17 17:00:00 | Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin | 1. Merry Street Food Thursday / Was kocht die Welt zu Weihnachten
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
   2026-12-04 16:00:00 → None | Breisgauer Straße, Breisgauer Straße, 14129, Berlin | Advent im Kiez
   2026-12-04 16:00:00 → 2026-12-06 14:00:00 | Freiheit Fünfzehn, Freiheit 15, 12555, Berlin | Weihnachtsmarkt in der freiheit fünfzehn in Köpenick

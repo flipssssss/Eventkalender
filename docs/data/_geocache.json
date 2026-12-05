@@ -294,6 +294,7 @@
   "lat": 52.5134702,
   "lng": 13.3262548
  },
+ "20nine30 studio @ Ölberg-Kirche, Paul-Lincke-Ufer 29, 10999 Berlin": null,
  "23-26.12, Berlin": null,
  "3 Kinos, Berlin": null,
  "32-16-8 (Kiezkneipe) Perleberger Straße 58a 10559 Berlin Deutschland": null,
@@ -979,6 +980,12 @@
   "lng": 13.4114358
  },
  "Babylonia Cuvrystr. 20-23 2. Hinterhof im Kerngehäuse, 1. Stock 10999 Berlin Deutschland": null,
+ "Backsteinboot, Eiswerderstraße 18, 13585, Berlin": {
+  "address": "Eiswerderstraße 18, 13585 Hakenfelde",
+  "bezirk": "Spandau",
+  "lat": 52.547993,
+  "lng": 13.2196295
+ },
  "Badensche Str. 29, 10715 Berlin": {
   "address": "Badensche Straße 29, 10715 Wilmersdorf",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -1163,6 +1170,7 @@
   "lat": 52.503379,
   "lng": 13.3386522
  },
+ "Berlin Community Chapel, Hüttenweg 46, 14195, Berlin": null,
  "Berlin Deutschland": {
   "address": "Berlin",
   "bezirk": null,
@@ -1788,6 +1796,12 @@
   "lat": 52.4962066,
   "lng": 13.365417
  },
+ "Bürknerstraße 12, 12047 Berlin": {
+  "address": "Bürknerstraße 12, 12047 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.493179,
+  "lng": 13.4231127
+ },
  "C+ Bakery, Berlin": {
   "address": "Falckensteinstraße 35, 10997 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -1994,6 +2008,7 @@
   "lat": 52.5327745,
   "lng": 13.4069122
  },
+ "Choriner Straße 10, 10119 Berlin ℹ FLINTA* Personen und Kinder sind willkommen!": null,
  "Christinenstraße 18, 10119 Berlin": {
   "address": "Christinenstraße 18, 10119 Prenzlauer Berg",
   "bezirk": "Pankow",
@@ -2804,6 +2819,7 @@
   "lat": 52.5485624,
   "lng": 13.3522707
  },
+ "Georg-von-Raus-Hauch, Bethaniendamm 26, 10997 Berlin": null,
  "Georgenstraße 199, 10117 Mitte, Berlin": {
   "address": "Georgenstraße 199, 10117 Mitte",
   "bezirk": "Mitte",
@@ -2889,6 +2905,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4919487,
   "lng": 13.3889569
+ },
+ "Gneisenaustraße 44/45, 10961 Berlin": {
+  "address": "Gneisenaustraße, 10961 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4929825,
+  "lng": 13.3879665
  },
  "Goerzallee 189, 14167 Berlin": {
   "address": "Goerzallee 189-223, 14167 Lichterfelde",
@@ -3672,6 +3694,12 @@
   "lng": 13.5212776
  },
  "Hönower Straße 30 10318, 10318 Berlin": null,
+ "Hüttenweg 46, 14195 Berlin": {
+  "address": "Hüttenweg 46, 14195 Dahlem",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4560518,
+  "lng": 13.2667173
+ },
  "IDA Nowhere Donaustr. 79 Berlin Deutschland": {
   "address": "Donaustraße 79, 12043 Neukölln",
   "bezirk": "Neukölln",
@@ -6726,6 +6754,12 @@
   "lat": 52.4937932,
   "lng": 13.4296611
  },
+ "Paul-Lincke-Ufer 29, 10999 Berlin": {
+  "address": "Paul-Lincke-Ufer 29, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4947752,
+  "lng": 13.4265477
+ },
  "Paula Panke, Schulstraße 25, 13187 Berlin Anfahrt: U2, S2, S8, S26, S85, Tram 50, M1, Bus 155, 250, 255, X54 Pankow": null,
  "Peppi Guggenheim, Weichselstrasse 7, 12043, Berlin": {
   "address": "Weichselstraße 7, 12043 Neukölln",
@@ -7002,6 +7036,7 @@
   "lng": 13.3754837
  },
  "Quälgeist, Lankwitzer Straße 42/43, 12107 Berlin": null,
+ "R100 Project Space Alt-Stralau 68, 10245 Berlin Gelände neue Zukunft 10245 Deutschland": null,
  "R94 (Klingeln bei Kadterschmiede), Rigaer Straße 94, 10247 Berlin": null,
  "R94, Rigaer Straße 94, Friedrichshain 10247 Berlin Deutschland": null,
  "RADAU, Schererstraße 8, 13347 Berlin": null,
@@ -8208,6 +8243,12 @@
   "bezirk": "Mitte",
   "lat": 52.5338932,
   "lng": 13.3365293
+ },
+ "Silent Green Kulturquartier, Gerichtstraße 35, 13347, Berlin": {
+  "address": "Gerichtstraße 35, 13347 Wedding",
+  "bezirk": "Mitte",
+  "lat": 52.5456853,
+  "lng": 13.36649
  },
  "Silvio Meier Straße, Berlin": {
   "address": "Silvio-Meier-Straße, 10247 Friedrichshain",
@@ -9577,6 +9618,7 @@
  },
  "XXL – Berlin Pornokino & Sexshop": null,
  "XXL – Berlin, Pornokino & Sexshop": null,
+ "YUMMY Vintage – Berlin Neukölln, Bürknerstraße 12, 12047, Berlin": null,
  "Yaam (an der Schillingbrücke) An der Schillingbrücke 3 Berlin": {
   "address": "An der Schillingbrücke 3, 10243 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",

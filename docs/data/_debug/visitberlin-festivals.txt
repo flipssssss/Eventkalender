@@ -1,27 +1,25 @@
 Liste: https://www.visitberlin.de/de/veranstaltungskalender-berlin?cat%5B0%5D=9312&cat%5B1%5D=9782&keys=&date_between%5Bmin%5D=&date_between%5Bmax%5D=&district=All&items_per_page=21
-Event-Links: 18 | Events: 18
+Event-Links: 16 | Events: 16
 
 Seiten:
-  page=0: 18 Links, 18 neu
+  page=0: 16 Links, 16 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 11:00:00
+Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 13:00:00
 
   2026-09-19 10:00:00 → 2026-12-05 10:00:00 | Arminiusmarkthalle, Arminiusstraße 2-6, 10551, Berlin | Makers Market Moabit
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
   2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
-  2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
-  2026-11-26 14:00:00 → 2026-12-06 14:00:00 | Verschiedene Orte, Berlin | AROUND THE WORLD IN 14 FILMS
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
-  2026-11-27 19:00:00 → 2026-12-04 10:00:00 | Kunsthaus Lempertz Berlin, Poststraße 21, 10178, Berlin | LEMPERTZ ART TO GO
   2026-11-28 11:00:00 → 2026-12-13 11:00:00 | Späth'sche Baumschulen, Späthstraße 81, 12437, Berlin | Weihnachtsmarkt in den Späth'schen Baumschulen
-  2026-12-01 19:30:00 → 2026-12-11 21:30:00 | Babylon, Rosa-Luxemburg-Straße, 10178, Berlin | SAN SEBASTIÁN @ BABYLON
-  2026-12-02 20:00:00 → 2026-12-04 20:00:00 | silent green Kulturquartier, Gerichtstraße 35, 13347, Berlin | BEAM SPLITTER x XIU XIU present: DEDICATED PLAY FESTIVAL
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-04 16:00:00 → None | Breisgauer Straße, Breisgauer Straße, 14129, Berlin | Advent im Kiez
-  2026-12-04 16:00:00 → 2026-12-06 14:00:00 | Freiheit Fünfzehn, Freiheit 15, 12555, Berlin | Weihnachtsmarkt in der freiheit fünfzehn in Köpenick
-  2026-12-04 16:00:00 → 2026-12-06 16:00:00 | Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof | Winter am THF: Wintermarkt - 04.-06.12
   2026-12-05 11:00:00 → 2026-12-06 11:00:00 | Jagdschloss Grunewald, Hüttenweg 100, 14193, Berlin | Märchenhafter Weihnachtsmarkt
   2026-12-05 11:00:00 → 2028-12-02 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
+  2026-12-05 12:00:00 → None | Backsteinboot, Eiswerderstraße 18, 13585, Berlin | BACKSTEINBOOT Kunstmarkt
+  2026-12-05 12:00:00 → None | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | Radical Christmas Market
+  2026-12-05 12:00:00 → 2026-12-06 12:00:00 | Silent Green Kulturquartier, Gerichtstraße 35, 13347, Berlin | silent green Winterfest 2026
+  2026-12-05 12:00:00 → 2026-12-06 12:00:00 | Silent Green Kulturquartier, Gerichtstraße 35, 13347, Berlin | Sonic Matters VII – Independent Label Market
+  2026-12-05 12:00:00 → None | Berlin Community Chapel, Hüttenweg 46, 14195, Berlin | Vorweihnachtliche Begegnungen in Berlin-Dahlem
+  2026-12-05 13:00:00 → None | YUMMY Vintage – Berlin Neukölln, Bürknerstraße 12, 12047, Berlin | YUMMY Vintage Special

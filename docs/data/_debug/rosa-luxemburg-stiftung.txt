@@ -1,9 +1,9 @@
-Teaser: 134 | Berlin: 28 | andere Städte: 106 | mit Beschreibung: 23 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 135 | Berlin: 29 | andere Städte: 106 | mit Beschreibung: 24 | letzter Termin: 2027-03-12 16:30:45
 Monate:
   aktuell: 92 Teaser, 92 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
   2027-01 POST: 30 Teaser, 30 neu, 2026-09-21 18:00:33 .. 2027-01-30 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-02 POST: 10 Teaser, 7 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-03 POST: 6 Teaser, 5 neu, 2027-02-25 12:00:18 .. 2027-03-20 10:00:08 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-03 POST: 7 Teaser, 6 neu, 2027-02-25 12:00:18 .. 2027-03-20 10:00:08 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte
   2026-12-04 19:00:05 | Berlin | Postsowjetischer (Anti-)Imperialismus
@@ -30,5 +30,6 @@ Monate:
   2027-01-26 10:00:00 | Berlin | Kriegstüchtigkeit und Sozialkahlschlag
   2027-01-27 19:00:00 | Berlin | The Automaton and the Real: Navigating Exocapitalism, Accelerationism, and…
   2027-02-04 19:00:00 | Berlin | Material und Materialismus. Der Streit in der KPD über eine marxistische…
+  2027-03-01 19:00:00 | Berlin | Deutsche in der Résistance
   2027-03-02 18:30:51 | Berlin | Erziehung zur Grausamkeit
   2027-03-12 16:30:45 | Berlin | Kämpfe um Krankenhäuser

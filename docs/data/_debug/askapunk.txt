@@ -1,21 +1,14 @@
-API-Events: 59 | übernommen: 59
+API-Events: 52 | übernommen: 52
   2026-12-02 17:45:00 | None | 🌈13. Punkfilmfest Berlin (Lichtblick Kino, Schokoladen, Syndikat, Cafe Lutetia) #berlinpunk
-  2026-12-04 19:00:00 | None | Bei Bedarf + Pornobalken
-  2026-12-04 19:00:00 | Punk | Grindfest Berlin Warm Up Show
-  2026-12-04 19:00:00 | Punk | Punkfilmfest Berlin - day 3 (Konzert at Schokoladen) - Bei Bedarf (punkrock / Berlin) + Pornobalken (punk / MV)
-  2026-12-04 19:00:00 | Punk | COLLAPS + SABOTAGE
-  2026-12-04 19:00:00 | Metal | 100 Jahre Voltron mit Android Empire | Voltron | Treedeon | Schwärze
-  2026-12-04 19:00:00 | None | MISSRATENE TÖCHTER + KRINSCH
-  2026-12-04 20:00:00 | Metal | DEATH 'N' THRASH
   2026-12-05 15:00:00 | None | Punkfimfest Berlin - day 4 at Lichtblick Kino
   2026-12-05 16:45:00 | None | Short Movie Session II (inkl. Q+A) + 🎼KreuzCassidy - Live Acoustic Set  at Lichtblick Kino Berlin
+  2026-12-05 19:00:00 | Punk | Urban Explorer - Blitzeinbruch, Annexation, Fear Connection, Assi Assassin
   2026-12-05 19:00:00 | None | SCHWINDEL + TRIBES OF THE CITY
   2026-12-05 19:00:00 | None | TAKESHI'S CASHEW | Planet Odyssey 64 Tour | NEUE ZUKUNFT - Berlin
-  2026-12-05 19:00:00 | Punk | Urban Explorer - Blitzeinbruch, Annexation, Fear Connection, Assi Assassin
   2026-12-05 19:30:00 | Electro | CONCERT № 4
   2026-12-05 20:00:00 | Punk | 100000 Tonnen Kruppstahl + 30000 Monkeys (BEL) + Borders Down
-  2026-12-05 20:00:00 | Punk | DACHSHUND (U.K.) + SWORN LIARS (HB) + GAZEBO (IL)
   2026-12-05 20:00:00 | Punk | Kommando Marlies + The Love Rockets
+  2026-12-05 20:00:00 | Punk | DACHSHUND (U.K.) + SWORN LIARS (HB) + GAZEBO (IL)
   2026-12-05 21:00:00 | Punk | THE ACT
   2026-12-06 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-06 16:00:00 | None | Punkfilmfest Berlin - day 5 at Lichtblick Kino
@@ -26,6 +19,13 @@ API-Events: 59 | übernommen: 59
   2026-12-08 20:00:00 | None | Eine Merry F%&#$ing PunkRock Weihnachtsgeschichte
   2026-12-09 19:00:00 | Punk | LEMONGRAB + CV VISION + BLITZER
   2026-12-09 19:30:00 | None | CURSED OPTICS VOL4
-  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft
-  2026-12-10 19:00:00 | Punk | MASCHINENTEUFEL #1
   2026-12-10 19:00:00 | Punk | Im Anschluss presents: Solarbär + Raubwürger + La Haine + DJs
+  2026-12-10 19:00:00 | Techno | KONTRAVOID + SPIKE HELLIS + NATION UNREST + SHADOWPLAY
+  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft
+  2026-12-10 19:00:00 | Punk | INFANT SANCHOS / DIE FARCE DIE
+  2026-12-10 19:00:00 | None | Eine Merry F%&#$ing PunkRock Weihnachtsgeschichte
+  2026-12-10 19:00:00 | Punk | MASCHINENTEUFEL #1
+  2026-12-11 18:30:00 | Punk | Motörcat + Guts Pie Earshot + Voyage Gold
+  2026-12-11 19:00:00 | None | BLUTEN + Support
+  2026-12-11 20:00:00 | Punk | HOSE presents: Ostseetraum, Tiny Doris, Zweilaster
+  2026-12-12 18:30:00 | Punk | MTTM - Live in Berlin (Post-Punk / Dark-Wave)

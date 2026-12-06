@@ -1598,6 +1598,12 @@
   "lng": 13.2952584
  },
  "Breite Straße 11, 14943 Luckenwalde Gemeinsame, Berlin": null,
+ "Breite Straße, Breite Straße, 13187, Berlin": {
+  "address": "Breite Straße 2A, 13187 Pankow",
+  "bezirk": "Pankow",
+  "lat": 52.5721724,
+  "lng": 13.4136939
+ },
  "Breitenbachplatz 12, 14195 Berlin": {
   "address": "Breitenbachplatz 12, 14195 Dahlem",
   "bezirk": "Steglitz-Zehlendorf",
@@ -1777,6 +1783,12 @@
   "lng": 13.4490605
  },
  "Böhmische Str. 46, 12055 Berlin-Neuköln": null,
+ "Bölschestraße 69, 12587 Berlin": {
+  "address": "Bölschestraße 69, 12587 Friedrichshagen",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4563346,
+  "lng": 13.6257043
+ },
  "Börnestraße 1308, 13086 Berlin": {
   "address": "Börnestraße, 13086 Weißensee",
   "bezirk": "Pankow",
@@ -2009,6 +2021,12 @@
   "lng": 13.4069122
  },
  "Choriner Straße 10, 10119 Berlin ℹ FLINTA* Personen und Kinder sind willkommen!": null,
+ "Choriner Straße 10, 10119 Prenzlauer Berg, Berlin": {
+  "address": "Choriner Straße 10, 10119 Prenzlauer Berg",
+  "bezirk": "Mitte",
+  "lat": 52.5327745,
+  "lng": 13.4069122
+ },
  "Christinenstraße 18, 10119 Berlin": {
   "address": "Christinenstraße 18, 10119 Prenzlauer Berg",
   "bezirk": "Pankow",
@@ -2500,6 +2518,12 @@
   "lat": 52.499513,
   "lng": 13.4427102
  },
+ "Falckensteinstraße, 10997 Kreuzberg, Berlin": {
+  "address": "Falckensteinstraße, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4973307,
+  "lng": 13.4411769
+ },
  "Familienzentrum Weit.Blick, Berlin": null,
  "Fargo Berlin, Grünberger Straße 77, 10245 Berlin": null,
  "Fargo Grünberger Straße 77 Berlin Deutschland": {
@@ -2547,6 +2571,12 @@
  "Felix & Noemi, Berlin": null,
  "Felix Ruckert, Berlin": null,
  "Feministisches Zentrum Paula Panke Schulstraße 12 13187 Berlin Deutschland": null,
+ "Festsaal Kreuzberg, Am Flutgraben 2, 12435, Berlin": {
+  "address": "Am Flutgraben 2, 12435 Alt-Treptow",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4968232,
+  "lng": 13.4515556
+ },
  "Festsaal Kreuzberg, Berlin": {
   "address": "Am Flutgraben 2, 12435 Alt-Treptow",
   "bezirk": "Treptow-Köpenick",
@@ -2650,6 +2680,12 @@
   "lng": 13.5300088
  },
  "Frank-Zappa-Straße 19, 12681 Berlin": {
+  "address": "Frank-Zappa-Straße 19,20, 12681 Marzahn",
+  "bezirk": "Marzahn-Hellersdorf",
+  "lat": 52.5373536,
+  "lng": 13.5300088
+ },
+ "Frank-Zappa-Straße 19, 12681 Berlin, Deutschland": {
   "address": "Frank-Zappa-Straße 19,20, 12681 Marzahn",
   "bezirk": "Marzahn-Hellersdorf",
   "lat": 52.5373536,
@@ -2911,6 +2947,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4929825,
   "lng": 13.3879665
+ },
+ "Gneisenaustraße, 10961 Kreuzberg, Berlin": {
+  "address": "Gneisenaustraße, 10961 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4912895,
+  "lng": 13.3958247
  },
  "Goerzallee 189, 14167 Berlin": {
   "address": "Goerzallee 189-223, 14167 Lichterfelde",
@@ -4360,6 +4402,7 @@
   "lat": 52.5206816,
   "lng": 13.423045
  },
+ "Kino Union Friedrichshagen, Bölschestraße 69, 12587, Berlin": null,
  "Kino Zukunft, Berlin": {
   "address": "Kynaststraße, 10245 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -4423,6 +4466,7 @@
   "lat": 52.4904917,
   "lng": 13.4314456
  },
+ "Kleine Galerie Neukladow, Neukladower Allee 9, 14089, Berlin": null,
  "Klick Kino, Windscheidstr. 19 10627 Berlin Deutschland": null,
  "Klik e. V., Torstraße 210, 10115 Berlin": null,
  "Klingerstraße 1243, 12435 Berlin": {
@@ -5078,6 +5122,12 @@
  "Lavinia, Berlin": null,
  "Lawede Bülowstr. 39 10783 Berlin Deutschland": null,
  "Lehderstrasse 74, 13086 Berlin": {
+  "address": "Lehderstraße 74, 13086 Weißensee",
+  "bezirk": "Pankow",
+  "lat": 52.5508391,
+  "lng": 13.435867
+ },
+ "Lehderstraße 74, 13086 Berlin": {
   "address": "Lehderstraße 74, 13086 Weißensee",
   "bezirk": "Pankow",
   "lat": 52.5508391,
@@ -6240,6 +6290,12 @@
  "Neptunbrunnen, Rathausstraße 1, 10178 Berlin": null,
  "Neue Republik Reger Bouchestraße A 79 12435 Berlin Deutschland": null,
  "Neue Zukunft Alt-Strahlau 68 10245 Berlin Deutschland": null,
+ "Neukladower Allee 9, 14089 Berlin": {
+  "address": "Neukladower Allee 9, 14089 Kladow",
+  "bezirk": "Spandau",
+  "lat": 52.4589654,
+  "lng": 13.156629
+ },
  "Neurotitan Rosenthaler Str. 39 10178 Berlin Deutschland": {
   "address": "Rosenthaler Straße 39, 10178 Mitte",
   "bezirk": "Mitte",
@@ -6759,6 +6815,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4947752,
   "lng": 13.4265477
+ },
+ "Paul-Lincke-Ufer 29, 10999 Kreuzberg, Berlin": {
+  "address": "Paul-Lincke-Ufer 29, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4947993,
+  "lng": 13.4266308
  },
  "Paula Panke, Schulstraße 25, 13187 Berlin Anfahrt: U2, S2, S8, S26, S85, Tram 50, M1, Bus 155, 250, 255, X54 Pankow": null,
  "Peppi Guggenheim, Weichselstrasse 7, 12043, Berlin": {
@@ -8578,6 +8640,7 @@
  "Stressfaktor Berlin": null,
  "Stressfaktor Berlin Deutschland": null,
  "Studio Börne, Börnestraße, 13086 Berlin, Deutschland, Börnestraße, 13086, Berlin": null,
+ "Studio Weißensee, Lehderstraße 74, 13086, Berlin": null,
  "Subversiv Brunnenstr. 7 HH 10119 Berlin Deutschland": null,
  "Subversiv, Brunnenstraße 7, 10119 Berlin": null,
  "Supamolly Jessnerstr. 41 10247 Berlin Deutschland": {

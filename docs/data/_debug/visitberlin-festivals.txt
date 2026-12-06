@@ -5,21 +5,21 @@ Seiten:
   page=0: 16 Links, 16 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-09-19 10:00:00 … 2026-12-05 13:00:00
+Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-06 12:00:00
 
-  2026-09-19 10:00:00 → 2026-12-05 10:00:00 | Arminiusmarkthalle, Arminiusstraße 2-6, 10551, Berlin | Makers Market Moabit
+  2026-03-29 09:00:00 → 2026-12-20 09:00:00 | Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin | Antikmarkt am Ostbahnhof
+  2026-04-12 09:00:00 → 2026-12-13 09:00:00 | S-Bahnhof Friedrichshagen, Dahlwitzer Landstraße, Berlin | Flohmarkt Friedrichshagen
+  2026-05-24 09:00:00 → 2026-12-20 09:00:00 | Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin | Flohmarkt Friedrichshagen - Trödelkultur par excellence
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
-  2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
-  2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-11-28 11:00:00 → 2026-12-13 11:00:00 | Späth'sche Baumschulen, Späthstraße 81, 12437, Berlin | Weihnachtsmarkt in den Späth'schen Baumschulen
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
   2026-12-05 11:00:00 → 2026-12-06 11:00:00 | Jagdschloss Grunewald, Hüttenweg 100, 14193, Berlin | Märchenhafter Weihnachtsmarkt
-  2026-12-05 11:00:00 → 2028-12-02 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
-  2026-12-05 12:00:00 → None | Backsteinboot, Eiswerderstraße 18, 13585, Berlin | BACKSTEINBOOT Kunstmarkt
-  2026-12-05 12:00:00 → None | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | Radical Christmas Market
   2026-12-05 12:00:00 → 2026-12-06 12:00:00 | Silent Green Kulturquartier, Gerichtstraße 35, 13347, Berlin | silent green Winterfest 2026
-  2026-12-05 12:00:00 → 2026-12-06 12:00:00 | Silent Green Kulturquartier, Gerichtstraße 35, 13347, Berlin | Sonic Matters VII – Independent Label Market
-  2026-12-05 12:00:00 → None | Berlin Community Chapel, Hüttenweg 46, 14195, Berlin | Vorweihnachtliche Begegnungen in Berlin-Dahlem
-  2026-12-05 13:00:00 → None | YUMMY Vintage – Berlin Neukölln, Bürknerstraße 12, 12047, Berlin | YUMMY Vintage Special
+  2026-12-06 10:00:00 → 2026-12-06 17:00:00 | Breite Straße, Breite Straße, 13187, Berlin | Flohmarkt Pankow
+  2026-12-06 11:00:00 → 2026-12-20 11:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 3. Merry Weihnachtsmarkt / Ho-Ho-Ho, What a Weihnachtsmarkt
+  2026-12-06 11:00:00 → None | Kino Union Friedrichshagen, Bölschestraße 69, 12587, Berlin | Plakate Flohmarkt
+  2026-12-06 11:00:00 → None | Kleine Galerie Neukladow, Neukladower Allee 9, 14089, Berlin | Weihnachtlicher Kunstbasar
+  2026-12-06 12:00:00 → None | Festsaal Kreuzberg, Am Flutgraben 2, 12435, Berlin | 24. Japanmarkt Berlin
+  2026-12-06 12:00:00 → None | Studio Weißensee, Lehderstraße 74, 13086, Berlin | BASAR ADVENT OPEN STUDIO Weissensee

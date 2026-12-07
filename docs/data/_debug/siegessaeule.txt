@@ -1,5 +1,4 @@
-Tage: 30 | Events (vor Dedup): 115 | mit Venue: 68 | via r.jina.ai
-2026-12-06: 8 Events
+Tage: 30 | Events (vor Dedup): 105 | mit Venue: 66 | via r.jina.ai
 2026-12-07: 4 Events
 2026-12-08: 3 Events
 2026-12-09: 4 Events
@@ -7,7 +6,7 @@ Tage: 30 | Events (vor Dedup): 115 | mit Venue: 68 | via r.jina.ai
 2026-12-11: 6 Events
 2026-12-12: 8 Events
 2026-12-13: 4 Events
-2026-12-14: 4 Events
+2026-12-14: FEHLER 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2026-12-14
 2026-12-15: 3 Events
 2026-12-16: 3 Events
 2026-12-17: 4 Events
@@ -26,6 +25,7 @@ Tage: 30 | Events (vor Dedup): 115 | mit Venue: 68 | via r.jina.ai
 2026-12-30: 3 Events
 2026-12-31: 3 Events
 2027-01-01: 4 Events
-2027-01-02: 0 Events
-2027-01-03: 1 Events
-2027-01-04: 2 Events
+2027-01-02: 2 Events
+2027-01-03: 2 Events
+2027-01-04: 1 Events
+2027-01-05: 0 Events

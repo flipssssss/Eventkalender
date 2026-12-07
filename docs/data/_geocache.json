@@ -288,6 +288,12 @@
   "lat": 52.6908773,
   "lng": 13.5823608
  },
+ "16348 Berlin": {
+  "address": "Berlin",
+  "bezirk": null,
+  "lat": 52.5173885,
+  "lng": 13.3951309
+ },
  "2 Kinos, Berlin": {
   "address": "Straße des 17. Juni 136, 10623 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -1491,6 +1497,12 @@
   "lat": 52.5029601,
   "lng": 13.3907772
  },
+ "Bouchéstraße 12, 12435 Berlin": {
+  "address": "Bouchéstraße 12, 12435 Alt-Treptow",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4932175,
+  "lng": 13.4484393
+ },
  "Boxhagener Platz (Friedrichshain) Berlin Deutschland": {
   "address": "Boxhagener Platz, Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -2486,6 +2498,12 @@
   "lng": 13.4402215
  },
  "FMP1, Franz-Mehring-Platz 1, Friedrichshain, Berlin, Germany 10243 Berlin Deutschland": null,
+ "FSK Kino, Segitzdamm 2, 10969 Berlin": {
+  "address": "Segitzdamm 2, 10969 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5015261,
+  "lng": 13.4145507
+ },
  "FSV Hansa 07, Berlin": {
   "address": "Wrangelstraße 98, 10997 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -2900,6 +2918,12 @@
   "lat": 52.4922165,
   "lng": 13.4359064
  },
+ "Glogauer Straße 19A, 10999 Berlin": {
+  "address": "Glogauer Straße 19a, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4920828,
+  "lng": 13.4362588
+ },
  "Gneisenaustr 2a, Berlin": {
   "address": "Gneisenaustraße 2a, 10961 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -3216,6 +3240,7 @@
   "lng": 13.4023418
  },
  "Hall im Mauerpark, Bernauer Straße 53, 13355 Berlin": null,
+ "Halle 20, Bouchéstraße 12, 12435 Berlin": null,
  "Hallesches Haus, Berlin": {
   "address": "Tempelhofer Ufer 1, 10961 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -3589,6 +3614,7 @@
  },
  "Hind-Rajab-Platz (ehem. Hermannplatz), 12049 Berlin": null,
  "Hinterhof 1, 10967 Berlin": null,
+ "Hiram Haus Neudorf e. V., Neudörfchen 2, 16348, Wandlitz, Berlin": null,
  "Hochstädter Straße 10A, Berlin": {
   "address": "Hochstädter Straße 10a, 13347 Wedding",
   "bezirk": "Mitte",
@@ -4672,6 +4698,12 @@
   "lng": 13.407825
  },
  "Kriminal Gericht Moabit (Turmstraße 91) Turmstraße 91 Berlin Deutschland": null,
+ "Kriminalgericht Moabit, Turmstr. 91, 10559 Berlin": {
+  "address": "Turmstraße 91, 10559 Moabit",
+  "bezirk": "Mitte",
+  "lat": 52.5259741,
+  "lng": 13.3540779
+ },
  "Kronprinzessinnenweg 5, 14109 Berlin": {
   "address": "Kronprinzessinnenweg, 14109 Wannsee",
   "bezirk": "Steglitz-Zehlendorf",
@@ -5532,6 +5564,7 @@
   "lng": 13.4038997
  },
  "MAGICUM - Berlin Magic Museum, Große Hamburger Straße 17, 10115, Berlin": null,
+ "MEQAM Kulturraum, Ritterlandweg 31, 13409 Berlin": null,
  "MS Goldberg am Bhf Wannsee, Kronprinzessinnenweg 5–6\nBrücke 1, 14109, Berlin": null,
  "MS Goldberg am Wannsee, Kronprinzessinnenweg 5–6 |\nBrücke 1, 14109, Berlin": null,
  "MS Goldberg, Havelufer\nDischinger Brücke, 13581, Berlin": null,
@@ -6713,6 +6746,7 @@
   "lat": 52.5583368,
   "lng": 13.3846017
  },
+ "PA58, Prinzenallee 58 (Hinterhof), 13359 Berlin": null,
  "PA58, Prinzenallee 58, 13359 Berlin": {
   "address": "Prinzenallee 58, 13359 Gesundbrunnen",
   "bezirk": "Mitte",
@@ -6905,6 +6939,12 @@
  },
  "Pickle Bar, Berlin": null,
  "Piekfeiner Laden - Hausprojekt Wönnichstr. 103 Berlin Deutschland": null,
+ "Pirata Patata Kohlfurter Str. 33 10999 Berlin Deutschland": {
+  "address": "Regina-Jonas-Straße 33, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4971895,
+  "lng": 13.4169637
+ },
  "Pirata Patata Pirata Patata, Kohlfurter Str. 33 10999 Berlin Deutschland": null,
  "Planetarium Berlin": {
   "address": "Munsterdamm, 12169 Steglitz",
@@ -7430,6 +7470,7 @@
   "lat": 52.4901081,
   "lng": 13.3929406
  },
+ "Rigaer 94 & Kadterschmiede, Rigaer Straße 94, 10247 Berlin": null,
  "Rigaer 94 Berlin Deutschland": {
   "address": "Rigaer Straße 94, 10247 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -7523,6 +7564,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5002391,
   "lng": 13.4230764
+ },
+ "Ritterlandweg 31, 13409 Berlin": {
+  "address": "Ritterlandweg 31, 13409 Reinickendorf",
+  "bezirk": "Reinickendorf",
+  "lat": 52.5607767,
+  "lng": 13.3730106
  },
  "Robert Havemann Saal im Haus der Demokratie und Menschenrechte Greifswalder Straße 4 Robert Havemann Saal 10405 Berlin Deutschland": null,
  "Robert-W.-Kempner-Straße 6, 14167 Berlin": {
@@ -7672,6 +7719,12 @@
   "lat": 52.4878456,
   "lng": 13.4336098
  },
+ "S Charlottenburg, Berlin": {
+  "address": "Stuttgarter Platz, 10627 Charlottenburg",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.5044566,
+  "lng": 13.3029063
+ },
  "S Gesundbrunnen Berlin Deutschland": {
   "address": "Behmstraße, 13357 Gesundbrunnen",
   "bezirk": "Mitte",
@@ -7809,6 +7862,12 @@
  },
  "Salon Franz Mehring Platz 1 10243 Berlin Deutschland": null,
  "Salon am Moritzplatz, Oranienstraße 58, 10969 Berlin": null,
+ "Salzufer 6, 10587 Berlin": {
+  "address": "Salzufer 6, 10587 Charlottenburg",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.516004,
+  "lng": 13.3278615
+ },
  "Sama32 Samariterstr. 32 10247 Berlin Deutschland": {
   "address": "Samariterstraße 32, 10247 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -8640,6 +8699,7 @@
  "Stressfaktor Berlin": null,
  "Stressfaktor Berlin Deutschland": null,
  "Studio Börne, Börnestraße, 13086 Berlin, Deutschland, Börnestraße, 13086, Berlin": null,
+ "Studio Mittagstisch, Glogauer Straße 19A, 10999, Berlin": null,
  "Studio Weißensee, Lehderstraße 74, 13086, Berlin": null,
  "Subversiv Brunnenstr. 7 HH 10119 Berlin Deutschland": null,
  "Subversiv, Brunnenstraße 7, 10119 Berlin": null,
@@ -9436,6 +9496,7 @@
   "lat": 52.5262536,
   "lng": 13.4122498
  },
+ "Whitecliffe University of Applied Sciences, Salzufer 6, 10587, Berlin": null,
  "Wiclefstraße 32, 10551 Moabit, Berlin": {
   "address": "Wiclefstraße 32, 10551 Moabit",
   "bezirk": "Mitte",

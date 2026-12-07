@@ -1,30 +1,5 @@
-event-blocks: 19 | Events: 19
+event-blocks: 18 | Events: 18
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Sonntag, 6. Dez. 19:00
-  </div>
-  <div class="event-title">
-   Hidden Questions
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/Hidden_Questions_2026_12_06.jpg"/>
-  </div>
-  <div class="event-description">
-   Celebrating one year of Hidden Questions and Arabic Queer Pop, this evening brings together queer musicians, DJs, friends and collaborators from Berlin?s music scene.
-
-With DJ sets by Spoke, DJ Latin Chat and Furia Mistica, alongside live music and video screenings by OMAR KTD, the gathering creates space for connection, exchange and new encounters ? celebrating the diversity and energy of queer music.
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -83,3 +58,22 @@ With DJ sets by Spoke, DJ Latin Chat and Furia Mistica, alongside live music and
   </div>
   <div class="event-description">
    Multifaceted artist miro von emerged from Berlin nightlife, driven by cathartic dance floor experiences and desire to create space where the curious ones can wander. Genre-fluid, miro is elegantly gliding between three distinct yet overlapping worlds: their vamp ballroom sound - a seductive blend of dark wave, dark disco and electro; dance-inducing grooves and cosmic soundscapes rooted in techno and bass; and the psychedelic tenderness of their ambi(ent)-(down)tempo explorations, always summoning
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Samstag, 12. Dez. 21:00
+  </div>
+  <div class="event-title">
+   Spit'n'Sawdust
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Spit_n_Sawdust_2026_12_12.jpg"/>
+  </div>
+ </div>
+</div>

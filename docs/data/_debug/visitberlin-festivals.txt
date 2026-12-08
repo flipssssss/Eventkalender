@@ -14,10 +14,10 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-11 18:00:00
   2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
   2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
+  2026-11-27 14:00:00 → 2026-12-20 11:00:00 | Schloss und Gutshof Britz, Alt-Britz 73, 12359, Berlin | Nordische Märchenweihnacht
   2026-12-01 19:30:00 → 2026-12-11 21:30:00 | Babylon, Rosa-Luxemburg-Straße, 10178, Berlin | SAN SEBASTIÁN @ BABYLON
   2026-12-03 17:00:00 → 2026-12-17 17:00:00 | Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin | 1. Merry Street Food Thursday / Was kocht die Welt zu Weihnachten
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-07 20:00:00 → None | Philharmonie, Großer Saal, Herbert-von-Karajan-Straße 1, 10785, Berlin | ZeitenKlänge Musikfestival
   2026-12-09 18:30:00 → None | Liebermann-Villa, Colomierstraße 3, 14109, Berlin | „Weihnukka“-Fest
   2026-12-11 15:00:00 → None | Hiram Haus Neudorf e. V., Neudörfchen 2, 16348, Wandlitz | 3. Scheunenweihnacht am Hiram Haus auf Gut Neudorf
   2026-12-11 16:00:00 → None | Whitecliffe University of Applied Sciences, Salzufer 6, 10587, Berlin | Whitecliffe Winter Night Market

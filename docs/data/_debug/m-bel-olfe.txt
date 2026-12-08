@@ -1,4 +1,4 @@
-event-blocks: 18 | Events: 18
+event-blocks: 22 | Events: 22
 
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
@@ -48,7 +48,7 @@ event-blocks: 18 | Events: 18
    Freitag, 11. Dez. 22:00
   </div>
   <div class="event-title">
-   MIRO
+   Miro Von
   </div>
  </div>
  <!-- Zeile 2: Bild + Beschreibung -->
@@ -57,7 +57,7 @@ event-blocks: 18 | Events: 18
    <img alt="" src="ProgrammFotos/MIRO_2026_12_11.jpg"/>
   </div>
   <div class="event-description">
-   Multifaceted artist miro von emerged from Berlin nightlife, driven by cathartic dance floor experiences and desire to create space where the curious ones can wander. Genre-fluid, miro is elegantly gliding between three distinct yet overlapping worlds: their vamp ballroom sound - a seductive blend of dark wave, dark disco and electro; dance-inducing grooves and cosmic soundscapes rooted in techno and bass; and the psychedelic tenderness of their ambi(ent)-(down)tempo explorations, always summoning
+   Multifaceted artist miro von emerged from Berlin nightlife, driven by cathartic dance floor experiences and desire to create space where the curious ones can wander. Genre-fluid, miro is elegantly gliding between three distinct yet overlapping worlds: their vamp ballroom sound - a seductive blend of dark wave, dark disco and electro; dance-inducing grooves and cosmic soundscapes rooted in techno and bass; and the psychedelic tenderness of their ambi(ent)-(down)tempo explorations, always summo
 
 ----
 <div class="event-block">

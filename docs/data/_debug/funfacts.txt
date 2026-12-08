@@ -1,4 +1,4 @@
-Titel: 13 | Berlin: 0 | andere Städte: 13
+Titel: 16 | Berlin: 0 | andere Städte: 16
 
 KEINE EVENTS ERKANNT -- Struktur des 1. Titels:
   Titel-Text: 'Das große FUN FACTS Jahresfinale | BERLIN'

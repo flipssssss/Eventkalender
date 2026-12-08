@@ -1915,6 +1915,12 @@
   "lat": 52.4997694,
   "lng": 13.3923025
  },
+ "Café Madame, Mehringplatz 10, 10969 Berlin": {
+  "address": "Mehringplatz 10, 10969 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4997694,
+  "lng": 13.3923025
+ },
  "Café Madia, Lindenstraße 47, 14467 Potsdam, Berlin": null,
  "Café Maggie Frankfurter Allee 205 10365 Berlin Deutschland": {
   "address": "Frankfurter Allee 205, 10365 Lichtenberg",
@@ -2355,6 +2361,12 @@
   "bezirk": "Marzahn-Hellersdorf",
   "lat": 52.4834778,
   "lng": 13.5800458
+ },
+ "Eichenstraße, 12435 Alt-Treptow, Berlin": {
+  "address": "Eichenstraße, 12435 Alt-Treptow",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4950142,
+  "lng": 13.4533893
  },
  "Eiertanz, Admiralstraße 17, 10999 Berlin": null,
  "Eisenacher Straße 13, 10777 Schöneberg, Berlin": {
@@ -4412,6 +4424,12 @@
   "lat": 52.4783548,
   "lng": 13.4463995
  },
+ "Kiezladen, Sonnenallee 154, 12059 Berlin": {
+  "address": "Sonnenallee 154, 12059 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.4783548,
+  "lng": 13.4463995
+ },
  "Kiezraum Dragoner Areal, Mehringdamm, 10963 Berlin": null,
  "Kiezraum auf dem Dragoner-Areal Berlin": null,
  "Kiezraum auf dem Dragoner-Areal Berlin Deutschland": null,
@@ -6012,6 +6030,7 @@
   "lat": 52.4918919,
   "lng": 13.3890768
  },
+ "Mehringhof, Gneisenaustr. 2a, 10961, Berlin": null,
  "Mehringhof, Gneisenaustraße 2a, 10961 Berlin": null,
  "Mehringplatz 10, 10969 Kreuzberg, Berlin": {
   "address": "Mehringplatz 10, 10969 Kreuzberg",
@@ -6138,6 +6157,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5036623,
   "lng": 13.4107479
+ },
+ "Motzstraße 19, 10777 Schöneberg, Berlin": {
+  "address": "Motzstraße 19, 10777 Schöneberg",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4979722,
+  "lng": 13.3492092
  },
  "Motzstraße 25, 10777 Schöneberg, Berlin": {
   "address": "Motzstraße 25, 10777 Schöneberg",
@@ -6418,6 +6443,12 @@
   "lng": 13.3527258
  },
  "Nollendorfplatz 5, 10777 Berlin, Germany": {
+  "address": "Nollendorfplatz 5, 10777 Schöneberg",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4989399,
+  "lng": 13.3527048
+ },
+ "Nollendorfplatz 5, 10777 Schöneberg, Berlin": {
   "address": "Nollendorfplatz 5, 10777 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",
   "lat": 52.4989399,
@@ -7451,6 +7482,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5061505,
   "lng": 13.4599879
+ },
+ "Ribnitzer Straße 1B, 13051 Neu-Hohenschönhausen, Berlin": {
+  "address": "Ribnitzer Straße 1b, 13051 Neu-Hohenschönhausen",
+  "bezirk": "Lichtenberg",
+  "lat": 52.5719117,
+  "lng": 13.5025393
  },
  "Richard-Wagner-Straße 5, 10585 Berlin, Germany": {
   "address": "Richard-Wagner-Straße 5, 10585 Charlottenburg",

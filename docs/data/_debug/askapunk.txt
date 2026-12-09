@@ -1,17 +1,12 @@
-API-Events: 56 | übernommen: 56
-  2026-12-02 17:45:00 | None | 🌈13. Punkfilmfest Berlin (Lichtblick Kino, Schokoladen, Syndikat, Cafe Lutetia) #berlinpunk
-  2026-12-08 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
-  2026-12-08 19:00:00 | Punk | Punkfilmfest Berlin  -day 7 at Schokoladen with ANTILLECTUAL (NL) + GOOD VIEWS, BAD NEWS (BLN)
-  2026-12-08 20:00:00 | None | Eine Merry F%&#$ing PunkRock Weihnachtsgeschichte
-  2026-12-09 19:00:00 | Punk | LEMONGRAB + CV VISION + BLITZER
+API-Events: 52 | übernommen: 52
   2026-12-09 19:30:00 | None | CURSED OPTICS VOL4
   2026-12-10 18:00:00 | Metal | HELL FUCKIN' YEAH + BLÜST + SCHWÄRZE @ Orwo 104
-  2026-12-10 19:00:00 | Punk | Im Anschluss presents: Solarbär + Raubwürger + La Haine + DJs
-  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft
+  2026-12-10 19:00:00 | Techno | KONTRAVOID + SPIKE HELLIS + NATION UNREST + SHADOWPLAY
   2026-12-10 19:00:00 | None | Eine Merry F%&#$ing PunkRock Weihnachtsgeschichte
   2026-12-10 19:00:00 | Punk | MASCHINENTEUFEL #1
-  2026-12-10 19:00:00 | Techno | KONTRAVOID + SPIKE HELLIS + NATION UNREST + SHADOWPLAY
   2026-12-10 19:00:00 | Punk | INFANT SANCHOS / DIE FARCE DIE
+  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft
+  2026-12-10 19:00:00 | Punk | Im Anschluss presents: Solarbär + Raubwürger + La Haine + DJs
   2026-12-11 15:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
   2026-12-11 18:30:00 | Punk | Motörcat + Guts Pie Earshot + Voyage Gold
   2026-12-11 19:00:00 | None | BLUTEN + Support
@@ -20,8 +15,8 @@ API-Events: 56 | übernommen: 56
   2026-12-11 21:00:00 | Punk | duesenjaeger + Tremors
   2026-12-12 11:45:00 | None | Queer Tours for All! - Plänterwald
   2026-12-12 18:30:00 | Punk | MTTM - Live in Berlin (Post-Punk / Dark-Wave)
-  2026-12-12 19:00:00 | None | The Butlers, The Hotknives, Offbeat Affair anschl. DJ Skalex
   2026-12-12 19:00:00 | Electro | Die Wilde Jagd, Love-Songs live at Neue Zukunft, Berlin
+  2026-12-12 19:00:00 | None | The Butlers, The Hotknives, Offbeat Affair anschl. DJ Skalex
   2026-12-12 19:30:00 | Punk | KRAUTFUZZ feat. PYROLATOR & AIDAN BAKER
   2026-12-12 20:00:00 | None | azzacov / emes / Plastic Bags for Helmets / Older Friends (SOLI FOR CASA KUÀ)
   2026-12-12 21:00:00 | None | Rock élégant tape release party w/Jejeje
@@ -29,3 +24,8 @@ API-Events: 56 | übernommen: 56
   2026-12-14 19:00:00 | None | WEIRD BLOOM (IT) – Bubble Trouble Tour + LOVNIS + CHICOS DE NAZCA
   2026-12-15 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-17 19:00:00 | Punk | David J (Bauhaus / Love & Rockets) with special guests: Paul Wallfisch (ex-Swans) Aintsaint and Kristof Hahn at Frannz
+  2026-12-17 20:00:00 | None | SUPER KONSOLEN KNEIPE - Round 2
+  2026-12-18 15:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
+  2026-12-18 19:00:00 | None | LOSER YOUTH + Support
+  2026-12-19 16:00:00 | Punk | Køpi Dismas Flohmarkt!
+  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless

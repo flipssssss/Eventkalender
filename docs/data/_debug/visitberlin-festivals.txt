@@ -1,15 +1,14 @@
 Liste: https://www.visitberlin.de/de/veranstaltungskalender-berlin?cat%5B0%5D=9312&cat%5B1%5D=9782&keys=&date_between%5Bmin%5D=&date_between%5Bmax%5D=&district=All&items_per_page=21
-Event-Links: 16 | Events: 16
+Event-Links: 17 | Events: 17
 
 Seiten:
-  page=0: 16 Links, 16 neu
+  page=0: 17 Links, 17 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-11 18:00:00
+Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-12 11:00:00
 
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
-  2026-11-17 13:00:00 → 2026-12-16 13:00:00 | Stadtteilbibliothek Buch, Wiltbergstraße 21, 13125, Berlin | Frauen Workshops
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
   2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
   2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
@@ -23,3 +22,5 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-11 18:00:00
   2026-12-11 16:00:00 → None | Whitecliffe University of Applied Sciences, Salzufer 6, 10587, Berlin | Whitecliffe Winter Night Market
   2026-12-11 16:00:00 → 2026-12-13 16:00:00 | Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof | Winter am THF: Wintermarkt - 11.-13.12.
   2026-12-11 18:00:00 → 2026-12-12 12:00:00 | Studio Mittagstisch, Glogauer Straße 19A, 10999, Berlin | Copmeifyoucan Weihnachtsmarkt
+  2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
+  2026-12-12 11:00:00 → 2026-12-13 11:00:00 | Keramik-Museum Berlin, Schustehrustraße 13, 10585, Berlin | Benefiz-Keramik-Trödel

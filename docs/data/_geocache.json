@@ -324,6 +324,7 @@
   "lat": 52.4883316,
   "lng": 13.4297305
  },
+ "AHA-Berlin e. V.": null,
  "AK Zwangsarbeit Ludwigsfelde, Berlin": null,
  "AL.Berlin Skalitzer Straße 114, Hinterhaus 10999 Berlin Deutschland": null,
  "AMT, Berlin": {
@@ -1427,6 +1428,12 @@
   "bezirk": "Neukölln",
   "lat": 52.4311705,
   "lng": 13.4121199
+ },
+ "BlueMax Theater, Berlin": {
+  "address": "Marlene-Dietrich-Platz 4, 10785 Tiergarten",
+  "bezirk": "Mitte",
+  "lat": 52.506926,
+  "lng": 13.3733397
  },
  "Blücherplatz (Kreuzberg) Berlin Deutschland": {
   "address": "Blücherplatz, 10961 Kreuzberg",
@@ -3892,6 +3899,7 @@
   "lat": 52.5275532,
   "lng": 13.3723203
  },
+ "Iranische Botschaft, Podbielskiallee 67, 14195 Berlin": null,
  "Italienische Botschaft, Hiroshimastraße 1, 10785 Berlin": {
   "address": "Hiroshimastraße 1, 10785 Tiergarten",
   "bezirk": "Mitte",
@@ -4360,6 +4368,7 @@
  "Kastanienkeller Kastanienallee 85 HH 10435 Berlin Deutschland": null,
  "Keimzelle, Rigaer Straße 94, 10247 Berlin": null,
  "Kerala Space, Berlin": null,
+ "Keramik-Museum Berlin, Schustehrustraße 13, 10585, Berlin": null,
  "Kesselhaus in der KulturBrauerei, Knaackstraße 97, 10435, Berlin": null,
  "Kiehnwerderallee 2, 12437 Berlin": {
   "address": "Kiehnwerderallee 2, 12437 Plänterwald",
@@ -4870,6 +4879,12 @@
   "bezirk": "Lichtenberg",
   "lat": 52.4881732,
   "lng": 13.5339889
+ },
+ "Köpenicker Str. 137, 10179 Berlin": {
+  "address": "Köpenicker Straße 137, 10179 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5077022,
+  "lng": 13.4260264
  },
  "Köpenicker Str. 137, 10179 Berlin, Germany": {
   "address": "Köpenicker Straße 137, 10179 Mitte",
@@ -5727,12 +5742,19 @@
   "lat": 52.4746587,
   "lng": 13.4520113
  },
+ "Marheinekeplatz 1096, 10961 Berlin": {
+  "address": "Marheinekeplatz, 10961 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4891497,
+  "lng": 13.3943454
+ },
  "Marheinekeplatz 10961 Berlin": {
   "address": "Marheinekeplatz, 10961 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4891497,
   "lng": 13.3943454
  },
+ "Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin": null,
  "Maria-Rimkus-Haus, Berlin": {
   "address": "Am Gemeindepark, 12249 Lankwitz",
   "bezirk": "Steglitz-Zehlendorf",
@@ -6151,6 +6173,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4992754,
   "lng": 13.4194716
+ },
+ "Monster Ronson's Ichiban Karaoke, Berlin": {
+  "address": "Warschauer Straße 34, 10243 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5051922,
+  "lng": 13.448422
  },
  "Moritzplatz, 10969 Berlin": {
   "address": "Prinzenstraße, 10969 Kreuzberg",
@@ -7022,6 +7050,12 @@
  },
  "Plänterwald entrance at the corner of Bulgarische Str. & Neue Krugallee, Berlin": null,
  "Plänterwald entrance at the corner of Bulgarische Str. & Neue Krugallee., Berlin": null,
+ "Podbielskiallee 67, 14195 Berlin": {
+  "address": "Podbielskiallee 67, 14195 Dahlem",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4609514,
+  "lng": 13.2999621
+ },
  "Poststraße 21, 10178 Berlin": {
   "address": "Poststraße 21,22, 10178 Mitte",
   "bezirk": "Mitte",
@@ -7389,6 +7423,12 @@
   "bezirk": "Mitte",
   "lat": 52.5475885,
   "lng": 13.3683614
+ },
+ "Remi, Berlin": {
+  "address": "Torstraße 48, 10119 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5283411,
+  "lng": 13.4104587
  },
  "Remise der Wilma19 Magdalenenstr. 19 (Lichtenberg): Berlin Deutschland": null,
  "Remise, Magdalenenstraße 19, 10365 Berlin": null,
@@ -8203,6 +8243,7 @@
   "lat": 52.5082395,
   "lng": 13.479132
  },
+ "Schustehrustraße 13, 10585 Berlin": null,
  "Schwartzsche Villa, Grunewaldstraße 55, 12165, Berlin": {
   "address": "Grunewaldstraße 55, 12165 Steglitz",
   "bezirk": "Steglitz-Zehlendorf",

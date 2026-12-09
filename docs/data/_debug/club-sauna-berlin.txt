@@ -1,4 +1,4 @@
-Events: 9
+Events: 24
   2026-12-09 17:30:00 | gender mix
   2026-12-10 17:30:00 | foam sweat
   2026-12-11 17:30:00 | flinta sweat
@@ -8,3 +8,18 @@ Events: 9
   2026-12-18 17:30:00 | flinta sweat
   2026-12-19 17:30:00 | Gender Mix – Couples Edition
   2026-12-30 20:00:00 | Play! by Bearhood Berlin
+  2027-01-06 17:30:00 | gender mix
+  2027-01-07 17:30:00 | tin* sweat
+  2027-01-08 17:30:00 | flinta sweat
+  2027-01-09 17:30:00 | gender mix
+  2027-01-13 17:30:00 | gender mix
+  2027-01-14 17:30:00 | foam sweat
+  2027-01-15 17:30:00 | flinta sweat
+  2027-01-16 17:30:00 | gender mix
+  2027-01-20 17:30:00 | gender mix
+  2027-01-21 17:30:00 | puppy sweat
+  2027-01-22 17:30:00 | flinta sweat
+  2027-01-27 17:30:00 | gender mix
+  2027-01-28 17:30:00 | TIN* & Friends
+  2027-01-29 17:30:00 | flinta sweat
+  2027-01-30 17:30:00 | Gender Mix – Couples Edition

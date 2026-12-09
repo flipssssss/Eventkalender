@@ -1,6 +1,6 @@
 URL: https://bdsm-berlin.de/kalender/
   HTTP-Status: 200
-  HTML-Länge: 421292 Zeichen
+  HTML-Länge: 421302 Zeichen
   JSON-LD vorhanden: True
   Events gefunden: 37
   Mögliche Programm-Unterseiten:

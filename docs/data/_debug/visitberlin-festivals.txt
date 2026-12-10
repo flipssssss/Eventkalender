@@ -17,10 +17,10 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-12 11:00:00
   2026-12-01 19:30:00 → 2026-12-11 21:30:00 | Babylon, Rosa-Luxemburg-Straße, 10178, Berlin | SAN SEBASTIÁN @ BABYLON
   2026-12-03 17:00:00 → 2026-12-17 17:00:00 | Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin | 1. Merry Street Food Thursday / Was kocht die Welt zu Weihnachten
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-09 18:30:00 → None | Liebermann-Villa, Colomierstraße 3, 14109, Berlin | „Weihnukka“-Fest
   2026-12-11 15:00:00 → None | Hiram Haus Neudorf e. V., Neudörfchen 2, 16348, Wandlitz | 3. Scheunenweihnacht am Hiram Haus auf Gut Neudorf
   2026-12-11 16:00:00 → None | Whitecliffe University of Applied Sciences, Salzufer 6, 10587, Berlin | Whitecliffe Winter Night Market
   2026-12-11 16:00:00 → 2026-12-13 16:00:00 | Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof | Winter am THF: Wintermarkt - 11.-13.12.
   2026-12-11 18:00:00 → 2026-12-12 12:00:00 | Studio Mittagstisch, Glogauer Straße 19A, 10999, Berlin | Copmeifyoucan Weihnachtsmarkt
   2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
   2026-12-12 11:00:00 → 2026-12-13 11:00:00 | Keramik-Museum Berlin, Schustehrustraße 13, 10585, Berlin | Benefiz-Keramik-Trödel
+  2026-12-12 11:00:00 → 2026-12-13 11:00:00 | claï Studio, Christinenstraße 32, 10119, Berlin | Japanisch inspirierter Weihnachtsmarkt im Keramikstudio

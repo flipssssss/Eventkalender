@@ -1,7 +1,7 @@
-Events gesamt: 69 | mit Bild: 62 | mit Beschreibung: 61
-club/28354 (://about blank): 27 -> 27 Berlin | flyer=0 images=20 content=24
+Events gesamt: 68 | mit Bild: 62 | mit Beschreibung: 60
+club/28354 (://about blank): 27 -> 27 Berlin | flyer=0 images=21 content=24
 club/98993 (Beate Uwe): 13 -> 13 Berlin | flyer=0 images=13 content=13
-club/298230 (ROSA): 7 -> 7 Berlin | flyer=0 images=7 content=6
+club/298230 (ROSA): 6 -> 6 Berlin | flyer=0 images=6 content=5
 promoter/82597 (BOAR Berlin): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/71007 (Buttons): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/80958 (GEGEN): 7 -> 4 Berlin | flyer=0 images=7 content=7

@@ -813,6 +813,12 @@
   "lat": 52.604709,
   "lng": 13.3974055
  },
+ "Arcanoa Am Tempelhofer Berg 8 10965 Berlin Deutschland": {
+  "address": "Am Tempelhofer Berg 8, 10965 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4880065,
+  "lng": 13.3868088
+ },
  "Archiv Potsdam Berlin": null,
  "Archiv Potsdam Berlin Deutschland": null,
  "Archiv Potsdam, Leipziger Straße 60 – 14473 Potsdam, Berlin": null,
@@ -2064,6 +2070,12 @@
   "lat": 52.5320392,
   "lng": 13.4104725
  },
+ "Christinenstraße 32, 10119 Berlin": {
+  "address": "Christinenstraße 32, 10119 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5310072,
+  "lng": 13.4084414
+ },
  "Christstr. 8, 14059 Berlin": {
   "address": "Christstraße 8, 14059 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -2861,6 +2873,7 @@
  "GalileA FU Berlin, Otto-von-Simson-Straße 26 14195 Berlin": null,
  "GalileA, Rost- und Silberlaube an der FU Otto-von-Simson-Str. 26 14195 Berlin Deutschland": null,
  "GalileⒶ FU Berlin, 1. Obergeschoss der Silberlaube über der Mensa 2, Otto-von-Simson-Straße 26 14195 Berlin": null,
+ "GalileⒶ FU Berlin, Otto-von-Simson-Straße 26 14195 Berlin": null,
  "Gambino’s by AMANO, Berlin": null,
  "Ganghofer Straße 10, 12043 Berlin": {
   "address": "Ganghoferstraße 10, 12043 Neukölln",
@@ -4770,6 +4783,12 @@
   "lat": 52.4922171,
   "lng": 13.3636102
  },
+ "KulturBrauerei, Schönhauser Allee 36, 10435, Berlin": {
+  "address": "Schönhauser Allee 36, 10435 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5392672,
+  "lng": 13.4139763
+ },
  "KulturMarktHalle, Hanns-Eisler-Straße 93, 10409, Berlin": {
   "address": "Hanns-Eisler-Straße 93, 10409 Prenzlauer Berg",
   "bezirk": "Pankow",
@@ -5468,6 +5487,12 @@
   "bezirk": "Mitte",
   "lat": 52.5366075,
   "lng": 13.3416455
+ },
+ "Lokschuppen, Berlin": {
+  "address": "Revaler Straße 99, 10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5071698,
+  "lng": 13.4510769
  },
  "Lottumstr. 10a, 10119 Berlin": {
   "address": "Lottumstraße 10A, 10119 Prenzlauer Berg",
@@ -7751,6 +7776,7 @@
   "lat": 52.5182718,
   "lng": 13.4078309
  },
+ "RuT – Frauen Kultur & Wohnen, Berlin": null,
  "Rudolf-Breitscheid-Str. 50, Berlin": {
   "address": "Rudolf-Breitscheid-Straße, 12589 Rahnsdorf",
   "bezirk": "Treptow-Köpenick",
@@ -7790,6 +7816,7 @@
  },
  "Rxxxhaus Bethaniendamm Berlin": null,
  "Rxxxhaus, Bethaniendamm Berlin Deutschland": null,
+ "Rxxxxhaus, Bethaniendamm 26, 10997 Berlin": null,
  "Rütli Campus, Rütlistraße, 12045 Berlin": {
   "address": "Rütlistraße 41, 12045 Neukölln",
   "bezirk": "Neukölln",
@@ -9640,6 +9667,12 @@
   "lat": 52.4865097,
   "lng": 13.4468623
  },
+ "Wildenbruchstraße 6, 12045 Berlin": {
+  "address": "Wildenbruchstraße 6, 12045 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.4827114,
+  "lng": 13.4416514
+ },
  "Wilhelminenhofstraße 75A, 12459 Berlin": {
   "address": "Wilhelminenhofstraße 75a, 12459 Oberschöneweide",
   "bezirk": "Treptow-Köpenick",
@@ -9749,6 +9782,7 @@
   "lat": 52.5017976,
   "lng": 13.3430005
  },
+ "Wolf Kino - Studio, Wildenbruchstraße 6, 12045 Berlin": null,
  "Wolf Kino, Berlin": {
   "address": "Weserstraße 59, 12045 Neukölln",
   "bezirk": "Neukölln",
@@ -10022,6 +10056,7 @@
  },
  "cassiopeia Revaler Str. 99 Deutschland, Berlin": null,
  "che, Berlin": null,
+ "claï Studio, Christinenstraße 32, 10119, Berlin": null,
  "corner of Bulgarische Str. & Neue Krugallee, Berlin": null,
  "delphi LUX, Berlin": {
   "address": "Kantstraße 10, 10623 Charlottenburg",

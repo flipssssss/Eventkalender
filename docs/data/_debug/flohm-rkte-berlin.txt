@@ -1,9 +1,11 @@
 teaser: 46
 dated: 5
-detail_ok: 38
-detail_err: 0
-recur: 21
+detail_ok: 36
+detail_err: 2
+recur: 20
 no_geo: 3
 geo: 50
-events: 144
+events: 139
 FEHLER:
+DETAIL 429 Client Error: Too Many Requests for url: https://www.berlin.de/special/shopping/flohmaerkte/10528909-1724959-troedelmarkt-reinickendorf.html
+DETAIL 429 Client Error: Too Many Requests for url: https://www.berlin.de/special/shopping/flohmaerkte/6875800-1724959-schoeneboerg-flowmarkt.html

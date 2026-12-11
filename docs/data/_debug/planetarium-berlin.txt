@@ -1,4 +1,4 @@
-Events: 149
+Events: 148
 /veranstaltungsart/highlights-konzerte (Konzert): 33 Teaser
 /veranstaltungsart/hoerspiele-lesungen (Vortrag): 7 Teaser
 Detailseiten: 33

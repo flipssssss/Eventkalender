@@ -7,7 +7,6 @@ Seiten:
 Zeitraum der Starts: 2024-10-07 20:00:00 … 2027-05-14 19:00:00
 
   2024-10-07 20:00:00 → 2027-02-14 19:00:00 | BAR JEDER VERNUNFT, Schaperstraße 24, 10719, Berlin | Heller & Bolam - L is for…
-  2026-03-26 19:00:00 → 2026-12-10 19:00:00 | Musikinstrumenten-Museum, Tiergartenstraße, 10785, Berlin | Jazz im MIM
   2026-11-17 19:30:00 → 2026-12-29 22:00:00 | Art Stalker, Kaiser-Friedrich-Straße 67, 10627, Berlin | Session im ART Stalker
   2026-12-11 19:30:00 → None | Showfenster Theater, Letteallee 94, 13409, Berlin | Max Stramm Quintett - Jazz, Swing, Soul
   2026-12-11 19:30:00 → None | Kulturhaus Centre Bagatelle, Zeltinger Straße 6, 13465 | Laura dee - Courageuses
@@ -20,6 +19,7 @@ Dischinger Brücke, 13581, Berlin | Jazz goes Synagogue
   2027-01-22 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | DAVE GOODMAN & “GROOVE MINISTER“ alias MARTIN RÖTTGER
   2027-01-28 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | BOOGIELICIOUS feat. HUBERT HOFHERR
   2027-01-30 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | THE BAKERY BROTHERS
+  2027-02-18 20:00:00 → None | Heimathafen Neukölln, Karl-Marx-Straße 141, 12043, Berlin | THE MAGIC MUMBLE JUMBLE
   2027-02-26 20:00:00 → None | Kulturbrauerei - Maschinenhaus, Knaackstraße 97, 10435, Berlin | The Hamburg Blues Band & Friends feat. Will Wilde & Krissy Matthews
   2027-03-06 20:00:00 → None | Max-Schmeling-Halle, Am Falkplatz 1, 10437, Berlin | Kool & The Gang
   2027-04-09 19:00:00 → 2027-04-11 19:00:00 | Deutsche Oper Berlin, Tischlerei, Richard-Wagner-Str. / Ecke Zillestr., 10627, Berlin | Jazz & Lyrics III: Kasala pour mon Kaku

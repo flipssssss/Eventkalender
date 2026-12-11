@@ -1,12 +1,4 @@
-API-Events: 48 | übernommen: 48
-  2026-12-10 19:00:00 | Punk | INFANT SANCHOS / DIE FARCE DIE
-  2026-12-10 19:00:00 | Punk | The Wolfgang Press • A Southern Code live at Neue Zukunft
-  2026-12-10 19:00:00 | Punk | Im Anschluss presents: Solarbär + Raubwürger + La Haine + DJs
-  2026-12-11 15:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
-  2026-12-11 18:30:00 | Punk | Motörcat + Guts Pie Earshot + Voyage Gold
-  2026-12-11 19:00:00 | None | BLUTEN + Support
-  2026-12-11 20:00:00 | Punk | HOSE presents: Ostseetraum, Tiny Doris, Zweilaster
-  2026-12-11 20:00:00 | Jazz | AUFRICHTIGES ZAPPA
+API-Events: 44 | übernommen: 44
   2026-12-11 21:00:00 | Punk | duesenjaeger + Tremors
   2026-12-12 11:45:00 | None | Queer Tours for All! - Plänterwald
   2026-12-12 18:30:00 | Punk | MTTM - Live in Berlin (Post-Punk / Dark-Wave)
@@ -14,18 +6,26 @@ API-Events: 48 | übernommen: 48
   2026-12-12 19:00:00 | None | The Butlers, The Hotknives, Offbeat Affair anschl. DJ Skalex
   2026-12-12 19:30:00 | Punk | KRAUTFUZZ feat. PYROLATOR & AIDAN BAKER
   2026-12-12 20:00:00 | None | azzacov / emes / Plastic Bags for Helmets / Older Friends (SOLI FOR CASA KUÀ)
-  2026-12-12 21:00:00 | None | Rock élégant tape release party w/Jejeje
   2026-12-12 21:00:00 | Punk | +1 pres.: Quest for Rescue + Waran
+  2026-12-12 21:00:00 | None | Rock élégant tape release party w/Jejeje
   2026-12-13 13:00:00 | Punk | +++ BERLIN PUNKROCK MARKET +++
   2026-12-14 19:00:00 | None | WEIRD BLOOM (IT) – Bubble Trouble Tour + LOVNIS + CHICOS DE NAZCA
   2026-12-15 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
+  2026-12-17 18:30:00 | None | TV Show: NAZA
   2026-12-17 19:00:00 | Punk | David J (Bauhaus / Love & Rockets) with special guests: Paul Wallfisch (ex-Swans) Aintsaint and Kristof Hahn at Frannz
   2026-12-17 20:00:00 | None | SUPER KONSOLEN KNEIPE - Round 2
   2026-12-18 15:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-18 19:00:00 | None | LOSER YOUTH + Support
+  2026-12-18 20:00:00 | Punk | Kinderbauernhof Soli mit Top Down, Werwolf in Aspik und Zigaretti
   2026-12-19 16:00:00 | Punk | Køpi Dismas Flohmarkt!
   2026-12-19 19:00:00 | Rock | Konzert
   2026-12-19 19:00:00 | Punk | ANGRY KIDS & DOPE END
   2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
   2026-12-20 18:00:00 | None | MONDO VIDEO: SILENT NIGHT, DEADLY NIGHT + SILENT NIGHT, DEADLY NIGHT 4: INITIATION
   2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
+  2026-12-22 19:00:00 | Punk | Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock) #schokoladenberlin
+  2026-12-25 13:45:00 | None | Queer Tours for All! - Queer Kreuzberg
+  2026-12-26 10:45:00 | None | Queer Tours for All! - Königsheide
+  2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
+  2026-12-27 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
+  2026-12-28 19:00:00 | Punk | Sempf (pop-punk/ HH) + Bistro11 (PopPunk/CollegeRock/ Bln) #berlinpunk

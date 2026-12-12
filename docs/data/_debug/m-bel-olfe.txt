@@ -1,24 +1,5 @@
-event-blocks: 20 | Events: 20
+event-blocks: 19 | Events: 19
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Freitag, 11. Dez. 22:00
-  </div>
-  <div class="event-title">
-   Miro Von
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/MIRO_2026_12_11.jpg"/>
-  </div>
-  <div class="event-description">
-   Multifaceted artist miro von emerged from Berlin nightlife, driven by cathartic dance floor experiences and desire to create space where the curious ones can wander. Genre-fluid, miro is elegantly gliding between three distinct yet overlapping worlds: their vamp ballroom sound - a seductive blend of dark wave, dark disco and electro; dance-inducing grooves and cosmic soundscapes rooted in techno and bass; and the psychedelic tenderness of their ambi(ent)-(down)tempo explorations, always summo
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -77,6 +58,28 @@ event-blocks: 20 | Events: 20
   </div>
   <div class="event-description">
    Pleasure
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Donnerstag, 17. Dez. 21:30
+  </div>
+  <div class="event-title">
+   Schwulenschubsen
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+  <div class="event-description">
+   Boris &amp; Ralf
   </div>
  </div>
 </div>

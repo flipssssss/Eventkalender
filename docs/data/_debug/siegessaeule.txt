@@ -1,5 +1,4 @@
-Tage: 30 | Events (vor Dedup): 115 | mit Venue: 69 | via r.jina.ai
-2026-12-12: 8 Events
+Tage: 30 | Events (vor Dedup): 111 | mit Venue: 67 | via r.jina.ai
 2026-12-13: 5 Events
 2026-12-14: 4 Events
 2026-12-15: 2 Events
@@ -15,7 +14,7 @@ Tage: 30 | Events (vor Dedup): 115 | mit Venue: 69 | via r.jina.ai
 2026-12-25: 3 Events
 2026-12-26: 4 Events
 2026-12-27: 3 Events
-2026-12-28: 2 Events
+2026-12-28: 3 Events
 2026-12-29: 2 Events
 2026-12-30: 3 Events
 2026-12-31: 3 Events
@@ -29,3 +28,4 @@ Tage: 30 | Events (vor Dedup): 115 | mit Venue: 69 | via r.jina.ai
 2027-01-08: 2 Events
 2027-01-09: 6 Events
 2027-01-10: 5 Events
+2027-01-11: 3 Events

@@ -1,11 +1,4 @@
-API-Events: 42 | übernommen: 42
-  2026-12-12 18:30:00 | Punk | MTTM - Live in Berlin (Post-Punk / Dark-Wave)
-  2026-12-12 19:00:00 | Electro | Die Wilde Jagd, Love-Songs live at Neue Zukunft, Berlin
-  2026-12-12 19:30:00 | Punk | KRAUTFUZZ feat. PYROLATOR & AIDAN BAKER
-  2026-12-12 20:00:00 | None | azzacov / emes / Plastic Bags for Helmets / Older Friends (SOLI FOR CASA KUÀ)
-  2026-12-12 21:00:00 | None | Rock élégant tape release party w/Jejeje
-  2026-12-12 21:00:00 | Punk | +1 pres.: Quest for Rescue + Waran
-  2026-12-13 13:00:00 | Punk | +++ BERLIN PUNKROCK MARKET +++
+API-Events: 35 | übernommen: 35
   2026-12-14 19:00:00 | None | WEIRD BLOOM (IT) – Bubble Trouble Tour + LOVNIS + CHICOS DE NAZCA
   2026-12-15 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-17 18:30:00 | None | TV Show: NAZA
@@ -15,9 +8,9 @@ API-Events: 42 | übernommen: 42
   2026-12-18 19:00:00 | None | LOSER YOUTH + Support
   2026-12-18 20:00:00 | Punk | Kinderbauernhof Soli mit Top Down, Werwolf in Aspik und Zigaretti
   2026-12-19 16:00:00 | Punk | Køpi Dismas Flohmarkt!
+  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
   2026-12-19 19:00:00 | Rock | Konzert
   2026-12-19 19:00:00 | Punk | ANGRY KIDS & DOPE END
-  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
   2026-12-20 18:00:00 | None | MONDO VIDEO: SILENT NIGHT, DEADLY NIGHT + SILENT NIGHT, DEADLY NIGHT 4: INITIATION
   2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-22 19:00:00 | Punk | Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock) #schokoladenberlin
@@ -29,3 +22,10 @@ API-Events: 42 | übernommen: 42
   2026-12-29 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-30 13:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
+  2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
+  2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
+  2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
+  2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
+  2027-01-16 10:30:00 | Metal | Und wieder keen Geburtstag auffem Ponyhof
+  2027-01-16 19:00:00 | Punk | KOHTI TUHOA + KORIDOR + URIN + INDUSTRY
+  2027-01-22 19:00:00 | Punk | DRAMATIST

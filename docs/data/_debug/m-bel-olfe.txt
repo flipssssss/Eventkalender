@@ -1,25 +1,5 @@
-event-blocks: 19 | Events: 19
+event-blocks: 18 | Events: 18
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Samstag, 12. Dez. 21:00
-  </div>
-  <div class="event-title">
-   Spit'n'Sawdust
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/Spit_n_Sawdust_2026_12_12.jpg"/>
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -83,3 +63,27 @@ event-blocks: 19 | Events: 19
   </div>
  </div>
 </div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 18. Dez. 22:00
+  </div>
+  <div class="event-title">
+   DJ Putilla
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/DJ_Putilla_2026_12_18.jpg"/>
+  </div>
+  <div class="event-description">
+   Originally from Veracruz and based between Berlin and Mexico, DJ Putilla is a DJ, promoter, radio host, and founder of the itinerant queer party fiestuki, a project that connects Latinx talent and culture between Europe and Latin America.
+
+Their work has been key in creating spaces and events that amplify the Latinx presence within Berlins electronic music scene, connecting rhythms, identities, and dialogues that transcend borders.
+
+Their sound is reminiscent of the atmosphere of 

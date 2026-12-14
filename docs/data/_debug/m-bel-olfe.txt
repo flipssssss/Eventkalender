@@ -1,27 +1,5 @@
-event-blocks: 18 | Events: 18
+event-blocks: 17 | Events: 17
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Sonntag, 13. Dez. 19:00
-  </div>
-  <div class="event-title">
-   Soli vom Fass
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image event-image--empty">
-  </div>
-  <div class="event-description">
-   heute von und mit The Dolls
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -87,3 +65,25 @@ event-blocks: 18 | Events: 18
 Their work has been key in creating spaces and events that amplify the Latinx presence within Berlins electronic music scene, connecting rhythms, identities, and dialogues that transcend borders.
 
 Their sound is reminiscent of the atmosphere of 
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Samstag, 19. Dez. 22:00
+  </div>
+  <div class="event-title">
+   Skankstasy
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Skankstasy_2026_12_19.jpg"/>
+  </div>
+  <div class="event-description">
+   Lecken agitator Skankstasy takes over for a pre-Christmas night of deep, rhythm-led House. Jazz-tinted edges, broken beat shuffles, and soulful selections to tune us into the wholesome stretch of the year.
+  </div>
+ </div>
+</div>

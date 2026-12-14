@@ -90,6 +90,12 @@
   "lat": 52.4926376,
   "lng": 13.3974419
  },
+ "10965 Berlin": {
+  "address": "10965 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4857603,
+  "lng": 13.3943882
+ },
  "10967 Berlin": {
   "address": "10967 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -707,6 +713,12 @@
   "bezirk": "Charlottenburg-Wilmersdorf",
   "lat": 52.505706,
   "lng": 13.2945239
+ },
+ "Amtsgericht Tiergarten Kirchstr. 6 Berlin Deutschland": {
+  "address": "Kirchstraße 6, 10559 Moabit",
+  "bezirk": "Mitte",
+  "lat": 52.5233344,
+  "lng": 13.3487265
  },
  "Amtsgericht Tiergarten Turmstr. 91 10559 Berlin Deutschland": null,
  "Amtsgericht Tiergarten Turmstr. 91 10559, 10559 Berlin": null,
@@ -2342,6 +2354,7 @@
  "Drugstore Potsdamer Str. 134/136 10783 Berlin Deutschland": null,
  "Drugstore im Rockhaus Buchberger Str. 6 10365 Berlin Deutschland": null,
  "Drugstore im Rockhaus Buchberger Str. 6 10365, 10365 Berlin": null,
+ "EDGE Workspaces GCB, Invalidenstraße 65, 10557, Berlin": null,
  "EUREF-Campus Berlin, Torgauer Straße 25, 10829, Berlin": null,
  "EWA Frauenzentrum, Berlin": null,
  "EWA-Frauenzentrum Prenzlauer Allee 6 10405 Berlin Deutschland": null,
@@ -2500,6 +2513,7 @@
   "lat": 52.5106449,
   "lng": 13.4993679
  },
+ "Evangelisch-Freikirchliche Gemeinde Steglitz (Baptisten), Rothenburgstraße 12a–13, 12165, Berlin": null,
  "Evangelische Hoffnungskirchengemeinde Berlin-Pankow": null,
  "FAQ Infoladen Jonasstraße 40 12053 Berlin Deutschland": {
   "address": "Jonasstraße 40, 12053 Neukölln",
@@ -3925,6 +3939,12 @@
   "bezirk": "Mitte",
   "lat": 52.5275532,
   "lng": 13.3723203
+ },
+ "Invalidenstraße 65, 10557 Berlin": {
+  "address": "Invalidenstraße 65, 10557 Moabit",
+  "bezirk": "Mitte",
+  "lat": 52.5254397,
+  "lng": 13.366987
  },
  "Iranische Botschaft, Podbielskiallee 67, 14195 Berlin": null,
  "Italienische Botschaft, Hiroshimastraße 1, 10785 Berlin": {
@@ -5643,6 +5663,7 @@
   "lng": 13.4038997
  },
  "MAGICUM - Berlin Magic Museum, Große Hamburger Straße 17, 10115, Berlin": null,
+ "MAMPE MANUFAKTUR, Am Tempelhofer Berg 6, 10965, Berlin": null,
  "MEQAM Kulturraum, Ritterlandweg 31, 13409 Berlin": null,
  "MS Goldberg am Bhf Wannsee, Kronprinzessinnenweg 5–6\nBrücke 1, 14109, Berlin": null,
  "MS Goldberg am Wannsee, Kronprinzessinnenweg 5–6 |\nBrücke 1, 14109, Berlin": null,
@@ -6552,6 +6573,7 @@
   "lat": 52.5397651,
   "lng": 13.2453165
  },
+ "Nordkiez, an und um die Rigaer Straße 94, 10247 Berlin - und überall!": null,
  "Nostitzstraße 48, 10961 Berlin": {
   "address": "Nostitzstraße 48, 10961 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -6580,6 +6602,12 @@
   "bezirk": "Mitte",
   "lat": 52.5105954,
   "lng": 13.4197888
+ },
+ "ONLINE, Berlin": {
+  "address": "Goerzallee 309, 14167 Lichterfelde",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4109608,
+  "lng": 13.2758411
  },
  "OST, Berlin": {
   "address": "Alt-Stralau 1-2, 10245 Friedrichshain",
@@ -7804,6 +7832,12 @@
   "lat": 52.5182718,
   "lng": 13.4078309
  },
+ "Rothenburgstraße 12a, 12165 Berlin": {
+  "address": "Rothenburgstraße 12a, 12165 Steglitz",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4561469,
+  "lng": 13.315365
+ },
  "RuT – Frauen Kultur & Wohnen, Berlin": null,
  "Rudolf-Breitscheid-Str. 50, Berlin": {
   "address": "Rudolf-Breitscheid-Straße, 12589 Rahnsdorf",
@@ -7948,6 +7982,12 @@
   "lng": 13.4221612
  },
  "SO36, Berlin": {
+  "address": "Oranienstraße 190, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5003909,
+  "lng": 13.4221612
+ },
+ "SO36, Oranienstraße 190, 10999, Berlin": {
   "address": "Oranienstraße 190, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5003909,
@@ -9804,6 +9844,13 @@
   "lng": 13.364582
  },
  "Wintermarkt am Flughafen Tempelhof, Tempelhofer Damm 45, 12101, Tempelhof, Berlin": null,
+ "Wismarplatz (F'hain) Wismarplatz (F'hain) 10245 Berlin Deutschland": null,
+ "Wismarplatz, 10245 Berlin": {
+  "address": "Wismarplatz, 10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5108171,
+  "lng": 13.4636878
+ },
  "Wittenbergplatz, 10789 Berlin": {
   "address": "Wittenbergplatz, 10789 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",

@@ -5,22 +5,22 @@ Seiten:
   page=0: 17 Links, 17 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-13 12:00:00
+Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-19 12:00:00
 
-  2026-03-29 09:00:00 → 2026-12-20 09:00:00 | Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin | Antikmarkt am Ostbahnhof
-  2026-04-12 09:00:00 → 2026-12-13 09:00:00 | S-Bahnhof Friedrichshagen, Dahlwitzer Landstraße, Berlin | Flohmarkt Friedrichshagen
-  2026-05-24 09:00:00 → 2026-12-20 09:00:00 | Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin | Flohmarkt Friedrichshagen - Trödelkultur par excellence
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
+  2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
+  2026-11-17 13:00:00 → 2026-12-16 13:00:00 | Stadtteilbibliothek Buch, Wiltbergstraße 21, 13125, Berlin | Frauen Workshops
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
+  2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
+  2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-11-27 14:00:00 → 2026-12-20 11:00:00 | Schloss und Gutshof Britz, Alt-Britz 73, 12359, Berlin | Nordische Märchenweihnacht
-  2026-11-28 11:00:00 → 2026-12-13 11:00:00 | Späth'sche Baumschulen, Späthstraße 81, 12437, Berlin | Weihnachtsmarkt in den Späth'schen Baumschulen
+  2026-12-03 17:00:00 → 2026-12-17 17:00:00 | Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin | 1. Merry Street Food Thursday / Was kocht die Welt zu Weihnachten
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-06 11:00:00 → 2026-12-20 11:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 3. Merry Weihnachtsmarkt / Ho-Ho-Ho, What a Weihnachtsmarkt
-  2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
-  2026-12-12 11:00:00 → 2026-12-13 11:00:00 | Keramik-Museum Berlin, Schustehrustraße 13, 10585, Berlin | Benefiz-Keramik-Trödel
-  2026-12-12 11:00:00 → 2026-12-13 11:00:00 | claï Studio, Christinenstraße 32, 10119, Berlin | Japanisch inspirierter Weihnachtsmarkt im Keramikstudio
-  2026-12-12 12:00:00 → 2026-12-13 21:00:00 | Kalle Wintergarden, Ganghofer Straße 10, 12043, Berlin | Berlin Chili Fest
-  2026-12-12 12:00:00 → 2026-12-13 12:00:00 | B.L.O.-Ateliers, Kaskelstraße 55, 10317 Berlin, Berlin | Erster Wintermarkt in den B.L.O.-Ateliers
-  2026-12-12 12:00:00 → 2026-12-13 12:00:00 | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | The Crafty Market - Christmas Edition
-  2026-12-13 12:00:00 → None | Astra Kulturhaus, Revaler Straße 99, 10245, Berlin | The Big Queer Christmas Market Berlin
+  2026-12-12 11:00:00 → 2028-12-09 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
+  2026-12-14 16:00:00 → None | CABUWAZI TEMPELHOF, Columbiadamm 84, 10965, Berlin | FREEDOM OF MOVEMENT Festival
+  2026-12-15 12:00:00 → 2026-12-21 12:00:00 | Verschiedene Orte, Berlin | Der KURZFILMTAG 2026
+  2026-12-16 20:00:00 → None | SO36, Oranienstraße 190, 10999, Berlin | Nachtflohmarkt
+  2026-12-17 15:00:00 → None | EDGE Workspaces GCB, Invalidenstraße 65, 10557, Berlin | EDGE Christmas Market
+  2026-12-17 16:00:00 → 2026-12-20 23:00:00 | Diverse Veranstaltungsorte, Berlin | Louis Lewandowski Festival 2026
+  2026-12-19 12:00:00 → 2026-12-20 12:00:00 | MAMPE MANUFAKTUR, Am Tempelhofer Berg 6, 10965, Berlin | Big Thriftmas Market

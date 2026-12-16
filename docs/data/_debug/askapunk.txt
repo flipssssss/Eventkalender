@@ -1,6 +1,4 @@
-API-Events: 35 | übernommen: 35
-  2026-12-14 19:00:00 | None | WEIRD BLOOM (IT) – Bubble Trouble Tour + LOVNIS + CHICOS DE NAZCA
-  2026-12-15 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
+API-Events: 34 | übernommen: 34
   2026-12-17 18:30:00 | None | TV Show: NAZA
   2026-12-17 19:00:00 | Punk | David J (Bauhaus / Love & Rockets) with special guests: Paul Wallfisch (ex-Swans) Aintsaint and Kristof Hahn at Frannz
   2026-12-17 20:00:00 | None | SUPER KONSOLEN KNEIPE - Round 2
@@ -8,8 +6,8 @@ API-Events: 35 | übernommen: 35
   2026-12-18 19:00:00 | None | LOSER YOUTH + Support
   2026-12-18 20:00:00 | Punk | Kinderbauernhof Soli mit Top Down, Werwolf in Aspik und Zigaretti
   2026-12-19 16:00:00 | Punk | Køpi Dismas Flohmarkt!
-  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
   2026-12-19 19:00:00 | Rock | Konzert
+  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
   2026-12-19 19:00:00 | Punk | ANGRY KIDS & DOPE END
   2026-12-20 16:00:00 | None | MONDO VIDEO: SILENT NIGHT, DEADLY NIGHT + SILENT NIGHT, DEADLY NIGHT 4: INITIATION
   2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
@@ -26,6 +24,8 @@ API-Events: 35 | übernommen: 35
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
   2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
+  2027-01-15 20:30:00 | Punk | Bluthuf, Krycek, Nerf, Peitsche
   2027-01-16 10:30:00 | Metal | Und wieder keen Geburtstag auffem Ponyhof
   2027-01-16 19:00:00 | Punk | KOHTI TUHOA + KORIDOR + URIN + INDUSTRY
   2027-01-22 19:00:00 | Punk | DRAMATIST
+  2027-01-24 19:00:00 | Metal | KAERY ANN + JULIA WITAS + HANNAH LOUVE BENEDUM

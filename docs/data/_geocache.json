@@ -7225,6 +7225,12 @@
   "lat": 52.5430569,
   "lng": 13.4281438
  },
+ "Preußenallee, Preußenallee, 14052, Berlin": {
+  "address": "Preußenallee, 14052 Westend",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.5099637,
+  "lng": 13.2597458
+ },
  "Prima Center Berlin Biesentaler Str. 24 13359 Berlin Deutschland": null,
  "Prinzenallee 58, 13359 Berlin": {
   "address": "Prinzenallee 58, 13359 Gesundbrunnen",

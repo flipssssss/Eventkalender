@@ -17,10 +17,10 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-19 12:00:00
   2026-11-27 14:00:00 → 2026-12-20 11:00:00 | Schloss und Gutshof Britz, Alt-Britz 73, 12359, Berlin | Nordische Märchenweihnacht
   2026-12-03 17:00:00 → 2026-12-17 17:00:00 | Markthalle Neun, Eisenbahnstraße 42-43, 10997, Berlin | 1. Merry Street Food Thursday / Was kocht die Welt zu Weihnachten
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-12 11:00:00 → 2028-12-09 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
   2026-12-15 12:00:00 → 2026-12-21 12:00:00 | Verschiedene Orte, Berlin | Der KURZFILMTAG 2026
   2026-12-16 20:00:00 → None | SO36, Oranienstraße 190, 10999, Berlin | Nachtflohmarkt
   2026-12-17 15:00:00 → None | EDGE Workspaces GCB, Invalidenstraße 65, 10557, Berlin | EDGE Christmas Market
   2026-12-17 16:00:00 → 2026-12-20 23:00:00 | Diverse Veranstaltungsorte, Berlin | Louis Lewandowski Festival 2026
+  2026-12-19 11:00:00 → 2028-12-16 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
   2026-12-19 12:00:00 → 2026-12-20 12:00:00 | MAMPE MANUFAKTUR, Am Tempelhofer Berg 6, 10965, Berlin | Big Thriftmas Market
   2026-12-19 12:00:00 → 2026-12-20 20:00:00 | Preußenallee, Preußenallee, 14052, Berlin | Weihnachten in Westend

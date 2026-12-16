@@ -1820,6 +1820,13 @@
   "lng": 13.4655043
  },
  "Bödickerstraße 9, 10245 Berlin": null,
+ "Bödiker 9 Bödikerstr. 9 1. HH 10245 Berlin Deutschland": null,
+ "Bödikerstr. 9, 10245 Berlin": {
+  "address": "Bödikerstraße 9, 10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4997841,
+  "lng": 13.4644408
+ },
  "Böhmische Str. 46, 12055 Berlin": {
   "address": "Böhmische Straße 46, 12055 Neukölln",
   "bezirk": "Neukölln",
@@ -3561,6 +3568,12 @@
   "lng": 13.4016944
  },
  "Hermann-Schulz Café Kollektiv, Finowstraße 33, 10247 Berlin": null,
+ "Hermannplatz Berlin Deutschland": {
+  "address": "Karl-Marx-Straße, 12043 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.4862857,
+  "lng": 13.4245531
+ },
  "Hermannstr. 146, 12051 Berlin": {
   "address": "Hermannstraße 146, 12051 Neukölln",
   "bezirk": "Neukölln",
@@ -4422,6 +4435,7 @@
  "Keimzelle, Rigaer Straße 94, 10247 Berlin": null,
  "Kerala Space, Berlin": null,
  "Keramik-Museum Berlin, Schustehrustraße 13, 10585, Berlin": null,
+ "Kesselhaus (Kulturbrauerei) Knaackstraße 97 10435 Berlin Deutschland": null,
  "Kesselhaus in der KulturBrauerei, Knaackstraße 97, 10435, Berlin": null,
  "Kiehnwerderallee 2, 12437 Berlin": {
   "address": "Kiehnwerderallee 2, 12437 Plänterwald",
@@ -8248,6 +8262,7 @@
   "lat": 52.4548978,
   "lng": 13.3175925
  },
+ "Schlossplatztheater, Alt-Köpenick 31/33, 12555, Berlin": null,
  "Schloßstraße 19, 14059 Berlin": {
   "address": "Schloßstraße 19, 14059 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -9732,6 +9747,8 @@
   "lng": 13.4243386
  },
  "WikiBär Köpenicker Str. 45 10179, 10179 Berlin": null,
+ "Wild Wedding Wild Wedding Berlin": null,
+ "Wild Wedding Wild Wedding Berlin Deutschland": null,
  "Wild at Heart Wild at Heart Wiener Str. 20 10999 Berlin Deutschland": null,
  "Wilde 24 Wildenbruchstr. 24 12045 Berlin Deutschland": null,
  "Wilde24, Wildenbruchstraße 24, 12045 Berlin": null,
@@ -10011,6 +10028,8 @@
  },
  "Zentrum Dialog & So, Berlin": null,
  "Zentrum Villa Lützow Lützowstraße 28 10785, 10785 Berlin": null,
+ "Zeppelinstraße Potsdam West Deutschland, Berlin": null,
+ "Zeppelinstraße Potsdam West, Berlin": null,
  "Zeughauskino, Berlin": {
   "address": "Unter den Linden 2, 10117 Mitte",
   "bezirk": "Mitte",

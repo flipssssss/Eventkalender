@@ -1,12 +1,193 @@
-Events (vor Dedup): 300
-https://stressfaktor.squat.net/termine/alle page 0: 30 Events (2026-12-16…2026-12-17)
-https://stressfaktor.squat.net/termine/alle page 1: 30 Events (2026-12-17…2026-12-18)
-https://stressfaktor.squat.net/termine/alle page 2: 30 Events (2026-12-18…2026-12-20)
-https://stressfaktor.squat.net/termine/alle page 3: 30 Events (2026-12-20…2026-12-23)
-https://stressfaktor.squat.net/termine/alle page 4: 30 Events (2026-12-23…2026-12-27)
-https://stressfaktor.squat.net/termine/alle page 5: 30 Events (2026-12-28…2026-12-31)
-https://stressfaktor.squat.net/termine/alle page 6: 30 Events (2026-12-31…2027-01-06)
-https://stressfaktor.squat.net/termine/alle page 7: 30 Events (2027-01-06…2027-01-13)
-https://stressfaktor.squat.net/termine/alle page 8: 30 Events (2027-01-13…2027-01-20)
-https://stressfaktor.squat.net/termine/alle page 9: 30 Events (2027-01-20…2027-01-28)
-Anubis-Notizen: PoW: difficulty=2 nonce=59 hash=0039996a85fa… pass-status=200 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']
+Events (vor Dedup): 0
+URL: https://stressfaktor.squat.net/termine/alle
+  HTML-Länge: 6508 Zeichen
+  Events geparst: 0
+  Datum-Treffer (Text) im HTML: 0
+  Häufigste CSS-Klassen: [('container', 2), ('row', 2), ('col-sm-12', 2), ('maintenance-page', 1), ('path-termine', 1), ('navbar-is-fixed-top', 1), ('has-glyphicons', 1), ('visually-hidden', 1), ('focusable', 1), ('skip-link', 1), ('dialog-off-canvas-main-canvas', 1), ('navbar', 1), ('navbar-default', 1), ('navbar-fixed-top', 1), ('navbar-header', 1), ('logo', 1), ('navbar-btn', 1), ('pull-left', 1), ('name', 1), ('navbar-brand', 1), ('navbar-text', 1), ('main-container', 1)]
+  Roh-HTML (vollständig):
+<!DOCTYPE html>
+<html  lang="de" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/custom/stressfaktor/images/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Website im Wartungsmodus | Stressfaktor</title>
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/system.maintenance.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/themes/custom/stressfaktor/css/style.css?tq6sak" />
+
+    
+  </head>
+  <body class="maintenance-page path-termine navbar-is-fixed-top has-glyphicons">
+    <a href="#main-content" class="visually-hidden focusable skip-link">
+      Direkt zum Inhalt
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <header  class="navbar navbar-default navbar-fixed-top" id="navbar" role="banner">
+  <div class="container">
+    <div class="row">
+      <section class="col-sm-12">
+        <div class="navbar-header">
+                      <a class="logo navbar-btn pull-left" href="/" title="Startseite" rel="home">
+              <img src="/themes/custom/stressfaktor/images/stressfaktor-logo.png" alt="Startseite" />
+            </a>
+          
+                                         <a class="name navbar-brand" href="/" title="Startseite" rel="home">Stressfaktor</a>
+                                              <p class="navbar-text">Berliner Terminkalender&lt;br/&gt;&lt;span&gt;für linke Subkultur und Politik&lt;/span&gt;</p>
+                                </div>
+      </section>
+    </div>
+  </div>
+</header>
+
+<main role="main" class="main-container container">
+  <div class="row">
+    <section class="col-sm-12">
+              <h1>Website im Wartungsmodus</h1>
+      
+                    <a id="main-content"></a>
+        Wir führen auf Stressfaktor momentan Wartungsarbeiten durch und sollten bald wieder erreichbar sein. Vielen Dank für Ihre Geduld.
+          </section>
+  </div>
+</main>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"termine\/alle","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"de"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"ad7a1b2a7dffc6c9c0c0ebf4e59991e6fd5f25ff80ccf0395ce72a53e431a1c8"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/sites/default/files/languages/de_L7ur_RMgeylF2Ky9HQS01Kam9AaoN09LDLVwX811u6w.js?tq6sak"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.24"></script>
+<script src="/core/misc/drupal.js?v=10.6.24"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.24"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/affix.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/alert.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/button.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/carousel.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/collapse.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/dropdown.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/modal.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/tooltip.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/popover.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/scrollspy.js?tq6sak"></script>
+<script src="/themes/custom/s
+------------------------------------------------------------
+→ Fallback auf /termine
+URL: https://stressfaktor.squat.net/termine
+  HTML-Länge: 6502 Zeichen
+  Events geparst: 0
+  Datum-Treffer (Text) im HTML: 0
+  Häufigste CSS-Klassen: [('container', 2), ('row', 2), ('col-sm-12', 2), ('maintenance-page', 1), ('path-termine', 1), ('navbar-is-fixed-top', 1), ('has-glyphicons', 1), ('visually-hidden', 1), ('focusable', 1), ('skip-link', 1), ('dialog-off-canvas-main-canvas', 1), ('navbar', 1), ('navbar-default', 1), ('navbar-fixed-top', 1), ('navbar-header', 1), ('logo', 1), ('navbar-btn', 1), ('pull-left', 1), ('name', 1), ('navbar-brand', 1), ('navbar-text', 1), ('main-container', 1)]
+  Roh-HTML (vollständig):
+<!DOCTYPE html>
+<html  lang="de" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/custom/stressfaktor/images/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>Website im Wartungsmodus | Stressfaktor</title>
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/system.maintenance.css?tq6sak" />
+<link rel="stylesheet" media="all" href="/themes/custom/stressfaktor/css/style.css?tq6sak" />
+
+    
+  </head>
+  <body class="maintenance-page path-termine navbar-is-fixed-top has-glyphicons">
+    <a href="#main-content" class="visually-hidden focusable skip-link">
+      Direkt zum Inhalt
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <header  class="navbar navbar-default navbar-fixed-top" id="navbar" role="banner">
+  <div class="container">
+    <div class="row">
+      <section class="col-sm-12">
+        <div class="navbar-header">
+                      <a class="logo navbar-btn pull-left" href="/" title="Startseite" rel="home">
+              <img src="/themes/custom/stressfaktor/images/stressfaktor-logo.png" alt="Startseite" />
+            </a>
+          
+                                         <a class="name navbar-brand" href="/" title="Startseite" rel="home">Stressfaktor</a>
+                                              <p class="navbar-text">Berliner Terminkalender&lt;br/&gt;&lt;span&gt;für linke Subkultur und Politik&lt;/span&gt;</p>
+                                </div>
+      </section>
+    </div>
+  </div>
+</header>
+
+<main role="main" class="main-container container">
+  <div class="row">
+    <section class="col-sm-12">
+              <h1>Website im Wartungsmodus</h1>
+      
+                    <a id="main-content"></a>
+        Wir führen auf Stressfaktor momentan Wartungsarbeiten durch und sollten bald wieder erreichbar sein. Vielen Dank für Ihre Geduld.
+          </section>
+  </div>
+</main>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"termine","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"de"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"ad7a1b2a7dffc6c9c0c0ebf4e59991e6fd5f25ff80ccf0395ce72a53e431a1c8"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
+<script src="/sites/default/files/languages/de_L7ur_RMgeylF2Ky9HQS01Kam9AaoN09LDLVwX811u6w.js?tq6sak"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.24"></script>
+<script src="/core/misc/drupal.js?v=10.6.24"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.24"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/affix.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/alert.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/button.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/carousel.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/collapse.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/dropdown.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/modal.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/tooltip.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/popover.js?tq6sak"></script>
+<script src="/themes/custom/stressfaktor/bootstrap/assets/javascripts/bootstrap/scrollspy.js?tq6sak"></script>
+<script src="/themes/custom/stressf
+------------------------------------------------------------
+Anubis-Notizen: PoW: difficulty=2 nonce=487 hash=00f6e8646577… pass-status=503 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']

@@ -1,9 +1,9 @@
-Teaser: 179 | Berlin: 42 | andere Städte: 137 | mit Beschreibung: 35 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 184 | Berlin: 42 | andere Städte: 142 | mit Beschreibung: 35 | letzter Termin: 2027-03-12 16:30:45
 Monate:
   aktuell: 97 Teaser, 97 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
-  2027-01 POST: 59 Teaser, 59 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-01 POST: 62 Teaser, 62 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-02 POST: 16 Teaser, 14 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-03 POST: 10 Teaser, 9 neu, 2027-02-25 12:00:18 .. 2027-03-20 11:00:14 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-03 POST: 12 Teaser, 11 neu, 2027-02-25 12:00:18 .. 2027-03-24 19:00:23 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte
   2026-12-04 19:00:05 | Berlin | Postsowjetischer (Anti-)Imperialismus

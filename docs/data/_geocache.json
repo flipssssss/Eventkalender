@@ -374,6 +374,12 @@
   "lat": 52.5297369,
   "lng": 13.3971786
  },
+ "Ackerstraße, 10115 Mitte, Berlin": {
+  "address": "Ackerstraße, 10115 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5295832,
+  "lng": 13.3974794
+ },
  "Adalbertstr. 95A, 10999 Berlin": {
   "address": "Adalbertstraße 95a, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -681,6 +687,12 @@
   "bezirk": "Neukölln",
   "lat": 52.47941,
   "lng": 13.4317223
+ },
+ "Am Tempelhofer Berg 8, 10965 Kreuzberg, Berlin": {
+  "address": "Am Tempelhofer Berg 8, 10965 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4877648,
+  "lng": 13.3872276
  },
  "Am Wriezener Bahnhof, 10243 Berlin": {
   "address": "Am Wriezener Bahnhof, 10243 Friedrichshain",
@@ -1822,6 +1834,12 @@
  "Bödickerstraße 9, 10245 Berlin": null,
  "Bödiker 9 Bödikerstr. 9 1. HH 10245 Berlin Deutschland": null,
  "Bödikerstr. 9, 10245 Berlin": {
+  "address": "Bödikerstraße 9, 10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4997841,
+  "lng": 13.4644408
+ },
+ "Bödikerstraße 9, 10245 Friedrichshain, Berlin": {
   "address": "Bödikerstraße 9, 10245 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4997841,
@@ -4029,6 +4047,12 @@
   "lat": 52.5106107,
   "lng": 13.4714173
  },
+ "Jessnerstraße 41, Berlin": {
+  "address": "Jessnerstraße 41, 10247 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5106669,
+  "lng": 13.47148
+ },
  "Jiwar Space, Weserstraße 165, 12045 Berlin": null,
  "Jockel Biergarten Ratiborstr. 14c 10999 Berlin Deutschland": null,
  "Johann-Trollmann-Boxcamp, Bergmannstraße 29, 10961 Berlin": null,
@@ -4321,11 +4345,23 @@
   "lat": 52.4638354,
   "lng": 13.4437381
  },
+ "Karl-Marx-Straße 282, 12057 Neukölln, Berlin": {
+  "address": "Karl-Marx-Straße 282, 12057 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.4638354,
+  "lng": 13.4437381
+ },
  "Karl-Marx-Straße 83, 12043 Berlin": {
   "address": "Karl-Marx-Straße 83, 12043 Neukölln",
   "bezirk": "Neukölln",
   "lat": 52.4815752,
   "lng": 13.4358354
+ },
+ "Karl-Marx-Straße, 12043 Neukölln, Berlin": {
+  "address": "Karl-Marx-Straße, 12043 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.4762696,
+  "lng": 13.4393375
  },
  "Karpfenteichstr. 13 12435, 12435 Berlin": null,
  "Karpfenteichstr. 13, 12435 Berlin": {
@@ -4424,6 +4460,12 @@
   "bezirk": "Pankow",
   "lat": 52.5375635,
   "lng": 13.4094316
+ },
+ "Kastanienallee, 10435 Prenzlauer Berg, Berlin": {
+  "address": "Kastanienallee, 10435 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5402374,
+  "lng": 13.4114581
  },
  "Kastanienallee, Berlin": {
   "address": "Kastanienallee, 10435 Prenzlauer Berg",
@@ -5191,6 +5233,12 @@
   "lng": 13.4286928
  },
  "Lausitzer Straße 10, 10999 Berlin": {
+  "address": "Lausitzer Straße 10, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4975071,
+  "lng": 13.428026
+ },
+ "Lausitzer Straße 10, 10999 Kreuzberg, Berlin": {
   "address": "Lausitzer Straße 10, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.4975071,
@@ -6236,6 +6284,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5007222,
   "lng": 13.4556662
+ },
+ "Modersohnstraße 35-45, 10245 Berlin": {
+  "address": "Modersohnstraße 35-45, 10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5035754,
+  "lng": 13.4585291
  },
  "Modersohnstraße 55, Berlin": {
   "address": "Modersohnstraße 55, 10245 Friedrichshain",
@@ -8359,6 +8413,12 @@
   "lat": 52.5082395,
   "lng": 13.479132
  },
+ "Schulze-Boysen-Straße, 10365 Lichtenberg, Berlin": {
+  "address": "Schulze-Boysen-Straße, 10365 Lichtenberg",
+  "bezirk": "Lichtenberg",
+  "lat": 52.5103869,
+  "lng": 13.4785003
+ },
  "Schustehrustraße 13, 10585 Berlin": null,
  "Schwartzsche Villa, Grunewaldstraße 55, 12165, Berlin": {
   "address": "Grunewaldstraße 55, 12165 Steglitz",
@@ -9240,6 +9300,12 @@
   "lat": 52.5259741,
   "lng": 13.3540779
  },
+ "Turmstraße 91, 10559 Moabit, Berlin": {
+  "address": "Turmstraße 91, 10559 Moabit",
+  "bezirk": "Mitte",
+  "lat": 52.5259741,
+  "lng": 13.3540779
+ },
  "Turmstraße 91, Berlin": {
   "address": "Turmstraße 91, 10559 Moabit",
   "bezirk": "Mitte",
@@ -9595,6 +9661,7 @@
  },
  "Weihnachtsmarkt am KaDeWe, Tauentzienstraße 21-24, 10789, Berlin": null,
  "Weihnachtsmarkt im Evangelischen Johannesstift, Schönwalder Allee 26, 13587, Berlin": null,
+ "Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin": null,
  "Weinsbergweg 13, 10119 Berlin": null,
  "Weisestr. 53, 12049 Berlin": {
   "address": "Weisestraße 53, 12049 Neukölln",

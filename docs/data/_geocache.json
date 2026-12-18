@@ -321,6 +321,12 @@
  "@boedi.nine Bödickerstraße 9, 10245 Berlin": null,
  "A-Trane Berlin, Bleibtreustrasse 1 10623": null,
  "A-Trane Jazzclub, Pestalozzistraße 105, 10625, Berlin": null,
+ "ABC Hirschgarten Hirschgartenstr. 14 12555 Berlin Deutschland": {
+  "address": "Hirschgartenstraße 14, 12555 Köpenick",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4559155,
+  "lng": 13.5970528
+ },
  "ACUD Macht Neu, Berlin": null,
  "AGB PopUp Saal Blücherplatz 1 10961 Berlin Deutschland": null,
  "AGB PopUp Saal Blücherplatz 1 10961, 10961 Berlin": null,
@@ -1259,6 +1265,7 @@
  "Berliner Festspiele, Schaperstraße 24, 10719, Berlin": null,
  "Berliner Festspiele: Haus der Berliner Festspiele, Schaperstraße 24, 10719, Berlin": null,
  "Berliner Hochschule für Technik (BHT), Mensa, Luxemburger Straße 10, 13353 Berlin": null,
+ "Berliner Hochschule für Technik (BHT), Raum D117/H3 Luxemburger Straße 10, 13353 Berlin": null,
  "Berliner Kunstmarkt": null,
  "Berliner MieterGemeinschaft Sonnenallee 101 12045 Berlin Deutschland": {
   "address": "Sonnenallee 101, 12045 Neukölln",

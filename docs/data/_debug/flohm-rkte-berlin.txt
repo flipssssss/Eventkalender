@@ -1,9 +1,9 @@
 teaser: 46
-dated: 3
-detail_ok: 40
+dated: 4
+detail_ok: 39
 detail_err: 0
-recur: 21
+recur: 20
 no_geo: 3
 geo: 50
-events: 140
+events: 136
 FEHLER:

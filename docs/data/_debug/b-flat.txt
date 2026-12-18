@@ -1,7 +1,6 @@
 top-keys: ['website', 'websiteSettings', 'collection', 'shoppingCart', 'shareButtons', 'showCart', 'localizedStrings', 'userAccountsContext', 'template', 'uiextensions', 'empty', 'emptyFolder', 'calendarView', 'pagination', 'upcoming']
-items: 15 | Events: 15
+items: 32 | Events: 32
 erstes item keys: ['id', 'collectionId', 'recordType', 'addedOn', 'updatedOn', 'starred', 'passthrough', 'tags', 'categories', 'workflowState', 'publishOn', 'authorId', 'systemDataId', 'systemDataVariants', 'systemDataSourceType', 'filename', 'mediaFocalPoint', 'colorData', 'urlId', 'title', 'sourceUrl', 'body', 'excerpt', 'location', 'customContent']
-  2026-12-17 21:00:00.506000 | Ania Paz Trio
   2026-12-18 21:00:00.506000 | THE TOUGHEST TENORS
   2026-12-19 21:00:00.506000 | Fuasi's Organ Ensemble
   2026-12-20 21:00:00.506000 | JJ Group / Seoul &amp; Berlin &nbsp;
@@ -16,3 +15,19 @@ erstes item keys: ['id', 'collectionId', 'recordType', 'addedOn', 'updatedOn', '
   2027-01-01 21:00:00.506000 | Amanda Mae Neujahrs Quartet
   2027-01-02 21:00:00.506000 | The „B-flat All-Stars“ present Ken Norris
   2027-01-03 21:00:00.506000 | Ilona Damięcka Quartet /PL, F, BR &nbsp;
+  2027-01-05 21:00:00.506000 | Lucía Martínez &amp; The Fearless
+  2027-01-06 21:00:00.936000 | Robins Nest - Jamsession
+  2027-01-07 21:00:00.506000 | Tuba Vibes Project
+  2027-01-08 21:00:00.506000 | Blowing Front
+  2027-01-09 21:00:00.506000 | Galana
+  2027-01-10 21:00:00.506000 | Large Ensemble Big Mama Society
+  2027-01-12 21:00:00.506000 | Trond Kallevåg
+  2027-01-13 21:00:00.936000 | Robins Nest - Jamsession
+  2027-01-14 21:00:00.506000 | Resurrection City
+  2027-01-15 21:00:00.506000 | CONEXÃO BERLIN
+  2027-01-16 21:00:00.506000 | Tight Lines feat. Mette Nadja (voc)
+  2027-01-17 21:00:00.506000 | FETE Bigband feat. Mette Nadja (voc)
+  2027-01-19 21:00:00.506000 | Tamara Lukasheva Band ZAKOHANA
+  2027-01-20 21:00:00.936000 | Robins Nest - Jamsession
+  2027-01-21 21:00:00.506000 | WAS NUN Sextett &nbsp;
+  2027-01-22 21:00:00.506000 | Fuasi's Tribute To The Jazz Crusaders &amp; Beyond

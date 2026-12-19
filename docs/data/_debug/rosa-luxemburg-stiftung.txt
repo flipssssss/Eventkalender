@@ -1,7 +1,7 @@
-Teaser: 189 | Berlin: 44 | andere Städte: 145 | mit Beschreibung: 37 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 194 | Berlin: 47 | andere Städte: 147 | mit Beschreibung: 39 | letzter Termin: 2027-03-12 16:30:45
 Monate:
   aktuell: 97 Teaser, 97 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
-  2027-01 POST: 64 Teaser, 64 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-01 POST: 69 Teaser, 69 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-02 POST: 17 Teaser, 15 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-03 POST: 14 Teaser, 13 neu, 2027-02-25 12:00:18 .. 2027-03-24 19:00:23 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
@@ -27,7 +27,9 @@ Monate:
   2027-01-06 19:00:00 | Berlin | Die Marx-Engels-Werke (MEW) werden siebzig
   2027-01-12 10:00:00 | Berlin | Der Holocaust - Was wussten die Deutschen?
   2027-01-12 18:30:24 | Berlin | Der Kampf gegen die Apartheid in Südafrika
+  2027-01-13 18:00:08 | Berlin | Internationalismus von unten: Auf zu neuer globaler Solidarität
   2027-01-14 17:00:00 | Berlin | Ein Abend in Erinnerung an Prof. Klaus Steinitz
+  2027-01-14 19:00:54 | Berlin | Aufbruch, Abbruch, Umbruch?
   2027-01-16 10:00:32 | Berlin | Algorithmus & Agitation
   2027-01-18 18:00:14 | Berlin | Kartografie der Kämpfe für das Leben im Iran
   2027-01-18 18:30:00 | Berlin | Jean Amery: Die Schiffbrüchigen (1935)
@@ -35,6 +37,7 @@ Monate:
   2027-01-19 19:00:00 | Berlin | Wer hat(te) Angst vor Clara Zetkin?
   2027-01-19 19:00:41 | Berlin | Buchpremiere: David Roussets „Die Tage unseres Todes“
   2027-01-22 19:00:00 | Berlin | Sudan: Revolution, Widerstand, Krieg und basisdemokratische Bewegungen
+  2027-01-22 19:00:04 | Berlin | „Deutschland, deine Fans. Staatsmacht versus Kurve“
   2027-01-26 10:00:00 | Berlin | Kriegstüchtigkeit und Sozialkahlschlag
   2027-01-26 18:00:00 | Berlin | Fritz-Cremer-Symposium
   2027-01-27 19:00:00 | Berlin | The Automaton and the Real: Navigating Exocapitalism, Accelerationism, and…

@@ -2672,6 +2672,12 @@
  },
  "Felix & Noemi, Berlin": null,
  "Felix Ruckert, Berlin": null,
+ "Felix, Berlin": {
+  "address": "Wendenschloßstraße, 12557 Köpenick",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.420854,
+  "lng": 13.5874715
+ },
  "Feministisches Zentrum Paula Panke Schulstraße 12 13187 Berlin Deutschland": null,
  "Festsaal Kreuzberg, Am Flutgraben 2, 12435, Berlin": {
   "address": "Am Flutgraben 2, 12435 Alt-Treptow",
@@ -2924,6 +2930,12 @@
  "GEW-Haus Ahornstr. 5 Berlin Deutschland": null,
  "GRETCHEN, Obentrautstraße 19-21, 10963, Berlin": null,
  "Galerie Newman, Berlin": null,
+ "Galerie im Turm, Berlin": {
+  "address": "10243 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5164408,
+  "lng": 13.4527125
+ },
  "GalileA FU Berlin, Otto-von-Simson-Straße 26 14195 Berlin": null,
  "GalileA, Rost- und Silberlaube an der FU Otto-von-Simson-Str. 26 14195 Berlin Deutschland": null,
  "GalileⒶ FU Berlin, 1. Obergeschoss der Silberlaube über der Mensa 2, Otto-von-Simson-Straße 26 14195 Berlin": null,
@@ -9376,6 +9388,12 @@
  "U-Bhf. Turmstraße Berlin": null,
  "U-Bhf. Turmstraße Berlin Deutschland": null,
  "U-Rosenthaler Platz, 10119 Berlin": {
+  "address": "Brunnenstraße, 10119 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5298999,
+  "lng": 13.4011206
+ },
+ "U-Rosenthaler Platz, Berlin": {
   "address": "Brunnenstraße, 10119 Mitte",
   "bezirk": "Mitte",
   "lat": 52.5298999,

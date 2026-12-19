@@ -1,6 +1,6 @@
-Events gesamt: 81 | mit Bild: 70 | mit Beschreibung: 69
-club/28354 (://about blank): 22 -> 22 Berlin | flyer=0 images=16 content=19
-club/98993 (Beate Uwe): 22 -> 22 Berlin | flyer=0 images=20 content=22
+Events gesamt: 81 | mit Bild: 71 | mit Beschreibung: 69
+club/28354 (://about blank): 24 -> 24 Berlin | flyer=0 images=18 content=21
+club/98993 (Beate Uwe): 21 -> 21 Berlin | flyer=0 images=20 content=21
 club/298230 (ROSA): 9 -> 9 Berlin | flyer=0 images=7 content=6
 promoter/82597 (BOAR Berlin): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/71007 (Buttons): 0 -> 0 Berlin | flyer=0 images=0 content=0
@@ -11,7 +11,7 @@ promoter/84128 (Klub Verboten): 3 -> 0 Berlin | flyer=0 images=3 content=2
 promoter/167895 (Lecken3000): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/137536 (Magic Dyke*): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/169756 (Mala Junta): 0 -> 0 Berlin | flyer=0 images=0 content=0
-promoter/109496 (PiepShow Berlin): 13 -> 13 Berlin | flyer=0 images=13 content=13
+promoter/109496 (PiepShow Berlin): 12 -> 12 Berlin | flyer=0 images=12 content=12
 promoter/112980 (Pinky Promise): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/119317 (Polyamor): 8 -> 7 Berlin | flyer=0 images=7 content=2
 promoter/52590 (Pornceptual): 7 -> 4 Berlin | flyer=0 images=7 content=7

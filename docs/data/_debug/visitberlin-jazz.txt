@@ -4,16 +4,13 @@ Event-Links: 16 | Events: 16
 Seiten:
   eine Seite: 16 Links
 
-Zeitraum der Starts: 2024-10-07 20:00:00 … 2027-04-06 20:00:00
+Zeitraum der Starts: 2024-10-07 20:00:00 … 2027-10-28 00:00:00
 
   2024-10-07 20:00:00 → 2027-02-14 19:00:00 | BAR JEDER VERNUNFT, Schaperstraße 24, 10719, Berlin | Heller & Bolam - L is for…
   2026-11-17 19:30:00 → 2026-12-29 22:00:00 | Art Stalker, Kaiser-Friedrich-Straße 67, 10627, Berlin | Session im ART Stalker
-  2026-12-18 19:30:00 → None | MS Goldberg, Havelufer
-Dischinger Brücke, 13581, Berlin | Jazz goes Synagogue
-  2026-12-18 19:30:00 → None | Schlossplatztheater, Alt-Köpenick 31/33, 12555, Berlin | Ä-Musik & Moonblind
-  2026-12-18 20:00:00 → None | Little Stage Berlin, Jonasstraße, 12053, Berlin | Big Shit Posse
   2026-12-20 17:00:00 → None | Evangelisch-Freikirchliche Gemeinde Steglitz (Baptisten), Rothenburgstraße 12a–13, 12165, Berlin | Jazz meets Christmas
   2026-12-30 20:00:00 → None | Art Stalker, Kaiser-Friedrich-Straße 67, 10627, Berlin | Voodoo Child live show - Club 27
+  2026-12-30 20:00:00 → None | Little Stage Berlin, Jonasstraße, 12053, Berlin | Peppis Jahresabschlusskonzert: SALVO / SCHICK / KNEER / STEIDLE
   2027-01-06 20:30:00 → 2027-05-05 20:30:00 | Luisenkirche, Gierkeplatz 4, 10585, Berlin | LUISEN105 – Improvisierte Musik im Chorsaal
   2027-01-09 20:00:00 → None | KulturBrauerei, Schönhauser Allee 36, 10435, Berlin | 30. TRADITIONELLER NEUJAHRS-BLUES
   2027-01-16 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | KELPIE – Kerstin Blodig & Ian Melrose
@@ -21,5 +18,7 @@ Dischinger Brücke, 13581, Berlin | Jazz goes Synagogue
   2027-01-28 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | BOOGIELICIOUS feat. HUBERT HOFHERR
   2027-01-30 20:00:00 → None | Petruskirche Lichterfelde, Oberhofer Platz, 12209, Berlin | THE BAKERY BROTHERS
   2027-02-18 20:00:00 → None | Heimathafen Neukölln, Karl-Marx-Straße 141, 12043, Berlin | THE MAGIC MUMBLE JUMBLE
+  2027-02-24 20:00:00 → None | Lido, Cuvrystraße 7, 10997, Berlin | GLASPERLENSPIEL - Club Tour 2027
   2027-02-26 20:00:00 → None | Kulturbrauerei - Maschinenhaus, Knaackstraße 97, 10435, Berlin | The Hamburg Blues Band & Friends feat. Will Wilde & Krissy Matthews
   2027-04-06 20:00:00 → None | Haus der Kulturen der Welt, John-Forster-Dulles-Allee 10, 10557, Berlin | Richard Bona Quintet
+  2027-10-28 00:00:00 → None | verschiedene Veranstaltungsorte, Berlin | Jazzfest Berlin 2027

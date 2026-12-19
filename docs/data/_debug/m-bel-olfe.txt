@@ -1,28 +1,5 @@
-event-blocks: 15 | Events: 15
+event-blocks: 22 | Events: 22
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Freitag, 18. Dez. 22:00
-  </div>
-  <div class="event-title">
-   DJ Putilla
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/DJ_Putilla_2026_12_18.jpg"/>
-  </div>
-  <div class="event-description">
-   Originally from Veracruz and based between Berlin and Mexico, DJ Putilla is a DJ, promoter, radio host, and founder of the itinerant queer party fiestuki, a project that connects Latinx talent and culture between Europe and Latin America.
-
-Their work has been key in creating spaces and events that amplify the Latinx presence within Berlins electronic music scene, connecting rhythms, identities, and dialogues that transcend borders.
-
-Their sound is reminiscent of the atmosphere of 
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -40,6 +17,28 @@ Their sound is reminiscent of the atmosphere of
   </div>
   <div class="event-description">
    Lecken agitator Skankstasy takes over for a pre-Christmas night of deep, rhythm-led House. Jazz-tinted edges, broken beat shuffles, and soulful selections to tune us into the wholesome stretch of the year.
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Sonntag, 20. Dez. 15:00
+  </div>
+  <div class="event-title">
+   Rabbit Hole
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+  <div class="event-description">
+   9 Autoren lesen 9 ihrer Werke
   </div>
  </div>
 </div>
@@ -83,7 +82,7 @@ Their sound is reminiscent of the atmosphere of
   <div class="event-image event-image--empty">
   </div>
   <div class="event-description">
-   Trinkbetreuung mit musikalischer Untermalung.
+   Trinkbetreuung mit musikalischer Untermalung von Maxine und Lee.
   </div>
  </div>
 </div>

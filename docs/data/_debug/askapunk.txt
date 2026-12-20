@@ -1,11 +1,6 @@
-API-Events: 32 | übernommen: 32
-  2026-12-19 16:00:00 | Punk | Køpi Dismas Flohmarkt!
-  2026-12-19 19:00:00 | Rock | Konzert
-  2026-12-19 19:00:00 | Punk | Meals on Wheels for Homeless
-  2026-12-19 19:00:00 | Punk | ANGRY KIDS & DOPE END
-  2026-12-19 19:30:00 | Punk | tiny giant shows present:  backwards charm + your somber eyes + feale + space cadet 64
-  2026-12-19 20:00:00 | None | BLAST CHRISTMAS – w/ The Allers, Joshburger, The Somnambulist
+API-Events: 27 | übernommen: 27
   2026-12-20 16:00:00 | None | MONDO VIDEO: SILENT NIGHT, DEADLY NIGHT + SILENT NIGHT, DEADLY NIGHT 4: INITIATION
+  2026-12-21 19:00:00 | Indie | Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)
   2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-22 19:00:00 | Punk | Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock) #schokoladenberlin
   2026-12-25 13:45:00 | None | Queer Tours for All! - Queer Kreuzberg
@@ -29,3 +24,5 @@ API-Events: 32 | übernommen: 32
   2027-02-06 20:00:00 | Punk | GHOST COP + DREAM COUNCIL + SHADOW PLAY
   2027-02-06 21:00:00 | Punk | Tape or Die B-Day bash with Vodka Juniors & Local Support
   2027-02-13 19:00:00 | Rock | ELDER (+ TEMPLE FANG) | FESTSAAL KREUZBERG - Berlin
+  2027-03-14 19:00:00 | Punk | NO TURNING BACK + DAGGER THREAT + PEACE OF MIND + CURSELIFTER
+  2027-04-11 19:00:00 | Punk | DRAUGVEIL + HELLTHORN + KRYK

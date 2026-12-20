@@ -1,28 +1,5 @@
-event-blocks: 22 | Events: 22
+event-blocks: 21 | Events: 21
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Samstag, 19. Dez. 22:00
-  </div>
-  <div class="event-title">
-   Skankstasy
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/Skankstasy_2026_12_19.jpg"/>
-  </div>
-  <div class="event-description">
-   Lecken agitator Skankstasy takes over for a pre-Christmas night of deep, rhythm-led House. Jazz-tinted edges, broken beat shuffles, and soulful selections to tune us into the wholesome stretch of the year.
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -83,6 +60,25 @@ event-blocks: 22 | Events: 22
   </div>
   <div class="event-description">
    Trinkbetreuung mit musikalischer Untermalung von Maxine und Lee.
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 25. Dez. 21:00
+  </div>
+  <div class="event-title">
+   1. Weihnachtstfeiertag
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
   </div>
  </div>
 </div>

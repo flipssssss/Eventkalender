@@ -5,7 +5,7 @@ Seiten:
   page=0: 17 Links, 17 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-19 18:00:00
+Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-19 13:00:00
 
   2026-03-29 09:00:00 → 2026-12-20 09:00:00 | Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin | Antikmarkt am Ostbahnhof
   2026-05-24 09:00:00 → 2026-12-20 09:00:00 | Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin | Flohmarkt Friedrichshagen - Trödelkultur par excellence
@@ -17,10 +17,10 @@ Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-19 18:00:00
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-11-27 14:00:00 → 2026-12-20 11:00:00 | Schloss und Gutshof Britz, Alt-Britz 73, 12359, Berlin | Nordische Märchenweihnacht
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
+  2026-12-06 11:00:00 → 2026-12-20 11:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 3. Merry Weihnachtsmarkt / Ho-Ho-Ho, What a Weihnachtsmarkt
+  2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
   2026-12-15 12:00:00 → 2026-12-21 12:00:00 | Verschiedene Orte, Berlin | Der KURZFILMTAG 2026
   2026-12-17 16:00:00 → 2026-12-20 23:00:00 | Diverse Veranstaltungsorte, Berlin | Louis Lewandowski Festival 2026
-  2026-12-19 11:00:00 → 2028-12-16 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
   2026-12-19 12:00:00 → 2026-12-20 12:00:00 | MAMPE MANUFAKTUR, Am Tempelhofer Berg 6, 10965, Berlin | Big Thriftmas Market
   2026-12-19 12:00:00 → 2026-12-20 20:00:00 | Preußenallee, Preußenallee, 14052, Berlin | Weihnachten in Westend
   2026-12-19 13:00:00 → 2026-12-20 13:00:00 | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | We Make Berlin Market
-  2026-12-19 18:00:00 → None | Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin | Heimlich Knüller & Friends on Ice

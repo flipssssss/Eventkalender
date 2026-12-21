@@ -78,6 +78,12 @@
   "lat": 52.4964166,
   "lng": 13.362414
  },
+ "10785 Berlin": {
+  "address": "10785 Tiergarten",
+  "bezirk": "Mitte",
+  "lat": 52.507352,
+  "lng": 13.3642182
+ },
  "10829 Berlin": {
   "address": "10829 Schöneberg",
   "bezirk": "Tempelhof-Schöneberg",
@@ -8626,6 +8632,7 @@
   "lat": 52.5633944,
   "lng": 13.3772792
  },
+ "Siegessäule in Berlin, Grosser Stern 1, 10785, Berlin": null,
  "Siegfriedstraße 12, 12051 Berlin": {
   "address": "Siegfriedstraße 12, 12051 Neukölln",
   "bezirk": "Neukölln",
@@ -9455,6 +9462,13 @@
   "lng": 13.3749883
  },
  "Uferstudios: Uferstudio 4, Badstraße 41a, 13357, Berlin": null,
+ "Ulme35, Ulmenallee 35, 14050, Berlin": null,
+ "Ulmenallee 35, 14050 Berlin": {
+  "address": "Ulmenallee 35, 14050 Westend",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.5180539,
+  "lng": 13.2675523
+ },
  "Under the raised train line, on the south side of Konnopke's Imbiss Schönhauser Allee 44b, Berlin": null,
  "Ungarische Botschaft, Unter den Linden 76, 10117 Berlin": null,
  "Universität Potsdam - Campus Griebnitzsee, Haus 6, Saal H.08, Am Neuen Palais 10, 14469 Potsdam, Berlin": null,

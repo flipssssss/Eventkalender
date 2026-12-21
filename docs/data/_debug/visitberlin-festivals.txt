@@ -1,26 +1,25 @@
 Liste: https://www.visitberlin.de/de/veranstaltungskalender-berlin?cat%5B0%5D=9312&cat%5B1%5D=9782&keys=&date_between%5Bmin%5D=&date_between%5Bmax%5D=&district=All&items_per_page=21
-Event-Links: 17 | Events: 17
+Event-Links: 16 | Events: 16
 
 Seiten:
-  page=0: 17 Links, 17 neu
+  page=0: 16 Links, 16 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-03-29 09:00:00 … 2026-12-19 13:00:00
+Zeitraum der Starts: 2026-11-16 00:00:00 … 2026-12-31 20:00:00
 
-  2026-03-29 09:00:00 → 2026-12-20 09:00:00 | Antikmarkt Ostbahnhof, Erich-Steinfurth-Straße 1, 10243, Berlin | Antikmarkt am Ostbahnhof
-  2026-05-24 09:00:00 → 2026-12-20 09:00:00 | Parkplatz S-Bhf. Friedrichshagen, Schöneicher Strasse / Ecke Dahlwitzer Landstrasse, 12587, Berlin | Flohmarkt Friedrichshagen - Trödelkultur par excellence
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-23 11:00:00 → 2026-12-22 11:00:00 | Altstadt Spandau, Markt 1, 13597, Berlin | Spandauer Weihnachtsmarkt
   2026-11-23 13:00:00 → 2026-12-27 12:00:00 | Schloss Charlottenburg in Berlin, Spandauer Damm 10 -22, 14059, Berlin | Weihnachtsmarkt am Schloss Charlottenburg
+  2026-11-23 14:00:00 → 2027-01-03 21:00:00 | Weihnachtsmarkt am KaDeWe, Tauentzienstraße 21-24, 10789, Berlin | SULDOK – Koreanische Trinkkultur und Kunsthandwerk am Wittenbergplatz
   2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
-  2026-11-27 14:00:00 → 2026-12-20 11:00:00 | Schloss und Gutshof Britz, Alt-Britz 73, 12359, Berlin | Nordische Märchenweihnacht
   2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
-  2026-12-06 11:00:00 → 2026-12-20 11:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 3. Merry Weihnachtsmarkt / Ho-Ho-Ho, What a Weihnachtsmarkt
   2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
   2026-12-15 12:00:00 → 2026-12-21 12:00:00 | Verschiedene Orte, Berlin | Der KURZFILMTAG 2026
-  2026-12-17 16:00:00 → 2026-12-20 23:00:00 | Diverse Veranstaltungsorte, Berlin | Louis Lewandowski Festival 2026
-  2026-12-19 12:00:00 → 2026-12-20 12:00:00 | MAMPE MANUFAKTUR, Am Tempelhofer Berg 6, 10965, Berlin | Big Thriftmas Market
-  2026-12-19 12:00:00 → 2026-12-20 20:00:00 | Preußenallee, Preußenallee, 14052, Berlin | Weihnachten in Westend
-  2026-12-19 13:00:00 → 2026-12-20 13:00:00 | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | We Make Berlin Market
+  2026-12-19 11:00:00 → 2028-12-16 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
+  2026-12-21 17:00:00 → None | Ulme35, Ulmenallee 35, 14050, Berlin | »Yalda-Fest«
+  2026-12-25 14:00:00 → None | Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin | Weihnachten im Winterquartier
+  2026-12-26 10:00:00 → None | Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin | Weihnachten im Winterquartier
+  2026-12-31 18:00:00 → 2027-01-01 18:00:00 | Siegessäule in Berlin, Grosser Stern 1, 10785, Berlin | WE ARE BERLIN – DAS SIGNAL
+  2026-12-31 20:00:00 → None | Brandenburger Tor, Pariser Platz, 10117, Berlin | Silvester am Brandenburger Tor 2026

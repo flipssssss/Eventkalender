@@ -1,20 +1,23 @@
-API-Events: 27 | übernommen: 27
-  2026-12-20 16:00:00 | None | MONDO VIDEO: SILENT NIGHT, DEADLY NIGHT + SILENT NIGHT, DEADLY NIGHT 4: INITIATION
+API-Events: 30 | übernommen: 30
   2026-12-21 19:00:00 | Indie | Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)
   2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-22 19:00:00 | Punk | Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock) #schokoladenberlin
   2026-12-25 13:45:00 | None | Queer Tours for All! - Queer Kreuzberg
+  2026-12-25 19:00:00 | Punk | Weihnachtstrinken mit: Klinge Komplex (rap, le) & Carmel Zoum (singer/dj/solar-punk) live
   2026-12-26 10:45:00 | None | Queer Tours for All! - Königsheide
   2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
+  2026-12-26 19:00:00 | Punk | Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop)
   2026-12-27 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-28 19:00:00 | Punk | Sempf (pop-punk/ HH) + Bistro11 (PopPunk/CollegeRock/ Bln) #berlinpunk
   2026-12-29 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-30 13:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
   2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
+  2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
   2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
+  2027-01-14 19:00:00 | Punk | THE SPITTERS (F) & MAGAZINO (Bln)
   2027-01-15 20:30:00 | Punk | Bluthuf, Krycek, Nerf, Peitsche
   2027-01-16 10:30:00 | Metal | Und wieder keen Geburtstag auffem Ponyhof
   2027-01-16 19:00:00 | Punk | KOHTI TUHOA + KORIDOR + URIN + INDUSTRY

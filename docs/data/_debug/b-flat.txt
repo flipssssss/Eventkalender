@@ -1,7 +1,6 @@
 top-keys: ['website', 'websiteSettings', 'collection', 'shoppingCart', 'shareButtons', 'showCart', 'localizedStrings', 'userAccountsContext', 'template', 'uiextensions', 'empty', 'emptyFolder', 'calendarView', 'pagination', 'upcoming']
-items: 36 | Events: 36
+items: 35 | Events: 35
 erstes item keys: ['id', 'collectionId', 'recordType', 'addedOn', 'updatedOn', 'starred', 'passthrough', 'tags', 'categories', 'workflowState', 'publishOn', 'authorId', 'systemDataId', 'systemDataVariants', 'systemDataSourceType', 'filename', 'mediaFocalPoint', 'colorData', 'urlId', 'title', 'sourceUrl', 'body', 'excerpt', 'location', 'customContent']
-  2026-12-20 21:00:00.506000 | JJ Group / Seoul &amp; Berlin &nbsp;
   2026-12-22 21:00:00.506000 | Dvora Davis SOUL THRIVERS
   2026-12-23 21:00:00.936000 | Robins Nest - Jamsession
   2026-12-26 21:00:00.506000 | Zotos Kompania - rembetico meets jazz
@@ -31,3 +30,4 @@ erstes item keys: ['id', 'collectionId', 'recordType', 'addedOn', 'updatedOn', '
   2027-01-22 21:00:00.506000 | Fuasi's Tribute To The Jazz Crusaders &amp; Beyond
   2027-01-23 21:00:00.506000 | Fuasi's Tribute To The Jazz Crusaders &amp; Beyond
   2027-01-24 21:00:00.506000 | Have you ever been Experienced?……..plays Jimi Hendrix today
+  2027-01-26 21:00:00.506000 | Antonio Dayyani Sextet (DK)

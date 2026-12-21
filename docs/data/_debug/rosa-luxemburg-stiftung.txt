@@ -1,8 +1,8 @@
-Teaser: 194 | Berlin: 47 | andere Städte: 147 | mit Beschreibung: 39 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 199 | Berlin: 47 | andere Städte: 152 | mit Beschreibung: 39 | letzter Termin: 2027-03-12 16:30:45
 Monate:
   aktuell: 97 Teaser, 97 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
-  2027-01 POST: 69 Teaser, 69 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-02 POST: 17 Teaser, 15 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-01 POST: 72 Teaser, 72 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-02 POST: 19 Teaser, 17 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-03 POST: 14 Teaser, 13 neu, 2027-02-25 12:00:18 .. 2027-03-24 19:00:23 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte

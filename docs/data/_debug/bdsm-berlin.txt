@@ -1,6 +1,6 @@
 URL: https://bdsm-berlin.de/kalender/
   HTTP-Status: 200
-  HTML-Länge: 421362 Zeichen
+  HTML-Länge: 421431 Zeichen
   JSON-LD vorhanden: True
   Events gefunden: 37
   Mögliche Programm-Unterseiten:
@@ -17,7 +17,7 @@ URL: https://bdsm-berlin.de/kalender/
     - https://bdsm-berlin.de/events/brettspiele-am-sonntag-2-482/?occurrence=2026-12-20&time=1797778800
     - https://bdsm-berlin.de/events/einsteigerinnen-treffen-494/?occurrence=2026-12-03
     - https://bdsm-berlin.de/events/friday-english-munch-atopia/?occurrence=2026-12-11&time=1797015600
-    - https://bdsm-berlin.de/events/friday-english-munch-tba/?occurrence=2026-12-18
+    - https://bdsm-berlin.de/events/friday-english-munch-atopia/?occurrence=2026-12-18&time=1797620400
     - https://bdsm-berlin.de/events/friday-english-munch-xmas/?occurrence=2026-12-04
     - https://bdsm-berlin.de/events/international-wednesday-munch-castle-522-918/?occurrence=2026-12-02
     - https://bdsm-berlin.de/events/international-wednesday-munch-castle-522-918/?occurrence=2026-12-09

@@ -670,7 +670,19 @@
   "lat": 52.5379218,
   "lng": 13.214183
  },
+ "Am Juliusturm 55, 13599 Haselhorst, Berlin": {
+  "address": "Am Juliusturm 55, 13599 Haselhorst",
+  "bezirk": "Spandau",
+  "lat": 52.5379218,
+  "lng": 13.214183
+ },
  "Am Kupfergraben 1, 10117 Berlin": {
+  "address": "Am Kupfergraben 1, 10117 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5216902,
+  "lng": 13.3932494
+ },
+ "Am Kupfergraben 1, 10117 Mitte, Berlin": {
   "address": "Am Kupfergraben 1, 10117 Mitte",
   "bezirk": "Mitte",
   "lat": 52.5216902,
@@ -871,6 +883,12 @@
   "lng": 13.2384164
  },
  "Arkonaplatz 1, 10435 Berlin": {
+  "address": "Arkonaplatz 1, 10435 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5379007,
+  "lng": 13.4024087
+ },
+ "Arkonaplatz 1, 10435 Mitte, Berlin": {
   "address": "Arkonaplatz 1, 10435 Mitte",
   "bezirk": "Mitte",
   "lat": 52.5379007,
@@ -1193,6 +1211,12 @@
   "lat": 52.4900117,
   "lng": 13.3886452
  },
+ "Bergmannstraße 106, 10961 Kreuzberg, Berlin": {
+  "address": "Bergmannstraße 106, 10961 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4899908,
+  "lng": 13.3886336
+ },
  "Bergmannstraße 12, 10961 Kreuzberg, Berlin": {
   "address": "Bergmannstraße 12, 10961 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -1317,6 +1341,12 @@
   "lng": 13.4027196
  },
  "Bernauer Straße 63-64, 13355 Berlin": {
+  "address": "Bernauer Straße 63-64, 13355 Prenzlauer Berg",
+  "bezirk": "Pankow",
+  "lat": 52.5405661,
+  "lng": 13.4030679
+ },
+ "Bernauer Straße 63-64, 13355 Prenzlauer Berg, Berlin": {
   "address": "Bernauer Straße 63-64, 13355 Prenzlauer Berg",
   "bezirk": "Pankow",
   "lat": 52.5405661,
@@ -1572,6 +1602,12 @@
   "lat": 52.5112571,
   "lng": 13.4589749
  },
+ "Boxhagener Platz 1, 10245 Friedrichshain, Berlin": {
+  "address": "10245 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5112571,
+  "lng": 13.4589749
+ },
  "Boxhagener Strasse 99, 01245 Berlin": {
   "address": "Boxhagener Straße 99, 10245 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -1766,6 +1802,12 @@
   "lat": 52.4130586,
   "lng": 13.3899419
  },
+ "Buckower Chaussee 25-35, 12277 Marienfelde, Berlin": {
+  "address": "Buckower Chaussee 25-35, 12277 Marienfelde",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4130586,
+  "lng": 13.3899419
+ },
  "Budapester Straße 38-50, 10787 Charlottenburg, Berlin": {
   "address": "Budapester Straße 38-50, 10787 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -1809,6 +1851,12 @@
  },
  "Busche Club, Berlin": null,
  "Bussardsteig 9, 14195 Berlin": {
+  "address": "Bussardsteig 9, 14195 Dahlem",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4669327,
+  "lng": 13.2747539
+ },
+ "Bussardsteig 9, 14195 Dahlem, Berlin": {
   "address": "Bussardsteig 9, 14195 Dahlem",
   "bezirk": "Steglitz-Zehlendorf",
   "lat": 52.4669327,
@@ -2676,6 +2724,12 @@
   "lat": 52.4912236,
   "lng": 13.3150557
  },
+ "Fehrbelliner Platz 1, 10707 Wilmersdorf, Berlin": {
+  "address": "Fehrbelliner Platz 1, 10707 Wilmersdorf",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.4912236,
+  "lng": 13.3150557
+ },
  "Felix & Noemi, Berlin": null,
  "Felix Ruckert, Berlin": null,
  "Felix, Berlin": {
@@ -3094,6 +3148,12 @@
   "lat": 52.4168112,
   "lng": 13.2896103
  },
+ "Goerzallee 189-223, 14167 Lichterfelde, Berlin": {
+  "address": "Goerzallee 189-223, 14167 Lichterfelde",
+  "bezirk": "Steglitz-Zehlendorf",
+  "lat": 52.4168112,
+  "lng": 13.2896103
+ },
  "Graefestraße 14, 10967 Berlin": {
   "address": "Graefestraße 14, 10967 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -3182,6 +3242,12 @@
   "lng": 13.3774557
  },
  "Großbeerenstraße 133, 12107 Berlin": {
+  "address": "Großbeerenstraße 133, 12107 Mariendorf",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4309937,
+  "lng": 13.3785171
+ },
+ "Großbeerenstraße 133, 12107 Mariendorf, Berlin": {
   "address": "Großbeerenstraße 133, 12107 Mariendorf",
   "bezirk": "Tempelhof-Schöneberg",
   "lat": 52.4309937,
@@ -3389,6 +3455,12 @@
   "lng": 13.4523792
  },
  "Hansastraße 188, 13088 Berlin": {
+  "address": "Hansastraße 188, 13088 Weißensee",
+  "bezirk": "Pankow",
+  "lat": 52.5555004,
+  "lng": 13.4860982
+ },
+ "Hansastraße 188, 13088 Weißensee, Berlin": {
   "address": "Hansastraße 188, 13088 Weißensee",
   "bezirk": "Pankow",
   "lat": 52.5555004,
@@ -4093,6 +4165,12 @@
   "lat": 52.4848253,
   "lng": 13.3441027
  },
+ "John-F.-Kennedy-Platz 1, 10825 Schöneberg, Berlin": {
+  "address": "John-F.-Kennedy-Platz 1, 10825 Schöneberg",
+  "bezirk": "Tempelhof-Schöneberg",
+  "lat": 52.4848253,
+  "lng": 13.3441027
+ },
  "John-Forster-Dulles-Allee 10, 10557 Berlin": null,
  "John-Foster-Dulles-Allee 10, 10557 Tiergarten, Berlin": {
   "address": "John-Foster-Dulles-Allee 10, 10557 Tiergarten",
@@ -4347,6 +4425,12 @@
   "lng": 13.436985
  },
  "Karl-Marx-Straße 107 12043 Berlin": {
+  "address": "Karl-Marx-Straße 107, 12043 Neukölln",
+  "bezirk": "Neukölln",
+  "lat": 52.479261,
+  "lng": 13.438204
+ },
+ "Karl-Marx-Straße 107, 12043 Berlin": {
   "address": "Karl-Marx-Straße 107, 12043 Neukölln",
   "bezirk": "Neukölln",
   "lat": 52.479261,
@@ -5180,6 +5264,12 @@
   "lat": 52.5338376,
   "lng": 13.514577
  },
+ "Landsberger Allee 364, 10365 Lichtenberg, Berlin": {
+  "address": "Landsberger Allee 364, 10365 Lichtenberg",
+  "bezirk": "Lichtenberg",
+  "lat": 52.5338376,
+  "lng": 13.514577
+ },
  "Landsberger Allee 77, 10249 Berlin": {
   "address": "Landsberger Allee 77, 10249 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -5435,6 +5525,12 @@
   "lng": 13.3591672
  },
  "Leopoldplatz, 13353 Berlin": {
+  "address": "Schulstraße, 13353 Wedding",
+  "bezirk": "Mitte",
+  "lat": 52.5463833,
+  "lng": 13.3591672
+ },
+ "Leopoldplatz, 13353 Wedding, Berlin": {
   "address": "Schulstraße, 13353 Wedding",
   "bezirk": "Mitte",
   "lat": 52.5463833,
@@ -6758,6 +6854,12 @@
   "lat": 52.5701384,
   "lng": 13.3279286
  },
+ "Ollenhauerstraße 107, 13403 Reinickendorf, Berlin": {
+  "address": "Ollenhauerstraße 107, 13403 Reinickendorf",
+  "bezirk": "Reinickendorf",
+  "lat": 52.5701384,
+  "lng": 13.3279286
+ },
  "Omayra Kulturzentrum, Dresdener Straße 15, 10999 Berlin": null,
  "Onkel-Tom-Straße 99, 14169 Berlin": {
   "address": "Onkel-Tom-Straße 99, 14169 Zehlendorf",
@@ -7164,6 +7266,12 @@
  },
  "Philharmonie, Großer Saal, Herbert-von-Karajan-Straße 1, 10785, Berlin": null,
  "Pichelswerder Straße 6, 13597 Berlin": {
+  "address": "Pichelswerderstraße 6, 13597 Spandau",
+  "bezirk": "Spandau",
+  "lat": 52.5295139,
+  "lng": 13.2144631
+ },
+ "Pichelswerderstraße 6, 13597 Spandau, Berlin": {
   "address": "Pichelswerderstraße 6, 13597 Spandau",
   "bezirk": "Spandau",
   "lat": 52.5295139,
@@ -8354,6 +8462,12 @@
   "lat": 52.5191183,
   "lng": 13.2967062
  },
+ "Schloßstraße 70, 14059 Charlottenburg, Berlin": {
+  "address": "Schloßstraße 70, 14059 Charlottenburg",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.5191183,
+  "lng": 13.2967062
+ },
  "Schloßstraße 9, 14059 Berlin": {
   "address": "Schloßstraße 9, 14059 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
@@ -8483,6 +8597,12 @@
   "bezirk": "Treptow-Köpenick",
   "lat": 52.4574864,
   "lng": 13.6279264
+ },
+ "Schöneicher Straße 1, 12587 Friedrichshagen, Berlin": {
+  "address": "Schöneicher Straße 1, 12587 Friedrichshagen",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4578134,
+  "lng": 13.6260219
  },
  "Schönfließer Straße 7, 10439 Berlin": {
   "address": "Schönfließer Straße 7, 10439 Prenzlauer Berg",
@@ -8964,6 +9084,12 @@
   "lng": 13.4315264
  },
  "Straße des 17. Juni 106, 10623 Berlin": {
+  "address": "Straße des 17. Juni 106, 10623 Charlottenburg",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.5141861,
+  "lng": 13.3356226
+ },
+ "Straße des 17. Juni 106, 10623 Charlottenburg, Berlin": {
   "address": "Straße des 17. Juni 106, 10623 Charlottenburg",
   "bezirk": "Charlottenburg-Wilmersdorf",
   "lat": 52.5141861,
@@ -9583,6 +9709,12 @@
   "lat": 52.5163747,
   "lng": 13.4681934
  },
+ "Voigtstraße 36, 12047 Berlin": {
+  "address": "Voigtstraße 36, 10247 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5163747,
+  "lng": 13.4681934
+ },
  "Volksbar, Rosa-Luxemburg-Straße 39, 10178 Berlin": null,
  "Volksbühne / Roter Salon Rosa-Luxemburg-Platz Berlin": null,
  "Volksbühne / Roter Salon Rosa-Luxemburg-Platz Berlin Deutschland": null,
@@ -9841,6 +9973,12 @@
   "lng": 13.4304753
  },
  "Wiesbadener Str. 53-55, 14197 Berlin": {
+  "address": "Wiesbadener Straße 53-55, 14197 Wilmersdorf",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.4735175,
+  "lng": 13.302305
+ },
+ "Wiesbadener Straße 53-55, 14197 Wilmersdorf, Berlin": {
   "address": "Wiesbadener Straße 53-55, 14197 Wilmersdorf",
   "bezirk": "Charlottenburg-Wilmersdorf",
   "lat": 52.4735175,

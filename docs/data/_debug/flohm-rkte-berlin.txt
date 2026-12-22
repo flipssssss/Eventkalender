@@ -1,9 +1,9 @@
-teaser: 46
-dated: 4
-detail_ok: 39
+teaser: 0
+dated: 0
+detail_ok: 0
 detail_err: 0
-recur: 20
-no_geo: 3
+recur: 0
+no_geo: 0
 geo: 50
-events: 136
 FEHLER:
+PAGE 403 Client Error: Forbidden for url: https://www.berlin.de/special/shopping/flohmaerkte/bezirk/

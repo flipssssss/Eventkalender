@@ -1,8 +1,8 @@
-Teaser: 199 | Berlin: 47 | andere Städte: 152 | mit Beschreibung: 39 | letzter Termin: 2027-03-12 16:30:45
+Teaser: 213 | Berlin: 47 | andere Städte: 166 | mit Beschreibung: 39 | letzter Termin: 2027-03-12 16:30:45
 Monate:
-  aktuell: 97 Teaser, 97 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
-  2027-01 POST: 72 Teaser, 72 neu, 2026-09-21 18:00:33 .. 2027-01-31 10:30:52 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
-  2027-02 POST: 19 Teaser, 17 neu, 2027-01-26 18:00:18 .. 2027-02-25 12:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  aktuell: 98 Teaser, 98 neu, 2026-11-01 08:00:18 .. 2026-12-29 19:00:30 | https://www.rosalux.de/veranstaltungen
+  2027-01 POST: 81 Teaser, 81 neu, 2026-10-27 17:45:18 .. 2027-01-31 14:00:49 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-02 POST: 23 Teaser, 21 neu, 2026-09-21 18:00:33 .. 2027-02-27 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-03 POST: 14 Teaser, 13 neu, 2027-02-25 12:00:18 .. 2027-03-24 19:00:23 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2026-12-01 10:00:00 | Berlin | "Ausradiert!" Wie die DDR-Literatur verschwand
   2026-12-02 18:00:11 | Berlin | Antisemitismus und die Neue Rechte
@@ -23,7 +23,6 @@ Monate:
   2026-12-16 16:00:00 | Berlin | Antiquarische Buchwoche
   2026-12-17 16:00:00 | Berlin | Antiquarische Buchwoche
   2026-12-18 16:00:00 | Berlin | Antiquarische Buchwoche
-  2026-09-21 18:00:33 | Berlin | Artists Against the Bomb
   2027-01-06 19:00:00 | Berlin | Die Marx-Engels-Werke (MEW) werden siebzig
   2027-01-12 10:00:00 | Berlin | Der Holocaust - Was wussten die Deutschen?
   2027-01-12 18:30:24 | Berlin | Der Kampf gegen die Apartheid in Südafrika
@@ -44,6 +43,7 @@ Monate:
   2027-01-28 15:00:00 | Berlin | „Es brennt, Brüder, es brennt…“
   2027-01-29 10:00:42 | Berlin | KI-Kapitalismus und Techfaschismus
   2027-01-29 19:00:42 | Berlin | Alternativen zu KI-Kapitalismus und Technofaschismus
+  2026-09-21 18:00:33 | Berlin | Artists Against the Bomb
   2027-02-03 19:00:16 | Berlin | Lesekreis in Präsenz: Rosa Luxemburg „Sozialreform oder Revolution“
   2027-02-04 19:00:00 | Berlin | Material und Materialismus. Der Streit in der KPD über eine marxistische…
   2027-03-01 19:00:00 | Berlin | Deutsche in der Résistance

@@ -1,2 +1,93 @@
-event-blocks: 0 | Events: 0
+event-blocks: 19 | Events: 19
 
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Donnerstag, 24. Dez. 21:00
+  </div>
+  <div class="event-title">
+   Heilig Abend
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Heilig_Abend_2026_12_24.jpg"/>
+  </div>
+  <div class="event-description">
+   Trinkbetreuung mit musikalischer Untermalung von Bully &amp; Wendy
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 25. Dez. 21:00
+  </div>
+  <div class="event-title">
+   1. Weihnachtstfeiertag
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Samstag, 26. Dez. 21:00
+  </div>
+  <div class="event-title">
+   2. Weihnachtsfeiertag
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Dienstag, 29. Dez. 18:00
+  </div>
+  <div class="event-title">
+   Fake NYE 26
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/Fake_NYE_26_2026_12_29.jpg"/>
+  </div>
+  <div class="event-description">
+   FAKE SILVESTER IST WIEDER DA
+
+Zufaellige Countdowns! -- 
+Auftritte -- 
+Knutschen. -- 
+
+Bleach -- 
+Mari Corolla -- 
+Free Unwanted Music  -- 
+Idzi Ssck -- 
+Souci --
+  </div>
+ </div>
+</div>

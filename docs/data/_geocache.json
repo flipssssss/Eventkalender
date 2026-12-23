@@ -1073,6 +1073,12 @@
   "lng": 13.3274958
  },
  "Badenscher Hof Jazzclub, Badensche Str. 29, 10715, Berlin": null,
+ "Badenscher Hof, Badensche Straße 29, 10715, Berlin": {
+  "address": "Badensche Straße 29, 10715 Wilmersdorf",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "lat": 52.4862449,
+  "lng": 13.3274958
+ },
  "Badstraße 41a, 13357 Berlin": {
   "address": "Badstraße 41a, 13357 Gesundbrunnen",
   "bezirk": "Mitte",
@@ -8920,6 +8926,18 @@
   "lng": 13.4187281
  },
  "Sonntagsclub, Sonntags-Club e.V., Greifenhagener Str. 28, 10437 Berlin": null,
+ "Sophiensaele, Sophienstraße 18, 10178, Berlin": {
+  "address": "Sophienstraße 18, 10178 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5258825,
+  "lng": 13.4016022
+ },
+ "Sophienstraße 18, 10178 Berlin": {
+  "address": "Sophienstraße 18, 10178 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5258825,
+  "lng": 13.4016022
+ },
  "Sophienstraße 18, 10178 Mitte, Berlin": {
   "address": "Sophienstraße 18, 10178 Mitte",
   "bezirk": "Mitte",
@@ -8933,6 +8951,7 @@
   "lat": 52.5258825,
   "lng": 13.4016022
  },
+ "Sophiensæle, Festsaal, Sophienstraße 18, 10178, Berlin": null,
  "Sozialer Treffpunkt Kandeler Weg 3, Berlin": null,
  "Spandauer Damm 10 -22, 14059 Berlin": {
   "address": "Spandauer Damm 10-22, 14059 Charlottenburg",

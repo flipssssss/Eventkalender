@@ -1,21 +1,20 @@
-API-Events: 31 | übernommen: 31
-  2026-12-22 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
-  2026-12-22 19:00:00 | Punk | Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock) #schokoladenberlin
+API-Events: 30 | übernommen: 30
   2026-12-25 13:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-25 19:00:00 | Punk | Weihnachtstrinken mit: Klinge Komplex (rap, le) & Carmel Zoum (singer/dj/solar-punk) live
   2026-12-26 10:45:00 | None | Queer Tours for All! - Königsheide
-  2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
   2026-12-26 19:00:00 | Punk | Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop)
+  2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
   2026-12-27 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-28 19:00:00 | Punk | Sempf (pop-punk/ HH) + Bistro11 (PopPunk/CollegeRock/ Bln) #berlinpunk
   2026-12-29 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-30 13:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
+  2026-12-31 20:00:00 | Punk | NYE: THIRD LUNG (mutant-punk) + BIG GAINER (synth-punk) + Van Urst x Fevering & Co (cover set) + DJs WHYWOLF & COOL CAT TOMMY T
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
   2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
-  2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
+  2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-13 19:00:00 | Metal | Kolosser + Zweikant
   2027-01-14 19:00:00 | Punk | THE SPITTERS (F) & MAGAZINO (Bln)
   2027-01-15 20:30:00 | Punk | Bluthuf, Krycek, Nerf, Peitsche
@@ -29,3 +28,4 @@ API-Events: 31 | übernommen: 31
   2027-02-06 21:00:00 | Punk | Tape or Die B-Day bash with Vodka Juniors & Local Support
   2027-02-13 19:00:00 | Rock | ELDER (+ TEMPLE FANG) | FESTSAAL KREUZBERG - Berlin
   2027-03-14 19:00:00 | Punk | NO TURNING BACK + DAGGER THREAT + PEACE OF MIND + CURSELIFTER
+  2027-04-11 19:00:00 | Punk | DRAUGVEIL + HELLTHORN + KRYK

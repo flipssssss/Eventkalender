@@ -1,7 +1,7 @@
-Vorstellungen gesamt: 0 | Filmbilder: 0
-Sputnik: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/31975
-Lichtblick: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/30219
-Kino Zukunft: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/35972
-Ladenkino: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/35211
-Wolf Kino: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/38197
-Klick Kino: FEHLER 403 Client Error: Forbidden for url: https://www.berlin.de/kino/_bin/kinodetail.php/37946
+Vorstellungen gesamt: 331 | Filmbilder: 251
+Sputnik: 75 Vorstellungen
+Lichtblick: 18 Vorstellungen
+Kino Zukunft: 12 Vorstellungen
+Ladenkino: 159 Vorstellungen
+Wolf Kino: 48 Vorstellungen
+Klick Kino: 19 Vorstellungen

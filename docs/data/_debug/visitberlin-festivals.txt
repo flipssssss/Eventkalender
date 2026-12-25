@@ -5,7 +5,7 @@ Seiten:
   page=0: 19 Links, 19 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-12 20:00:00
+Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-13 19:30:00
 
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
@@ -13,7 +13,6 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-12 20:00:00
   2026-11-23 14:00:00 → 2027-01-03 21:00:00 | Weihnachtsmarkt am KaDeWe, Tauentzienstraße 21-24, 10789, Berlin | SULDOK – Koreanische Trinkkultur und Kunsthandwerk am Wittenbergplatz
   2026-11-23 15:00:00 → 2026-12-28 22:00:00 | Der Weinlobbyist - Restaurant & Weinbar, Kolonnenstraße 62, 10827, Berlin | Der Weinlobbyist | Mini-Weihnachtsmarkt
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
-  2026-12-04 12:00:00 → 2026-12-24 10:00:00 | Markthalle Neun, Eisenbahnstraße 42, 10997, Berlin | 2. Merry Wochenmarkt / Friede, Freude, Festtagsbraten
   2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
   2026-12-25 14:00:00 → None | Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin | Weihnachten im Winterquartier
   2026-12-26 10:00:00 → None | Weihnachtsmarkt im Winterquartier Berlin, Modersohnstraße 35-45, 10245, Berlin | Weihnachten im Winterquartier
@@ -26,3 +25,4 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-12 20:00:00
   2027-01-09 12:00:00 → None | Colosseum, Schönhauser Allee 123, 10437, Berlin | Fritz Charity Flohmarkt – Stöbern für den juten Zweck
   2027-01-10 18:30:00 → 2027-04-21 20:30:00 | Verschiedene Orte, Berlin | 24. StummfilmKonzerte-Festival 2027
   2027-01-12 20:00:00 → 2027-01-13 20:00:00 | Sophiensæle, Festsaal, Sophienstraße 18, 10178, Berlin | Ekin Tunçeli: heartquake
+  2027-01-13 19:30:00 → None | HAU1 - HAU Hebbel am Ufer, Stresemannstraße 29, 10963, Berlin | 20. British Shorts Kurzfilmfestival

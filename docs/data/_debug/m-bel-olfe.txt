@@ -1,28 +1,5 @@
-event-blocks: 19 | Events: 19
+event-blocks: 18 | Events: 18
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Donnerstag, 24. Dez. 21:00
-  </div>
-  <div class="event-title">
-   Heilig Abend
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image">
-   <img alt="" src="ProgrammFotos/Heilig_Abend_2026_12_24.jpg"/>
-  </div>
-  <div class="event-description">
-   Trinkbetreuung mit musikalischer Untermalung von Bully &amp; Wendy
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -88,6 +65,28 @@ Mari Corolla --
 Free Unwanted Music  -- 
 Idzi Ssck -- 
 Souci --
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Donnerstag, 31. Dez. 18:00
+  </div>
+  <div class="event-title">
+   Sylvester geschlossen
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
+  </div>
+  <div class="event-description">
+   Wir wuenschen einen guten Rutsch und alles Gute fuer das Neue Jahr.
   </div>
  </div>
 </div>

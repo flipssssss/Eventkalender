@@ -3406,6 +3406,7 @@
   "lat": 52.4999566,
   "lng": 13.3871576
  },
+ "HAU1 - HAU Hebbel am Ufer, Stresemannstraße 29, 10963, Berlin": null,
  "HAU2 Hallesches Ufer 34 10963 Berlin Deutschland": null,
  "HAU2 Hallesches Ufer 34 10963, 10963 Berlin": null,
  "HU Campus Mitte, Dorotheenstraße 24, Raum 1.204, 10117 Berlin": null,
@@ -4890,6 +4891,12 @@
   "lng": 13.4183107
  },
  "Krankenhauskirche im Wuhlgarten, Brebacher Weg 15, 12683, Berlin": null,
+ "Kreutziger 18 (Friedrichshain) Berlin Deutschland": {
+  "address": "Kreutzigerstraße 18, 10247 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5130346,
+  "lng": 13.459936
+ },
  "Kreutziger Str. 19, 10247 Berlin-Friedrichshain": {
   "address": "Kreutzigerstraße 19, 10247 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -9121,6 +9128,12 @@
   "lng": 13.3234541
  },
  "Street fair location, Fuggerstraße / Welserstraße, Berlin, 10777, Germany": null,
+ "Stresemannstraße 29, 10963 Berlin": {
+  "address": "Stresemannstraße 29, 10963 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4999566,
+  "lng": 13.3871576
+ },
  "Stresemannstraße 29, 10963 Kreuzberg, Berlin": {
   "address": "Stresemannstraße 29, 10963 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",

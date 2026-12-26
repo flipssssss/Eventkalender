@@ -1,6 +1,4 @@
-API-Events: 39 | übernommen: 39
-  2026-12-25 13:45:00 | None | Queer Tours for All! - Queer Kreuzberg
-  2026-12-25 19:00:00 | Punk | Weihnachtstrinken mit: Klinge Komplex (rap, le) & Carmel Zoum (singer/dj/solar-punk) live
+API-Events: 38 | übernommen: 38
   2026-12-26 10:45:00 | None | Queer Tours for All! - Königsheide
   2026-12-26 19:00:00 | Punk | Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop)
   2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
@@ -18,8 +16,8 @@ API-Events: 39 | übernommen: 39
   2027-01-09 11:45:00 | None | Queer Tours for All! - Queer Königsheide
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
   2027-01-10 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
-  2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
   2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
+  2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
   2027-01-12 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2027-01-13 19:00:00 | Metal | Kolosser + Zweikant
   2027-01-14 19:00:00 | Punk | THE SPITTERS (F) & MAGAZINO (Bln)
@@ -29,3 +27,5 @@ API-Events: 39 | übernommen: 39
   2027-01-16 19:00:00 | Punk | KOHTI TUHOA + KORIDOR + URIN + INDUSTRY
   2027-01-17 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2027-01-22 19:00:00 | Punk | DRAMATIST
+  2027-01-24 19:00:00 | Metal | KAERY ANN + JULIA WITAS + HANNAH LOUVE BENEDUM
+  2027-01-26 19:00:00 | Punk | Yur mum (rock duo/ brazil + UK) + gândara (stoner duo/ berlin) at Schokoladen

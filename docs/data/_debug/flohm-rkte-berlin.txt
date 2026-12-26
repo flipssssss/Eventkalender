@@ -1,9 +1,12 @@
 teaser: 46
 dated: 5
-detail_ok: 38
-detail_err: 0
-recur: 20
+detail_ok: 35
+detail_err: 3
+recur: 19
 no_geo: 3
 geo: 50
 events: 137
 FEHLER:
+DETAIL 429 Client Error: Too Many Requests for url: https://www.berlin.de/special/shopping/flohmaerkte/7403870-1724959-fietsenboerse-berliner-fahrradmarkt.html
+DETAIL 429 Client Error: Too Many Requests for url: https://www.berlin.de/special/shopping/flohmaerkte/9356695-1724959-flohmarkt-marienfelde-metro.html
+DETAIL 429 Client Error: Too Many Requests for url: https://www.berlin.de/special/shopping/flohmaerkte/9759451-1724959-jordan-flohmarkt.html

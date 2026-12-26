@@ -1,4 +1,4 @@
-Listenseite: 20 Event-Slugs gefunden
+Listenseite: 19 Event-Slugs gefunden
 Events gebaut: 19
 
 --- DIAGNOSE 1. Detailseite ---

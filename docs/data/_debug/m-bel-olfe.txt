@@ -1,24 +1,5 @@
-event-blocks: 18 | Events: 18
+event-blocks: 17 | Events: 17
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Freitag, 25. Dez. 21:00
-  </div>
-  <div class="event-title">
-   1. Weihnachtstfeiertag
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image event-image--empty">
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -87,6 +68,25 @@ Souci --
   </div>
   <div class="event-description">
    Wir wuenschen einen guten Rutsch und alles Gute fuer das Neue Jahr.
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 1. Jan. 18:00
+  </div>
+  <div class="event-title">
+   Neujahr geschlossen
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image event-image--empty">
   </div>
  </div>
 </div>

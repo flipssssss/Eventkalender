@@ -3605,6 +3605,12 @@
  "Haus der Statistik, Otto-Braun-Straße 70-72, 10178 Berlin": null,
  "Haus der Visionäre, Eichenstraße 4A, 12435, Berlin": null,
  "Haus des Rundfunks, Masurenallee 8-14, 14057, Berlin": null,
+ "Haus. Kunst. Mitte., Heidestraße 54, 10557, Berlin": {
+  "address": "Heidestraße 54, 10557 Moabit",
+  "bezirk": "Mitte",
+  "lat": 52.5301032,
+  "lng": 13.3683003
+ },
  "Hausprojekt Burge Burgemeisterstraße 17 12103 Berlin Deutschland": {
   "address": "Burgemeisterstraße 17-18, 12103 Tempelhof",
   "bezirk": "Tempelhof-Schöneberg",
@@ -7292,6 +7298,12 @@
  },
  "Pickle Bar, Berlin": null,
  "Piekfeiner Laden - Hausprojekt Wönnichstr. 103 Berlin Deutschland": null,
+ "Piekfeiner Laden, Berlin": {
+  "address": "Wönnichstraße, 10317 Rummelsburg",
+  "bezirk": "Lichtenberg",
+  "lat": 52.5016057,
+  "lng": 13.4955388
+ },
  "Pirata Patata Kohlfurter Str. 33 10999 Berlin Deutschland": {
   "address": "Regina-Jonas-Straße 33, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -10235,6 +10247,12 @@
  },
  "XXL – Berlin Pornokino & Sexshop": null,
  "XXL – Berlin, Pornokino & Sexshop": null,
+ "YSY, Berlin": {
+  "address": "Liebigstraße, 10247 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5158118,
+  "lng": 13.4591706
+ },
  "YUMMY Vintage – Berlin Neukölln, Bürknerstraße 12, 12047, Berlin": null,
  "Yaam (an der Schillingbrücke) An der Schillingbrücke 3 Berlin": {
   "address": "An der Schillingbrücke 3, 10243 Friedrichshain",

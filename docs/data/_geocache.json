@@ -2380,6 +2380,7 @@
   "lng": 13.3083771
  },
  "Die 7 Landesvertretungen in den Ministergärten, In den Ministergärten 3-10, 10117, Berlin": null,
+ "DieLinke, Zeughofstraße 22, 10997 Berlin": null,
  "Dircksenstraße 2, 10179 Mitte, Berlin": {
   "address": "Dircksenstraße 2, 10179 Mitte",
   "bezirk": "Mitte",
@@ -10330,6 +10331,12 @@
   "bezirk": "Mitte",
   "lat": 52.5184355,
   "lng": 13.3975301
+ },
+ "Zeughofstraße 22, 10997 Berlin": {
+  "address": "Zeughofstraße 22, 10997 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4998941,
+  "lng": 13.4331087
  },
  "Zickenplatz, Kottbusser Damm, 10967 Berlin": null,
  "Ziegelstraße 5, 10117 Berlin": {

@@ -1,7 +1,4 @@
-API-Events: 38 | übernommen: 38
-  2026-12-26 10:45:00 | None | Queer Tours for All! - Königsheide
-  2026-12-26 19:00:00 | Punk | Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop)
-  2026-12-26 19:00:00 | Punk | THE REBEL RIOT (Punk) + BITTER JEAN (Hardcore) + HABGIER (HC-Punk)
+API-Events: 35 | übernommen: 35
   2026-12-27 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2026-12-28 19:00:00 | Punk | Sempf (pop-punk/ HH) + Bistro11 (PopPunk/CollegeRock/ Bln) #berlinpunk
   2026-12-29 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
@@ -10,14 +7,14 @@ API-Events: 38 | übernommen: 38
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
   2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2027-01-05 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
-  2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-07 19:00:00 | Punk | DIE VERLIERER (ZUSATZSHOW) + GINA D‘ORIO & CHRIS IMLER + JEFF CLARKE
+  2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-08 19:00:00 | Punk | DIE VERLIERER + DEAR OMEN + TENSE
   2027-01-09 11:45:00 | None | Queer Tours for All! - Queer Königsheide
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
   2027-01-10 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
-  2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
+  2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
   2027-01-12 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2027-01-13 19:00:00 | Metal | Kolosser + Zweikant
   2027-01-14 19:00:00 | Punk | THE SPITTERS (F) & MAGAZINO (Bln)
@@ -29,3 +26,6 @@ API-Events: 38 | übernommen: 38
   2027-01-22 19:00:00 | Punk | DRAMATIST
   2027-01-24 19:00:00 | Metal | KAERY ANN + JULIA WITAS + HANNAH LOUVE BENEDUM
   2027-01-26 19:00:00 | Punk | Yur mum (rock duo/ brazil + UK) + gândara (stoner duo/ berlin) at Schokoladen
+  2027-01-30 20:00:00 | Punk | CLUBS // DBR // APOLLO // BROOM
+  2027-02-06 19:00:00 | Punk | Mahler/Fondermann & the beast (Indie_Punk/HH) + Litbarski (Punk/Bln)
+  2027-02-06 20:00:00 | Punk | GHOST COP + DREAM COUNCIL + SHADOW PLAY

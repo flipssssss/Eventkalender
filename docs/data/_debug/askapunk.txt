@@ -1,10 +1,10 @@
-API-Events: 35 | übernommen: 35
-  2026-12-27 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
+API-Events: 36 | übernommen: 36
   2026-12-28 19:00:00 | Punk | Sempf (pop-punk/ HH) + Bistro11 (PopPunk/CollegeRock/ Bln) #berlinpunk
   2026-12-29 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2026-12-30 13:45:00 | None | Queer Tours for All! - Radical Queer Youth Prenzlauer Berg
   2026-12-31 20:00:00 | Punk | NYE: THIRD LUNG (mutant-punk) + BIG GAINER (synth-punk) + Van Urst x Fevering & Co (cover set) + DJs WHYWOLF & COOL CAT TOMMY T
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
+  2027-01-02 21:30:00 | Punk | Krise + Bomb Out + Leistungsträger
   2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2027-01-05 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2027-01-07 19:00:00 | Punk | DIE VERLIERER (ZUSATZSHOW) + GINA D‘ORIO & CHRIS IMLER + JEFF CLARKE
@@ -13,10 +13,11 @@ API-Events: 35 | übernommen: 35
   2027-01-09 11:45:00 | None | Queer Tours for All! - Queer Königsheide
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
   2027-01-10 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
-  2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
   2027-01-11 19:00:00 | Punk | ALIEN BOY + SORRY IM LATE + MUSSELDOG
+  2027-01-11 19:00:00 | Punk | SLOW MASS / OUTLANDER
   2027-01-12 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
   2027-01-13 19:00:00 | Metal | Kolosser + Zweikant
+  2027-01-14 19:00:00 | Punk | CLAVV + MANDY + SILIKON
   2027-01-14 19:00:00 | Punk | THE SPITTERS (F) & MAGAZINO (Bln)
   2027-01-15 20:30:00 | Punk | Bluthuf, Krycek, Nerf, Peitsche
   2027-01-16 10:30:00 | Metal | Und wieder keen Geburtstag auffem Ponyhof
@@ -28,4 +29,3 @@ API-Events: 35 | übernommen: 35
   2027-01-26 19:00:00 | Punk | Yur mum (rock duo/ brazil + UK) + gândara (stoner duo/ berlin) at Schokoladen
   2027-01-30 20:00:00 | Punk | CLUBS // DBR // APOLLO // BROOM
   2027-02-06 19:00:00 | Punk | Mahler/Fondermann & the beast (Indie_Punk/HH) + Litbarski (Punk/Bln)
-  2027-02-06 20:00:00 | Punk | GHOST COP + DREAM COUNCIL + SHADOW PLAY

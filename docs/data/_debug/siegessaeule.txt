@@ -1,5 +1,4 @@
 Tage: 30 | Events (vor Dedup): 0 | mit Venue: 0 | via r.jina.ai
-2026-12-28: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2026-12-28
 2026-12-29: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2026-12-29
 2026-12-30: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2026-12-30
 2026-12-31: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2026-12-31
@@ -29,3 +28,4 @@ Tage: 30 | Events (vor Dedup): 0 | mit Venue: 0 | via r.jina.ai
 2027-01-24: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2027-01-24
 2027-01-25: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2027-01-25
 2027-01-26: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2027-01-26
+2027-01-27: FEHLER 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.siegessaeule.de/en/events/?date=2027-01-27

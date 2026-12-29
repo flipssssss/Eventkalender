@@ -9830,6 +9830,7 @@
  "WB13, Am Berl 13, 13051 Berlin": null,
  "Wagenburg Lohmühle Lohmühlenstr. 17 12435 Berlin Deutschland": null,
  "Wagenburg Lohmühle Lohmühlenstr. 17 12435, 12435 Berlin": null,
+ "Wagendorf Wuhlheide An der Wuhlheide 131b 12459 Berlin Deutschland": null,
  "Wagenplatz Kinderbauenhof Adalbertstraße 69, 10997 Berlin Deutschland": null,
  "Wagenplatz Kinderbauernhof, Adalbertstraße 69, 10997 Berlin": null,
  "Wagenplatz Scheffel 21 Berlin": null,
@@ -10575,6 +10576,12 @@
   "bezirk": "Neukölln",
   "lat": 52.4765857,
   "lng": 13.4204865
+ },
+ "radialsystem, Holzmarktstraße 33, 10243, Berlin": {
+  "address": "Holzmarktstraße 33, 10243 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5103673,
+  "lng": 13.4286199
  },
  "rag über Stadtteilarbeit und Antifaschismus im \"Sozialen Zentrum Aenne Saefkow\", Berlin": null,
  "rk and antifascism at the “Soziales Zentrum Aenne Saefkow”, Berlin": null,

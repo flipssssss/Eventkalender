@@ -1,5 +1,8 @@
-Events (vor Dedup): 60
-https://stressfaktor.squat.net/termine/alle page 0: 30 Events (2026-12-28…2026-12-31)
-https://stressfaktor.squat.net/termine/alle page 1: 30 Events (2026-12-31…2027-01-03)
-https://stressfaktor.squat.net/termine/alle page 2: FEHLER HTTPSConnectionPool(host='stressfaktor.squat.net', port=443): Read timed out. (read timeout=25)
-Anubis-Notizen: PoW: difficulty=2 nonce=44 hash=0087210fddf1… pass-status=200 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']
+Events (vor Dedup): 150
+https://stressfaktor.squat.net/termine/alle page 0: 30 Events (2026-12-29…2026-12-31)
+https://stressfaktor.squat.net/termine/alle page 1: 30 Events (2026-12-31…2027-01-04)
+https://stressfaktor.squat.net/termine/alle page 2: 30 Events (2027-01-04…2027-01-07)
+https://stressfaktor.squat.net/termine/alle page 3: 30 Events (2027-01-07…2027-01-10)
+https://stressfaktor.squat.net/termine/alle page 4: 30 Events (2027-01-10…2027-01-14)
+https://stressfaktor.squat.net/termine/alle page 5: FEHLER HTTPSConnectionPool(host='stressfaktor.squat.net', port=443): Read timed out. (read timeout=25)
+Anubis-Notizen: PoW: difficulty=2 nonce=72 hash=005e023c6ac7… pass-status=200 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']

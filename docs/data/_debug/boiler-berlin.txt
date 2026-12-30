@@ -1,8 +1,8 @@
 Events: 7
-  2026-12-29 17:00:00 | Tuesday Infusions
   2026-12-30 17:00:00 | Wednesday Infusions
   2026-12-31 17:00:00 | Aufgüsse an Silvester
   2027-01-01 17:00:00 | New Year's Docking *PRESALE SOLD OUT*
   2027-01-01 17:00:00 | Friday Infusions
   2027-01-02 17:00:00 | Saturday Infusions
   2027-01-03 17:00:00 | Docking Sonntag 3.1.2027 *VORVERKAUF jetzt online*
+  2027-01-03 17:00:00 | Sunday Infusions

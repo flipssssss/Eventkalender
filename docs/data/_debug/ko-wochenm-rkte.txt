@@ -1,9 +1,9 @@
-teaser: 0
+teaser: 16
 dated: 0
-detail_ok: 0
+detail_ok: 13
 detail_err: 0
-recur: 0
-no_geo: 0
+recur: 12
+no_geo: 3
 geo: 28
+events: 72
 FEHLER:
-PAGE 403 Client Error: Forbidden for url: https://www.berlin.de/special/shopping/biomarkt/

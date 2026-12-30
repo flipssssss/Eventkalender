@@ -2408,6 +2408,7 @@
  },
  "Dorfkirche Schöneberg Hauptstraße 47- 48 10827 Berlin Deutschland": null,
  "Dorfplatz (Fhain) Rigaerstr. Ecke Liebigstr. 10247 Berlin Deutschland": null,
+ "Dorfplatz, Rigaer Straße Ecke Liebigstraße , 10247 Berlin": null,
  "Dorotheenstraße 24, 10117 Berlin": {
   "address": "Dorotheenstraße 24, 10117 Mitte",
   "bezirk": "Mitte",
@@ -5610,6 +5611,12 @@
   "lat": 52.5186639,
   "lng": 13.4576357
  },
+ "Liebigstraße 1024, 10247 Berlin": {
+  "address": "Liebigstraße, 10247 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5186639,
+  "lng": 13.4576357
+ },
  "Liebigstraße 19, 10247 Berlin": {
   "address": "Liebigstraße 19, 10247 Friedrichshain",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -7449,6 +7456,7 @@
  "Potse Zollgarage, Columbiadamm 10, 12101 Berlin": null,
  "Prachttomate Bornsdorfer Straße 9-11, 12053 Berlin": null,
  "Prachttomate, Bornsdorfer Straße 9-11, 12053 Berlin": null,
+ "Praxis am Pfefferberg, Berlin": null,
  "Prenzlauer Allee 227/228, 10405 Prenzlauer Berg, Berlin": {
   "address": "Prenzlauer Allee 227/228, 10405 Prenzlauer Berg",
   "bezirk": "Pankow",

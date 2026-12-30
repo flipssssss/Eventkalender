@@ -1,6 +1,5 @@
-Events: 16
-Regeln gefunden: 6
-  Jeden 1. Sonntag im Monat -> DYKE MOVIE NIGHT
+Events: 14
+Regeln gefunden: 5
   Jeden 3. Montag im Monat -> FLINTA*-Lesekreis
   Jeden 2. Dienstag im Monat -> Internationalist Night with Perspektive Selbstverwaltung
   Jeden 1. Mittwoch im Monat -> Tea, Thoughts and Theories

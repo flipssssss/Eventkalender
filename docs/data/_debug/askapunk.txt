@@ -1,11 +1,10 @@
-API-Events: 38 | übernommen: 38
-  2026-12-31 20:00:00 | Punk | NYE: THIRD LUNG (mutant-punk) + BIG GAINER (synth-punk) + Van Urst x Fevering & Co (cover set) + DJs WHYWOLF & COOL CAT TOMMY T
+API-Events: 37 | übernommen: 37
   2027-01-02 10:45:00 | None | Queer Tours for All! - Köpenicker Forst
   2027-01-02 21:30:00 | Punk | Krise + Bomb Out + Leistungsträger
   2027-01-03 14:45:00 | None | Queer Tours for All! - Gay and Sapphic Schöneberg
   2027-01-05 17:45:00 | None | Queer Tours for All! - Queer Kreuzberg
-  2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-07 19:00:00 | Punk | DIE VERLIERER (ZUSATZSHOW) + GINA D‘ORIO & CHRIS IMLER + JEFF CLARKE
+  2027-01-07 19:00:00 | None | Death Party (U.S.) & Bikinizone (Bln)
   2027-01-08 19:00:00 | Punk | DIE VERLIERER + DEAR OMEN + TENSE
   2027-01-09 11:45:00 | None | Queer Tours for All! - Queer Königsheide
   2027-01-09 20:00:00 | Rock | DUSTOWNfest 2027
@@ -29,3 +28,4 @@ API-Events: 38 | übernommen: 38
   2027-01-26 19:00:00 | Punk | Yur mum (rock duo/ brazil + UK) + gândara (stoner duo/ berlin) at Schokoladen
   2027-01-30 19:00:00 | Punk | Whippets (U.S.) + Zigaretti (Bln)
   2027-01-30 20:00:00 | Punk | CLUBS // DBR // APOLLO // BROOM
+  2027-02-06 19:00:00 | Punk | Mahler/Fondermann & the beast (Indie_Punk/HH) + Litbarski (Punk/Bln)

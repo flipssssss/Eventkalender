@@ -1,20 +1,20 @@
-Events gesamt: 84 | mit Bild: 79 | mit Beschreibung: 67
-club/28354 (://about blank): 35 -> 35 Berlin | flyer=0 images=31 content=25
-club/98993 (Beate Uwe): 17 -> 17 Berlin | flyer=0 images=17 content=17
-club/298230 (ROSA): 7 -> 7 Berlin | flyer=0 images=7 content=6
+Events gesamt: 80 | mit Bild: 75 | mit Beschreibung: 64
+club/28354 (://about blank): 34 -> 34 Berlin | flyer=0 images=30 content=24
+club/98993 (Beate Uwe): 16 -> 16 Berlin | flyer=0 images=16 content=16
+club/298230 (ROSA): 6 -> 6 Berlin | flyer=0 images=6 content=6
 promoter/82597 (BOAR Berlin): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/71007 (Buttons): 0 -> 0 Berlin | flyer=0 images=0 content=0
-promoter/80958 (GEGEN): 6 -> 3 Berlin | flyer=0 images=6 content=6
+promoter/80958 (GEGEN): 5 -> 2 Berlin | flyer=0 images=5 content=5
 promoter/79889 (HE.SHE.THEY.): 1 -> 0 Berlin | flyer=0 images=1 content=1
 artist/horsemeatdisco: ID nicht auflösbar
-promoter/84128 (Klub Verboten): 5 -> 0 Berlin | flyer=0 images=5 content=4
+promoter/84128 (Klub Verboten): 4 -> 0 Berlin | flyer=0 images=4 content=4
 promoter/167895 (Lecken3000): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/137536 (Magic Dyke*): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/169756 (Mala Junta): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/109496 (PiepShow Berlin): 12 -> 12 Berlin | flyer=0 images=12 content=12
 promoter/112980 (Pinky Promise): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/119317 (Polyamor): 7 -> 6 Berlin | flyer=0 images=6 content=1
-promoter/52590 (Pornceptual): 7 -> 4 Berlin | flyer=0 images=7 content=7
+promoter/52590 (Pornceptual): 6 -> 4 Berlin | flyer=0 images=6 content=6
 promoter/68628 (Room 4 Resistance): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/110626 (Supernature): 0 -> 0 Berlin | flyer=0 images=0 content=0
 promoter/90524 (¡MASH-UP! Multigender / Multiworld): 0 -> 0 Berlin | flyer=0 images=0 content=0

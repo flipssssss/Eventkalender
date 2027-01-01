@@ -1,9 +1,9 @@
 Events geparst: 5
-2026-12-03 20:00:00 | End of Year(ning)
-2026-12-07 19:30:00 | Drag ROULETTE - by Allegra Anxiety
-2026-12-09 20:00:00 | Silver Table - Queer Stammtisch
-2026-12-23 20:00:00 | Love is in the Air
-2026-12-25 17:00:00 | QUEERSTMAS PARTY! Dyke the Halls
+2027-12-03 20:00:00 | End of Year(ning)
+2027-12-07 19:30:00 | Drag ROULETTE - by Allegra Anxiety
+2027-12-09 20:00:00 | Silver Table - Queer Stammtisch
+2027-12-23 20:00:00 | Love is in the Air
+2027-12-25 17:00:00 | QUEERSTMAS PARTY! Dyke the Halls
 
 --- gefundene Datumsangaben ---
 07.12.2026

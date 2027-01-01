@@ -1,27 +1,5 @@
-event-blocks: 15 | Events: 15
+event-blocks: 14 | Events: 14
 
-<div class="event-block">
- <!-- Zeile 1: Datum + Titel -->
- <div class="event-row-1">
-  <div class="event-time">
-   Donnerstag, 31. Dez. 18:00
-  </div>
-  <div class="event-title">
-   Sylvester geschlossen
-  </div>
- </div>
- <!-- Zeile 2: Bild + Beschreibung -->
- <div class="event-row-2">
-  <div class="event-image event-image--empty">
-  </div>
-  <div class="event-description">
-   Wir wuenschen einen guten Rutsch und alles Gute fuer das Neue Jahr.
-  </div>
- </div>
-</div>
-
-
-----
 <div class="event-block">
  <!-- Zeile 1: Datum + Titel -->
  <div class="event-row-1">
@@ -79,6 +57,26 @@ event-blocks: 15 | Events: 15
   </div>
   <div class="event-description">
    HGR
+  </div>
+ </div>
+</div>
+
+
+----
+<div class="event-block">
+ <!-- Zeile 1: Datum + Titel -->
+ <div class="event-row-1">
+  <div class="event-time">
+   Freitag, 8. Jan. 22:00
+  </div>
+  <div class="event-title">
+   MARS 010C B2B SXCL
+  </div>
+ </div>
+ <!-- Zeile 2: Bild + Beschreibung -->
+ <div class="event-row-2">
+  <div class="event-image">
+   <img alt="" src="ProgrammFotos/MARS_010C_B2B_SXCL_2027_01_08.jpg"/>
   </div>
  </div>
 </div>

@@ -1,8 +1,7 @@
 top-keys: ['website', 'websiteSettings', 'collection', 'shoppingCart', 'shareButtons', 'showCart', 'localizedStrings', 'userAccountsContext', 'template', 'uiextensions', 'empty', 'emptyFolder', 'calendarView', 'pagination', 'upcoming']
-items: 27 | Events: 27
+items: 26 | Events: 26
 erstes item keys: ['id', 'collectionId', 'recordType', 'addedOn', 'updatedOn', 'starred', 'passthrough', 'tags', 'categories', 'workflowState', 'publishOn', 'authorId', 'systemDataId', 'systemDataVariants', 'systemDataSourceType', 'filename', 'mediaFocalPoint', 'colorData', 'urlId', 'title', 'sourceUrl', 'body', 'excerpt', 'location', 'customContent']
-  2027-01-01 21:00:00.506000 | Amanda Mae Neujahrs Quartet
-  2027-01-02 21:00:00.506000 | The „B-flat All-Stars“ present Ken Norris
+  2027-01-02 21:00:00.506000 | The „B-flat All-Stars“ feat. Amanda Mae
   2027-01-03 21:00:00.506000 | Ilona Damięcka Quartet /PL, F, BR &nbsp;
   2027-01-05 21:00:00.506000 | Lucía Martínez &amp; The Fearless
   2027-01-06 21:00:00.936000 | Robins Nest - Jamsession

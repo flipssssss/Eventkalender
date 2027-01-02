@@ -1,7 +1,7 @@
-Teaser: 131 | Berlin: 29 | andere Städte: 102 | mit Beschreibung: 27 | letzter Termin: 2027-04-07 19:00:16
+Teaser: 130 | Berlin: 29 | andere Städte: 101 | mit Beschreibung: 27 | letzter Termin: 2027-04-07 19:00:16
 Monate:
   aktuell: 84 Teaser, 84 neu, 2026-10-27 17:45:18 .. 2027-01-31 14:00:49 | https://www.rosalux.de/veranstaltungen
-  2027-02 POST: 24 Teaser, 23 neu, 2026-09-21 18:00:33 .. 2027-02-27 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
+  2027-02 POST: 24 Teaser, 22 neu, 2026-09-21 18:00:33 .. 2027-02-27 10:00:58 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-03 POST: 16 Teaser, 14 neu, 2027-01-31 11:00:26 .. 2027-03-24 19:00:23 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-04 POST: 11 Teaser, 10 neu, 2027-03-04 18:00:50 .. 2027-04-28 18:00:18 | https://www.rosalux.de/veranstaltungen?tx_cbelasticsearch_searchform%5Baction%5D=list&tx_cbelasticsearch_searc
   2027-01-06 19:00:00 | Berlin | Die Marx-Engels-Werke (MEW) werden siebzig

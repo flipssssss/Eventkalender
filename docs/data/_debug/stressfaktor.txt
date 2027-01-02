@@ -1,11 +1,12 @@
-Events (vor Dedup): 270
-https://stressfaktor.squat.net/termine/alle page 0: 30 Events (2027-01-01…2027-01-05)
+Events (vor Dedup): 300
+https://stressfaktor.squat.net/termine/alle page 0: 30 Events (2027-01-02…2027-01-05)
 https://stressfaktor.squat.net/termine/alle page 1: 30 Events (2027-01-05…2027-01-08)
 https://stressfaktor.squat.net/termine/alle page 2: 30 Events (2027-01-08…2027-01-11)
-https://stressfaktor.squat.net/termine/alle page 3: 30 Events (2027-01-12…2027-01-15)
-https://stressfaktor.squat.net/termine/alle page 4: 30 Events (2027-01-15…2027-01-19)
-https://stressfaktor.squat.net/termine/alle page 5: 30 Events (2027-01-20…2027-01-23)
-https://stressfaktor.squat.net/termine/alle page 6: 30 Events (2027-01-23…2027-01-28)
-https://stressfaktor.squat.net/termine/alle page 7: 30 Events (2027-01-28…2027-02-02)
-https://stressfaktor.squat.net/termine/alle page 8: 30 Events (2027-02-02…2027-02-07)
-Anubis-Notizen: PoW: difficulty=2 nonce=80 hash=00a0b4c86bd0… pass-status=200 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']
+https://stressfaktor.squat.net/termine/alle page 3: 30 Events (2027-01-11…2027-01-14)
+https://stressfaktor.squat.net/termine/alle page 4: 30 Events (2027-01-14…2027-01-19)
+https://stressfaktor.squat.net/termine/alle page 5: 30 Events (2027-01-19…2027-01-22)
+https://stressfaktor.squat.net/termine/alle page 6: 30 Events (2027-01-22…2027-01-27)
+https://stressfaktor.squat.net/termine/alle page 7: 30 Events (2027-01-27…2027-01-30)
+https://stressfaktor.squat.net/termine/alle page 8: 30 Events (2027-01-30…2027-02-05)
+https://stressfaktor.squat.net/termine/alle page 9: 30 Events (2027-02-06…2027-02-14)
+Anubis-Notizen: PoW: difficulty=2 nonce=195 hash=0069742190bf… pass-status=200 cookies=['techaro.lol-anubis-cookie-verification-347ddb4a', 'techaro.lol-anubis-auth-347ddb4a']

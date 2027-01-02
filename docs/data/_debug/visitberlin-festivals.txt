@@ -5,14 +5,12 @@ Seiten:
   page=0: 19 Links, 19 neu
   page=1: 0 Links, 0 neu
 
-Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-21 11:00:00
+Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-22 18:00:00
 
   2026-11-16 00:00:00 → None | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche, Breitscheidplatz 1, 10789, Berlin | Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtnis-Kirche
   2026-11-16 11:00:00 → 2027-01-16 19:00:00 | BIKINI Berlin, Budapester Str., 10787, Berlin | Kunst macht glücklich
   2026-11-27 11:00:00 → 2027-01-10 22:00:00 | The Playce | Potsdamer Platz Arkaden, Alte Potsdamer Strasse 7, 10785, Berlin | Advent zum Mitmachen am Potsdamer Platz
   2026-12-12 10:00:00 → 2027-12-19 16:00:00 | Marheinekeplatz in Kreuzberg, Marheinekeplatz, 10961, Berlin | Flohmarkt am Marheinekeplatz
-  2026-12-31 11:00:00 → 2027-01-01 13:00:00 | Weihnachtsmarkt am KaDeWe, Tauentzienstraße 21-24, 10789, Berlin | SULDOK – Koreanische Trinkkultur und Kunsthandwerk am Wittenbergplatz
-  2026-12-31 18:00:00 → 2027-01-01 18:00:00 | Siegessäule in Berlin, Grosser Stern 1, 10785, Berlin | WE ARE BERLIN – DAS SIGNAL
   2027-01-02 11:00:00 → 2028-12-30 17:00:00 | Maybachufer/Schinkestraße, Maybachufer 1-13, 10999, Berlin | Neuköllner Stoff - Markt der schönen Dinge
   2027-01-07 19:00:00 → 2027-01-23 19:00:00 | Sophiensaele, Sophienstraße 18, 10178, Berlin | Tanztage Berlin 2027
   2027-01-08 23:00:00 → None | Sophiensæle, Festsaal, Sophienstraße 18, 10178, Berlin | SEASON FINALE: OLD NEW BORROWED BLUE
@@ -26,3 +24,5 @@ Zeitraum der Starts: 2026-11-16 00:00:00 … 2027-01-21 11:00:00
   2027-01-16 18:30:00 → None | Diverse Veranstaltungsorte in Marzahn-Hellersdorf, Berlin | 10. Lesenacht an der M8 – Ein literarisches Jubiläum!
   2027-01-20 21:00:00 → 2027-01-23 16:00:00 | radialsystem, Holzmarktstraße 33, 10243, Berlin | Ultraschall Berlin 2027
   2027-01-21 11:00:00 → 2027-01-23 11:00:00 | Manifesto Potsdamer Platz, Alte Potsdamer Straße 7, 10785, Berlin | Pflanzen Für Alle Pop Up
+  2027-01-21 19:00:00 → 2027-01-31 20:00:00 | Acker Stadt Palast, Ackerstr. 169/170, 10115, Berlin | 2. Walk on AiR - Essentials
+  2027-01-22 18:00:00 → 2027-01-31 18:00:00 | Verschiedene Orte, Berlin | CTM Festival 2027

@@ -374,6 +374,13 @@
   "lat": 52.6181284,
   "lng": 13.4882893
  },
+ "Acker Stadt Palast, Ackerstr. 169/170, 10115, Berlin": null,
+ "Ackerstr. 169/170, 10115 Berlin": {
+  "address": "Ackerstraße 169/170, 10115 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.529684,
+  "lng": 13.3965478
+ },
  "Ackerstraße 169, 10115 Berlin": {
   "address": "Ackerstraße 169, 10115 Mitte",
   "bezirk": "Mitte",
@@ -723,6 +730,12 @@
   "bezirk": "Friedrichshain-Kreuzberg",
   "lat": 52.5114484,
   "lng": 13.4407738
+ },
+ "Am Wriezener Bahnhof, 10243 Berlin, Germany": {
+  "address": "Am Wriezener Bahnhof, 10243 Friedrichshain",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.5112104,
+  "lng": 13.4411894
  },
  "Am Wriezener Bahnhof, 10243 Friedrichshain, Berlin": {
   "address": "Am Wriezener Bahnhof, 10243 Friedrichshain",
@@ -1291,6 +1304,7 @@
   "lat": 52.4976443,
   "lng": 13.411914
  },
+ "Berlin Museum - Berlin Global": null,
  "Berliner Berg Brauerei": {
   "address": "12059 Neukölln",
   "bezirk": "Neukölln",
@@ -4430,6 +4444,12 @@
   "lat": 52.5217615,
   "lng": 13.4075481
  },
+ "Karl-Marx-Allee 33, 10178 Berlin": {
+  "address": "Karl-Marx-Allee 33, 10178 Mitte",
+  "bezirk": "Mitte",
+  "lat": 52.5206816,
+  "lng": 13.423045
+ },
  "Karl-Marx-Allee 45, 10178, Berlin": {
   "address": "Karl-Marx-Allee 45, 10178 Mitte",
   "bezirk": "Mitte",
@@ -4691,6 +4711,7 @@
   "lat": 52.5206816,
   "lng": 13.423045
  },
+ "Kino International, Karl-Marx-Allee 33 10178 Berlin Deutschland": null,
  "Kino Union Friedrichshagen, Bölschestraße 69, 12587, Berlin": null,
  "Kino Zukunft, Berlin": {
   "address": "Kynaststraße, 10245 Friedrichshain",
@@ -4978,6 +4999,12 @@
   "bezirk": "Steglitz-Zehlendorf",
   "lat": 52.4236482,
   "lng": 13.1834713
+ },
+ "Krugallee 1245, 12453 Berlin": {
+  "address": "12437 Baumschulenweg",
+  "bezirk": "Treptow-Köpenick",
+  "lat": 52.4684559,
+  "lng": 13.4942225
  },
  "Krugallee 2-6, 12435 Berlin": {
   "address": "Neue Krugallee, 12435 Plänterwald",
@@ -7383,6 +7410,7 @@
   "lat": 52.5427072,
   "lng": 13.4191812
  },
+ "Plänterwald entrance at the corner of Bulgarische Str. & Neue Krugallee, 12453, Berlin": null,
  "Plänterwald entrance at the corner of Bulgarische Str. & Neue Krugallee, Berlin": null,
  "Plänterwald entrance at the corner of Bulgarische Str. & Neue Krugallee., Berlin": null,
  "Podbielskiallee 67, 14195 Berlin": {
@@ -7691,6 +7719,12 @@
  },
  "Regenbogenfabrik Lausitzer Str. 22 10999, 10999 Berlin": null,
  "Regenbogenfabrik Lausitzer Str. 22a 10999 Berlin Deutschland": null,
+ "Regenbogenfabrik Lausitzer Straße 21a Berlin Deutschland": {
+  "address": "Lausitzer Straße 21a, 10999 Kreuzberg",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "lat": 52.4958955,
+  "lng": 13.4265304
+ },
  "Regenbogenfabrik Lausitzer Straße 21a, 10999 Berlin": {
   "address": "Lausitzer Straße 21a, 10999 Kreuzberg",
   "bezirk": "Friedrichshain-Kreuzberg",
@@ -8621,6 +8655,12 @@
   "lng": 13.3194006
  },
  "Schwarze Risse Gneisenaustr. 2a 10961 Berlin Deutschland": null,
+ "Schwedenstr. 11 A, 13357 Berlin, Germany": {
+  "address": "Schwedenstraße 11a, 13357 Gesundbrunnen",
+  "bezirk": "Mitte",
+  "lat": 52.5558695,
+  "lng": 13.3743354
+ },
  "Schwedenstr. 11A, 13357 Berlin": {
   "address": "Schwedenstraße 11a, 13357 Gesundbrunnen",
   "bezirk": "Mitte",
@@ -10330,6 +10370,7 @@
   "lat": 52.5128122,
   "lng": 13.4641154
  },
+ "ZK/U - Zentrum für Kunst und Urbanistik Siemensstraße 27, 10551 Berlin Berlin Deutschland": null,
  "ZK/U Berlin - Zentrum für Kunst und Urbanistik": null,
  "ZK/U Siemensstraße 27, 10551 Berlin": {
   "address": "Siemensstraße 27, 10551 Moabit",
